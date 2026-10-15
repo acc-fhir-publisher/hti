@@ -1,0 +1,14 @@
+{
+    "name": "acc.fhir.template.hti",
+    "version": "1.0.0",
+    "type": "fhir.template",
+    "license": "CC0-1.0",
+    "description": "ACC NZ FHIR Template",
+    "author": "ACC",
+    "canonical": "http://fhir.org/templates/nz.fhir.template.hti",
+    "baseDEP": "hl7.fhir.template",
+    "base": "fhir.base.template",
+    "dependencies": {
+        "fhir.base.template": "0.8.1"
+    }
+}

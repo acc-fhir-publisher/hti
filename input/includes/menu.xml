@@ -1,0 +1,12 @@
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li><a href="index.html">IG Home</a></li>
+  <li><a href="usecases.html">Submission Types</a></li>
+  <li><a href="profiles.html">Profiles</a></li>
+  <li><a href="mapping.html">Mapping</a></li>
+  <li><a href="business-rules.html">Business Rules</a></li>
+  <li><a href="terminology.html">Terminology</a></li>
+  <li><a href="identifiers.html">Identifiers</a></li>
+  <li><a href="open-issues.html">Open Issues</a></li>
+  <li><a href="toc.html">Table of Contents</a></li>
+  <li><a href="artifacts.html">Artifact Index</a></li>
+</ul>
