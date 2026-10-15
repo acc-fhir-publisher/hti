@@ -32,9 +32,9 @@ Phase 5
 - **Status:** complete
 
 ### Phase 5: Publish
-- [ ] Private GitHub repo + push
+- [x] Private GitHub repo + push (Garret-Besser_accnz/hti-fhir-ig)
 - Full IG Publisher build: dropped per user ("no need to build the ig")
-- **Status:** in_progress
+- **Status:** complete
 
 ## Next Step
 Create private GitHub repo Garret-Besser_accnz/hti-fhir-ig and push; then review open issues with doc author (Stephen Pepper).
