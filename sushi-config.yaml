@@ -11,6 +11,7 @@ license: CC0-1.0
 releaseLabel: ci-build # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 publisher:
   name: Accident Compensation Corporation
+  url: https://www.acc.co.nz
   email: integrationsupport@acc.co.nz
 
 parameters:
@@ -27,7 +28,7 @@ dependencies:
     uri: 'http://fhir.org.nz/ig/base/ImplementationGuide/fhir.org.nz.ig.base'
     version: 3.0.0
   hl7.terminology.r4:
-    uri: 'http://hl7.org/fhir/ImplementationGuide/hl7.terminology.r4'
+    uri: 'http://terminology.hl7.org/ImplementationGuide/hl7.terminology'
     version: 5.5.0
 
 pages:

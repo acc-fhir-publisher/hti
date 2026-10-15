@@ -14,3 +14,10 @@ npm i -g fsh-sushi
 ```
 Behind the ACC proxy set `NODE_EXTRA_CA_CERTS=/etc/ssl/certs/ca-certificates.crt`.
 CI: `.github/workflows/sushi.yaml` (compile check), `main.yaml` (publish to ACC Nexus, manual - same as ICP).
+
+## Docker
+```bash
+./docker-build.sh                              # copies host corporate CA into ./certs, builds image
+docker run --rm -p 8080:8080 hti-fhir-ig       # http://localhost:8080
+```
+Multi-stage: SUSHI + IG Publisher (Java 17, Jekyll) build, nginx-unprivileged serves `output/`. Pin the publisher with `--build-arg PUBLISHER_VERSION=2.0.x`.

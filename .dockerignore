@@ -1,0 +1,10 @@
+.git
+.github
+.planning
+output
+temp
+template
+input-cache
+fsh-generated
+**/*.docx
+**/*.xlsx
