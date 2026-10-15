@@ -1,0 +1,42 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReferralDeclineReason",
+    "title" : "HTI Referral Decline Reason",
+    "description" : "Coded reasons an HTI supplier declined a referral."
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportDelayReason",
+    "title" : "HTI Report Delay Reason",
+    "description" : "Reasons a radiology report was provided outside the agreed timeframe."
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportType",
+    "title" : "HTI Report Type",
+    "description" : "DiagnosticReport.code for HTI."
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceNotCompletedReason",
+    "title" : "HTI Service Not Completed Reason",
+    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason)."
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceVarianceReason",
+    "title" : "HTI Service Variance Reason",
+    "description" : "Reasons the delivered procedure differs from the requested procedure."
+  }]
+}

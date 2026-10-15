@@ -1,0 +1,74 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "acc-hti-report-delay-reason"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem acc-hti-report-delay-reason</b></p><a name=\"acc-hti-report-delay-reason\"> </a><a name=\"hcacc-hti-report-delay-reason\"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">radiologist-delay<a name=\"acc-hti-report-delay-reason-radiologist-delay\"> </a></td><td>Radiologist delay</td><td>Delay due to radiologist completion/sign-off timing.</td></tr><tr><td style=\"white-space:nowrap\">administration-delay<a name=\"acc-hti-report-delay-reason-administration-delay\"> </a></td><td>Administration delay</td><td>Delay due to administrative processing or sending.</td></tr><tr><td style=\"white-space:nowrap\">technical-issue<a name=\"acc-hti-report-delay-reason-technical-issue\"> </a></td><td>Technical issue</td><td>Delay due to a system, integration or technical issue.</td></tr><tr><td style=\"white-space:nowrap\">report-correction-required<a name=\"acc-hti-report-delay-reason-report-correction-required\"> </a></td><td>Report correction required</td><td>Delay due to an amendment or correction requirement.</td></tr><tr><td style=\"white-space:nowrap\">other<a name=\"acc-hti-report-delay-reason-other\"> </a></td><td>Other</td><td>Other reason.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "AccHtiReportDelayReason"] ;
+  fhir:CodeSystem.title [ fhir:value "HTI Report Delay Reason"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-10-16"^^xsd:date] ;
+  fhir:CodeSystem.publisher [ fhir:value "Accident Compensation Corporation"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Accident Compensation Corporation" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.acc.co.nz" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Reasons a radiology report was provided outside the agreed timeframe."] ;
+  fhir:CodeSystem.copyright [ fhir:value "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "5"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "radiologist-delay" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Radiologist delay" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Delay due to radiologist completion/sign-off timing." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "administration-delay" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Administration delay" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Delay due to administrative processing or sending." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "technical-issue" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Technical issue" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Delay due to a system, integration or technical issue." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "report-correction-required" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Report correction required" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Delay due to an amendment or correction requirement." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "other" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Other reason." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

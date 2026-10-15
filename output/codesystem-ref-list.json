@@ -1,0 +1,83 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReferralDeclineReason",
+    "title" : "HTI Referral Decline Reason",
+    "description" : "Coded reasons an HTI supplier declined a referral.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-referral-decline-reason.html" : "HTI Referral Decline Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportDelayReason",
+    "title" : "HTI Report Delay Reason",
+    "description" : "Reasons a radiology report was provided outside the agreed timeframe.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-report-delay-reason.html" : "HTI Report Delay Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportType",
+    "title" : "HTI Report Type",
+    "description" : "DiagnosticReport.code for HTI.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-report-type.html" : "HTI Report Type"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceNotCompletedReason",
+    "title" : "HTI Service Not Completed Reason",
+    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-service-not-completed-reason.html" : "HTI Service Not Completed Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
+    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceVarianceReason",
+    "title" : "HTI Service Variance Reason",
+    "description" : "Reasons the delivered procedure differs from the requested procedure.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-service-variance-reason.html" : "HTI Service Variance Reason"
+  },
+  {
+    "url" : "http://hl7.org/fhir/event-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EventStatus",
+    "title" : "EventStatus",
+    "description" : "Codes identifying the lifecycle stage of an event.",
+    "oids" : ["2.16.840.1.113883.4.642.4.110"],
+    "uses" : {
+    },
+    "ValueSet-acc-hti-procedure-status.html" : "HTI Procedure Status"
+  },
+  {
+    "url" : "http://snomed.info/sct",
+    "version" : null,
+    "status" : "active",
+    "name" : "SNOMED_CT",
+    "title" : "SNOMED CT (all versions)",
+    "description" : "SNOMED CT is the most comprehensive and precise clinical health terminology product in the world, owned and distributed around the world by The International Health Terminology Standards Development Organisation (IHTSDO).",
+    "oids" : ["2.16.840.1.113883.6.96"],
+    "uses" : {
+    },
+    "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure"
+  }]
+}

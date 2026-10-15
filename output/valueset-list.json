@@ -1,0 +1,83 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiNotDoneReasonVS",
+    "title" : "HTI Not-Done Reason",
+    "description" : "Reasons allowed when Procedure.status = not-done.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureVS",
+    "title" : "ACC HTI Procedure",
+    "description" : "DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.",
+    "systems" : ["http://snomed.info/sct"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureStatusVS",
+    "title" : "HTI Procedure Status",
+    "description" : "Procedure.status values allowed for HTI (Service Completion Code).",
+    "systems" : ["http://hl7.org/fhir/event-status"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-referral-decline-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReferralDeclineReasonVS",
+    "title" : "HTI Referral Decline Reason",
+    "description" : "HTI referral decline reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-delay-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportDelayReasonVS",
+    "title" : "HTI Report Delay Reason",
+    "description" : "HTI report delay reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportTypeVS",
+    "title" : "HTI Report Type",
+    "description" : "Single-value value set for DiagnosticReport.code.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceNotCompletedReasonVS",
+    "title" : "HTI Service Not Completed Reason",
+    "description" : "All HTI service not completed reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceVarianceReasonVS",
+    "title" : "HTI Service Variance Reason",
+    "description" : "HTI service variance reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-stopped-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiStoppedReasonVS",
+    "title" : "HTI Stopped Reason",
+    "description" : "Reasons allowed when Procedure.status = stopped.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"]
+  }]
+}

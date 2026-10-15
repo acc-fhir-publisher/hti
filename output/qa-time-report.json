@@ -1,0 +1,2193 @@
+{
+  "date" : "Thu, 15 Oct, 2026 23:17:48 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-hl7.org.nz.fhir.ig.hti.json",
+    "size" : 16237,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 347,
+      "length" : 10
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 58
+    },
+    {
+      "activity" : "validate",
+      "start" : 355,
+      "length" : 11405
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 113
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 52
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-hti-exit-completed.json",
+    "size" : 8420,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 24
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 324
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 367,
+      "length" : 1216
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 11
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 49
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 30
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-hti-exit-not-done.json",
+    "size" : 5449,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 368,
+      "length" : 250
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 36
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 21
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-hti-exit-stopped.json",
+    "size" : 8204,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 7
+    },
+    {
+      "activity" : "validate",
+      "start" : 368,
+      "length" : 36
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 42
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 22
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Bundle-hti-referral-decline.json",
+    "size" : 4986,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 3
+    },
+    {
+      "activity" : "validate",
+      "start" : 368,
+      "length" : 252
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 16
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-acc-hti-referral-decline-reason.json",
+    "size" : 2169,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 33
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 5
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 36
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 55
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-acc-hti-report-delay-reason.json",
+    "size" : 1749,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 8
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 49
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 42
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-acc-hti-report-type.json",
+    "size" : 1090,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 6
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 32
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 40
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-acc-hti-service-not-completed-reason.json",
+    "size" : 2437,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 8
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 369,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 45
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/CodeSystem-acc-hti-service-variance-reason.json",
+    "size" : 2107,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 9
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 41
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-adverse-event-type.json",
+    "size" : 9833,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 6
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 8
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 47
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 67
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 57
+    },
+    {
+      "activity" : "generate2",
+      "start" : 389,
+      "length" : 364
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 180
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-diagnosticreport.json",
+    "size" : 81979,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 9
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 18
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 21
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 21
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 166
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 366,
+      "length" : 1
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 156
+    },
+    {
+      "activity" : "generate2",
+      "start" : 390,
+      "length" : 349
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 237
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-exit-bundle.json",
+    "size" : 438322,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 45
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 86
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 86
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 36
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 674
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 605
+    },
+    {
+      "activity" : "generate2",
+      "start" : 390,
+      "length" : 858
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 989
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 13
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-first-client-contact-attempt-date.json",
+    "size" : 10111,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 26
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 52
+    },
+    {
+      "activity" : "generate2",
+      "start" : 391,
+      "length" : 95
+    },
+    {
+      "activity" : "generate2",
+      "start" : 396,
+      "length" : 32
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 2
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-location.json",
+    "size" : 109679,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 22
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 14
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 160
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 370,
+      "length" : 183
+    },
+    {
+      "activity" : "generate2",
+      "start" : 391,
+      "length" : 205
+    },
+    {
+      "activity" : "generate2",
+      "start" : 396,
+      "length" : 222
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 3
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-non-core-service-description.json",
+    "size" : 9923,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 24
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 56
+    },
+    {
+      "activity" : "generate2",
+      "start" : 391,
+      "length" : 59
+    },
+    {
+      "activity" : "generate2",
+      "start" : 396,
+      "length" : 33
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-organization.json",
+    "size" : 92733,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 17
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 112
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 162
+    },
+    {
+      "activity" : "generate2",
+      "start" : 391,
+      "length" : 164
+    },
+    {
+      "activity" : "generate2",
+      "start" : 396,
+      "length" : 171
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 3
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-patient.json",
+    "size" : 117867,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 14
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 24
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 348,
+      "length" : 11
+    },
+    {
+      "activity" : "validate",
+      "start" : 351,
+      "length" : 152
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 193
+    },
+    {
+      "activity" : "generate2",
+      "start" : 391,
+      "length" : 220
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 186
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-practitioner.json",
+    "size" : 96536,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 11
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 18
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 12
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 111
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 158
+    },
+    {
+      "activity" : "generate2",
+      "start" : 392,
+      "length" : 194
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 152
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 4
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-procedure.json",
+    "size" : 126008,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 14
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 20
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 15
+    },
+    {
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 175
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 190
+    },
+    {
+      "activity" : "generate2",
+      "start" : 392,
+      "length" : 227
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 174
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 4
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-referral-decision-date.json",
+    "size" : 9805,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 58
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 58
+    },
+    {
+      "activity" : "generate2",
+      "start" : 392,
+      "length" : 59
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 23
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-bundle.json",
+    "size" : 334795,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 34
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 61
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 50
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 23
+    },
+    {
+      "activity" : "validate",
+      "start" : 352,
+      "length" : 1329
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 2
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 371,
+      "length" : 446
+    },
+    {
+      "activity" : "generate2",
+      "start" : 392,
+      "length" : 461
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 456
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 9
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason-other.json",
+    "size" : 9950,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 353,
+      "length" : 80
+    },
+    {
+      "activity" : "loadLists",
+      "start" : 366,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 55
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 44
+    },
+    {
+      "activity" : "generate2",
+      "start" : 397,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason.json",
+    "size" : 16817,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 7
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 353,
+      "length" : 95
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 64
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 68
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 28
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-referral-received-date.json",
+    "size" : 9787,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "loadDepInfo",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 353,
+      "length" : 78
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 45
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 58
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-report-comparison.json",
+    "size" : 9759,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 346,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 353,
+      "length" : 67
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 63
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 63
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-report-delay-reason.json",
+    "size" : 16833,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 114
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 83
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 72
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 29
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-report-findings.json",
+    "size" : 9820,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 66
+    },
+    {
+      "activity" : "checkConformanceResources",
+      "start" : 366,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 60
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 21
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-service-not-completed-other-reason.json",
+    "size" : 9988,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 39
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 59
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 20
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason-other.json",
+    "size" : 9948,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 4
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 4
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 69
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 58
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 49
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason.json",
+    "size" : 16890,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 5
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 6
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 5
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 100
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 62
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 52
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 25
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline.json",
+    "size" : 123484,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 14
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 38
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 30
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 10
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 297
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 372,
+      "length" : 194
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 228
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 125
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-exit.json",
+    "size" : 112504,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 13
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 20
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 15
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 9
+    },
+    {
+      "activity" : "validate",
+      "start" : 354,
+      "length" : 447
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 178
+    },
+    {
+      "activity" : "generate2",
+      "start" : 393,
+      "length" : 233
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 117
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 4
+    },
+    {
+      "activity" : "scanProfilesForR5",
+      "start" : 572,
+      "length" : 1
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 572,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-acc-hti-servicerequest.json",
+    "size" : 117341,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 15
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 21
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 14
+    },
+    {
+      "activity" : "validate",
+      "start" : 355,
+      "length" : 388
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 367,
+      "length" : 1
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 193
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 238
+    },
+    {
+      "activity" : "generate2",
+      "start" : 398,
+      "length" : 105
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 5
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-not-done-reason.json",
+    "size" : 1438,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 3
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 34
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 26
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 38
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 49
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-procedure-status.json",
+    "size" : 1199,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 11
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 31
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 29
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 411,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-procedure.json",
+    "size" : 1374,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 348,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 349,
+      "length" : 921
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 456
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 39
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 617
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-referral-decline-reason.json",
+    "size" : 1023,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 5
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 4
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 26
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-report-delay-reason.json",
+    "size" : 999,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 37
+    },
+    {
+      "activity" : "generate2",
+      "start" : 394,
+      "length" : 31
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-report-type.json",
+    "size" : 1073,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 2
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 17
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 33
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 25
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-service-not-completed-reason.json",
+    "size" : 1056,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 4
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 30
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 27
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-service-variance-reason.json",
+    "size" : 1023,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 2
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 3
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 3
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 34
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 25
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/ValueSet-acc-hti-stopped-reason.json",
+    "size" : 1222,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "load",
+      "start" : 347,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 350,
+      "length" : 1
+    },
+    {
+      "activity" : "validate",
+      "start" : 350,
+      "length" : 5
+    },
+    {
+      "activity" : "translate",
+      "start" : 368,
+      "length" : 2
+    },
+    {
+      "activity" : "generate1",
+      "start" : 373,
+      "length" : 35
+    },
+    {
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 39
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 594,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 3077
+  },
+  {
+    "name" : "/input/pagecontent/open-issues.md",
+    "size" : 1832
+  },
+  {
+    "name" : "/input/pagecontent/mapping.md",
+    "size" : 2843
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 1486
+  },
+  {
+    "name" : "/input/pagecontent/terminology.md",
+    "size" : 1028
+  },
+  {
+    "name" : "/input/pagecontent/business-rules.md",
+    "size" : 1903
+  },
+  {
+    "name" : "/input/pagecontent/usecases.md",
+    "size" : 1075,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/identifiers.md",
+    "size" : 977
+  },
+  {
+    "name" : "/input/pagecontent/profiles.md",
+    "size" : 919
+  },
+  {
+    "name" : "/template/config",
+    "size" : 0
+  },
+  {
+    "name" : "/template/config/_config.yml",
+    "size" : 31,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 395,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 20274
+  }]
+}

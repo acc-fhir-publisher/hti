@@ -1,0 +1,89 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "acc-hti-service-not-completed-reason"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem acc-hti-service-not-completed-reason</b></p><a name=\"acc-hti-service-not-completed-reason\"> </a><a name=\"hcacc-hti-service-not-completed-reason\"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style=\"white-space:nowrap\">did-not-attend<a name=\"acc-hti-service-not-completed-reason-did-not-attend\"> </a></td><td>Did not attend</td><td>Client did not attend the scheduled HTI service and did not cancel prior.</td></tr><tr><td style=\"white-space:nowrap\">client-cancelled<a name=\"acc-hti-service-not-completed-reason-client-cancelled\"> </a></td><td>Client cancelled</td><td>Client cancelled before the scheduled HTI service date.</td></tr><tr><td style=\"white-space:nowrap\">supplier-cancelled<a name=\"acc-hti-service-not-completed-reason-supplier-cancelled\"> </a></td><td>Supplier cancelled</td><td>Supplier cancelled or was not able to perform the service.</td></tr><tr><td style=\"white-space:nowrap\">unable-to-contact-client<a name=\"acc-hti-service-not-completed-reason-unable-to-contact-client\"> </a></td><td>Unable to contact client</td><td>Supplier could not contact the client to arrange the service.</td></tr><tr><td style=\"white-space:nowrap\">service-no-longer-required<a name=\"acc-hti-service-not-completed-reason-service-no-longer-required\"> </a></td><td>Service no longer required</td><td>Service was no longer required by the time of appointment or decision.</td></tr><tr><td style=\"white-space:nowrap\">contraindication<a name=\"acc-hti-service-not-completed-reason-contraindication\"> </a></td><td>Contraindication</td><td>Service could not proceed (was stopped) due to a clinical contraindication.</td></tr><tr><td style=\"white-space:nowrap\">claustrophobia<a name=\"acc-hti-service-not-completed-reason-claustrophobia\"> </a></td><td>Claustrophobia</td><td>Service was stopped because the client could not tolerate the procedure (e.g. claustrophobia).</td></tr><tr><td style=\"white-space:nowrap\">other<a name=\"acc-hti-service-not-completed-reason-other\"> </a></td><td>Other</td><td>Other reason - free-text description required.</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "AccHtiServiceNotCompletedReason"] ;
+  fhir:CodeSystem.title [ fhir:value "HTI Service Not Completed Reason"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-10-16"^^xsd:date] ;
+  fhir:CodeSystem.publisher [ fhir:value "Accident Compensation Corporation"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Accident Compensation Corporation" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.acc.co.nz" ]
+     ], [
+       fhir:index 1 ;
+       fhir:ContactPoint.system [ fhir:value "email" ] ;
+       fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason)."] ;
+  fhir:CodeSystem.copyright [ fhir:value "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "8"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "did-not-attend" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Did not attend" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Client did not attend the scheduled HTI service and did not cancel prior." ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "client-cancelled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Client cancelled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Client cancelled before the scheduled HTI service date." ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "supplier-cancelled" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Supplier cancelled" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Supplier cancelled or was not able to perform the service." ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "unable-to-contact-client" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unable to contact client" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Supplier could not contact the client to arrange the service." ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "service-no-longer-required" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Service no longer required" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Service was no longer required by the time of appointment or decision." ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "contraindication" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Contraindication" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Service could not proceed (was stopped) due to a clinical contraindication." ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "claustrophobia" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Claustrophobia" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Service was stopped because the client could not tolerate the procedure (e.g. claustrophobia)." ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "other" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Other" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Other reason - free-text description required." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

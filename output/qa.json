@@ -1,0 +1,20 @@
+{
+  "url" : "http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti",
+  "name" : "HTI",
+  "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
+  "description" : "FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline).",
+  "status" : "draft",
+  "package-id" : "hl7.org.nz.fhir.ig.hti",
+  "ig-ver" : "0.1.0",
+  "date" : "Thu, 15 Oct, 2026 23:17:48 +0000",
+  "dateISO8601" : "2026-10-15T23:17:48+00:00",
+  "errs" : 0,
+  "warnings" : 60,
+  "hints" : 50,
+  "broken-links" : 0,
+  "suppressed-hints" : 0,
+  "suppressed-warnings" : 0,
+  "version" : "4.0.1",
+  "tool" : "6.0.0-snapshot1 (3)",
+  "maxMemory" : 1258881328
+}

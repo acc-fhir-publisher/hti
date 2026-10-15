@@ -1,0 +1,698 @@
+{
+  "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiNotDoneReasonVS",
+    "title" : "HTI Not-Done Reason",
+    "description" : "Reasons allowed when Procedure.status = not-done.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"]
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureVS",
+    "title" : "ACC HTI Procedure",
+    "description" : "DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.",
+    "systems" : ["http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureStatusVS",
+    "title" : "HTI Procedure Status",
+    "description" : "Procedure.status values allowed for HTI (Service Completion Code).",
+    "systems" : ["http://hl7.org/fhir/event-status"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-referral-decline-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReferralDeclineReasonVS",
+    "title" : "HTI Referral Decline Reason",
+    "description" : "HTI referral decline reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-referral-decline-reason.html" : "Referral Decline Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-delay-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportDelayReasonVS",
+    "title" : "HTI Report Delay Reason",
+    "description" : "HTI report delay reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-report-delay-reason.html" : "Report Delay Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiReportTypeVS",
+    "title" : "HTI Report Type",
+    "description" : "Single-value value set for DiagnosticReport.code.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceNotCompletedReasonVS",
+    "title" : "HTI Service Not Completed Reason",
+    "description" : "All HTI service not completed reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiServiceVarianceReasonVS",
+    "title" : "HTI Service Variance Reason",
+    "description" : "HTI service variance reasons.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-service-variance-reason.html" : "Service Variance Reason"
+  },
+  {
+    "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-stopped-reason",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "AccHtiStoppedReasonVS",
+    "title" : "HTI Stopped Reason",
+    "description" : "Reasons allowed when Procedure.status = stopped.",
+    "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason"]
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/body-site",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTBodyStructures",
+    "title" : "SNOMED CT Body Structures",
+    "description" : "This value set includes all codes from [SNOMED CT](http://snomed.info/sct) where concept is-a 442083009 (Anatomical or acquired body site (body structure)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.141"],
+    "sources" : ["2.16.840.1.113883.4.642.3.141"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/bundle-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "BundleType",
+    "title" : "BundleType",
+    "description" : "Indicates the purpose of a bundle - how it is intended to be used.",
+    "systems" : ["http://hl7.org/fhir/bundle-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.620"],
+    "sources" : ["2.16.840.1.113883.4.642.3.620"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-exit-bundle.html" : "ACC HTI Exit Bundle",
+    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTClinicalFindings",
+    "title" : "SNOMED CT Clinical Findings",
+    "description" : "This value set includes all the \"Clinical finding\" [SNOMED CT](http://snomed.info/sct) codes - concepts where concept is-a 404684003 (Clinical finding (finding)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.232"],
+    "sources" : ["2.16.840.1.113883.4.642.3.232"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Condition/Problem/DiagnosisCodes",
+    "title" : "Condition/Problem/Diagnosis Codes",
+    "description" : "Example value set for Condition/Problem/Diagnosis codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.161"],
+    "sources" : ["2.16.840.1.113883.4.642.3.161"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contactentity-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContactEntityType",
+    "title" : "Contact entity type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the purpose for which you would contact a contact party.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contactentity-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.416"],
+    "sources" : ["2.16.840.1.113883.4.642.3.416"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DaysOfWeek",
+    "title" : "DaysOfWeek",
+    "description" : "The days of the week.",
+    "systems" : ["http://hl7.org/fhir/days-of-week"],
+    "oids" : ["2.16.840.1.113883.4.642.3.512"],
+    "sources" : ["2.16.840.1.113883.4.642.3.512"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-action",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureDeviceActionCodes",
+    "title" : "Procedure Device Action Codes",
+    "description" : "Example codes indicating the change that happened to the device during the procedure.  Note that these are in no way complete and might not even be appropriate for some uses.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.425"],
+    "sources" : ["2.16.840.1.113883.4.642.3.425"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-kind",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceTypes",
+    "title" : "FHIR Device Types",
+    "description" : "Codes used to identify medical devices. Includes concepts from SNOMED CT (http://www.snomed.org/) where concept is-a 49062001 (Device)  and is provided as a suggestive example.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.208"],
+    "sources" : ["2.16.840.1.113883.4.642.3.208"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnostic-report-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosticReportStatus",
+    "title" : "DiagnosticReportStatus",
+    "description" : "The status of the diagnostic report.",
+    "systems" : ["http://hl7.org/fhir/diagnostic-report-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.235"],
+    "sources" : ["2.16.840.1.113883.4.642.3.235"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnostic-service-sections",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosticServiceSectionCodes",
+    "title" : "Diagnostic Service Section Codes",
+    "description" : "This value set includes all the codes in HL7 V2 table 0074.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0074"],
+    "oids" : ["2.16.840.1.113883.4.642.3.234"],
+    "sources" : ["2.16.840.1.113883.4.642.3.234"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/http-verb",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "HTTPVerb",
+    "title" : "HTTPVerb",
+    "description" : "HTTP verbs (in the HTTP command line). See [HTTP rfc](https://tools.ietf.org/html/rfc7231) for details.",
+    "systems" : ["http://hl7.org/fhir/http-verb"],
+    "oids" : ["2.16.840.1.113883.4.642.3.624"],
+    "sources" : ["2.16.840.1.113883.4.642.3.624"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-exit-bundle.html" : "ACC HTI Exit Bundle",
+    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Identifier Type Codes",
+    "title" : "IdentifierType",
+    "description" : "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "oids" : ["2.16.840.1.113883.4.642.3.45"],
+    "sources" : ["2.16.840.1.113883.4.642.3.45"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "IdentifierUse",
+    "title" : "IdentifierUse",
+    "description" : "Identifies the purpose for this identifier, if known .",
+    "systems" : ["http://hl7.org/fhir/identifier-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.57"],
+    "sources" : ["2.16.840.1.113883.4.642.3.57"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/languages",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommonLanguages",
+    "title" : "Common Languages",
+    "description" : "This value set includes common codes from BCP-47 (http://tools.ietf.org/html/bcp47)",
+    "systems" : ["urn:ietf:bcp:47"],
+    "oids" : ["2.16.840.1.113883.4.642.3.20"],
+    "sources" : ["2.16.840.1.113883.4.642.3.20"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-acc-hti-exit-bundle.html" : "ACC HTI Exit Bundle",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/link-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "LinkType",
+    "title" : "LinkType",
+    "description" : "The type of link between this patient resource and another patient resource.",
+    "systems" : ["http://hl7.org/fhir/link-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.423"],
+    "sources" : ["2.16.840.1.113883.4.642.3.423"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationMode",
+    "title" : "LocationMode",
+    "description" : "Indicates whether a resource instance represents a specific location or a class of locations.",
+    "systems" : ["http://hl7.org/fhir/location-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.330"],
+    "sources" : ["2.16.840.1.113883.4.642.3.330"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-physical-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationType",
+    "title" : "Location type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the physical form of the Location.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/location-physical-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.328"],
+    "sources" : ["2.16.840.1.113883.4.642.3.328"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationStatus",
+    "title" : "LocationStatus",
+    "description" : "Indicates whether the location is still in use.",
+    "systems" : ["http://hl7.org/fhir/location-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.332"],
+    "sources" : ["2.16.840.1.113883.4.642.3.332"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/marital-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Marital Status Codes",
+    "title" : "MaritalStatus",
+    "description" : "This value set defines the set of codes that can be used to indicate the marital status of a person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.29"],
+    "sources" : ["2.16.840.1.113883.4.642.3.29"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/medication-as-needed-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTMedicationAsNeededReasonCodes",
+    "title" : "SNOMED CT Medication As Needed Reason Codes",
+    "description" : "This value set includes all clinical findings from SNOMED CT - provided as an exemplar value set.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.96"],
+    "sources" : ["2.16.840.1.113883.4.642.3.96"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/organization-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "OrganizationType",
+    "title" : "Organization type",
+    "description" : "This example value set defines a set of codes that can be used to indicate a type of organization.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/organization-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.414"],
+    "sources" : ["2.16.840.1.113883.4.642.3.414"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participant-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipantRoles",
+    "title" : "Participant Roles",
+    "description" : "Roles of participants that may be included in a care team.  Defined as: Is a Person, Healthcare professional (occupation) or Healthcare related organization (qualifier value).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.152"],
+    "sources" : ["2.16.840.1.113883.4.642.3.152"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PatientContactRelationship",
+    "title" : "Patient Contact Relationship ",
+    "description" : "The nature of the relationship between the patient and the contact person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0131"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1130"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1130"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/performer-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedurePerformerRoleCodes",
+    "title" : "Procedure Performer Role Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a role of a procedure performer.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.433"],
+    "sources" : ["2.16.840.1.113883.4.642.3.433"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureCategoryCodes(SNOMEDCT)",
+    "title" : "Procedure Category Codes (SNOMED CT)",
+    "description" : "Procedure Category code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.430"],
+    "sources" : ["2.16.840.1.113883.4.642.3.430"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-followup",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureFollowUpCodes(SNOMEDCT)",
+    "title" : "Procedure Follow up Codes (SNOMED CT)",
+    "description" : "Procedure follow up codes: A selection of SNOMED CT codes relevant to procedure follow up.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.429"],
+    "sources" : ["2.16.840.1.113883.4.642.3.429"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-outcome",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureOutcomeCodes(SNOMEDCT)",
+    "title" : "Procedure Outcome Codes (SNOMED CT)",
+    "description" : "Procedure Outcome code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.428"],
+    "sources" : ["2.16.840.1.113883.4.642.3.428"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureReasonCodes",
+    "title" : "Procedure Reason Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a reason for a procedure.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.432"],
+    "sources" : ["2.16.840.1.113883.4.642.3.432"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-intent",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestIntent",
+    "title" : "RequestIntent",
+    "description" : "Codes indicating the degree of authority/intentionality associated with a request.",
+    "systems" : ["http://hl7.org/fhir/request-intent"],
+    "oids" : ["2.16.840.1.113883.4.642.3.113"],
+    "sources" : ["2.16.840.1.113883.4.642.3.113"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-priority",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestPriority",
+    "title" : "Request priority",
+    "description" : "The clinical priority of a diagnostic order.",
+    "systems" : ["http://hl7.org/fhir/request-priority"],
+    "oids" : ["2.16.840.1.113883.4.642.3.115"],
+    "sources" : ["2.16.840.1.113883.4.642.3.115"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestStatus",
+    "title" : "RequestStatus",
+    "description" : "Codes identifying the lifecycle stage of a request.",
+    "systems" : ["http://hl7.org/fhir/request-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.111"],
+    "sources" : ["2.16.840.1.113883.4.642.3.111"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/search-entry-mode",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "SearchEntryMode",
+    "title" : "SearchEntryMode",
+    "description" : "Why an entry is in the result set - whether it's included as a match or because of an _include requirement, or to convey information or warning information about the search process.",
+    "systems" : ["http://hl7.org/fhir/search-entry-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.622"],
+    "sources" : ["2.16.840.1.113883.4.642.3.622"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-exit-bundle.html" : "ACC HTI Exit Bundle",
+    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/servicerequest-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceRequestCategoryCodes",
+    "title" : "Service Request Category Codes",
+    "description" : "An example value set of SNOMED CT concepts that can classify a requested service",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.434"],
+    "sources" : ["2.16.840.1.113883.4.642.3.434"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/servicerequest-orderdetail",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceRequestOrderDetailsCodes",
+    "title" : "Service Request Order Details Codes",
+    "description" : "An example value set of Codified order entry details concepts.  These concepts only make sense in the context of what is being ordered.  This example is for a patient ventilation order",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.435"],
+    "sources" : ["2.16.840.1.113883.4.642.3.435"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0116",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "Hl7VSBedStatus",
+    "title" : "hl7VS-bedStatus",
+    "description" : "Value Set of codes that specify the state of a bed in an inpatient setting, and is used to determine if a patient may be assigned to it or not.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0116"],
+    "oids" : ["2.16.840.1.113883.21.51"],
+    "sources" : ["2.16.840.1.113883.21.51"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-2.7-0360",
+    "version" : "0360",
+    "status" : "active",
+    "name" : "v2.0360.2.7",
+    "title" : "v2 table 0360, Version 2.7",
+    "description" : "FHIR Value set/code system definition for HL7 v2 table 0360 ver 2.9 ( Degree/License/Certificate)",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0360|2.7"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ServiceDeliveryLocationRoleType",
+    "title" : "ServiceDeliveryLocationRoleType",
+    "description" : "A role of a place that further classifies the setting (e.g., accident site, road side, work site, community location) in which services are delivered.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-RoleCode"],
+    "oids" : ["2.16.840.1.113883.1.11.17660"],
+    "sources" : ["2.16.840.1.113883.1.11.17660"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-servicerequest-exit.html" : "ACC HTI ServiceRequest - Exit",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nhi-use-code",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "NHIUse",
+    "title" : "Valid use values for NHI",
+    "description" : "NHI Use codes",
+    "systems" : ["http://hl7.org/fhir/identifier-use"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient"
+  }]
+}

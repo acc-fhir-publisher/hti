@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>hti-exit-not-done - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/logos.css" rel="stylesheet"/>
+<link href="assets/css/colours.css" rel="stylesheet" />
+<link href="assets/css/fonts.css" rel="stylesheet" />
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+
+    <style type="text/css">h2{--heading-prefix:"9.40"}
+    h3,h4,h5,h6{--heading-prefix:"9.40"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+        <!-- Placeholder for child template header declarations -->
+
+<div id="acc-logo">
+  <img alt="Accident Compensation Corporation" src="assets/images/acc-logo.png" height="80" />
+</div>
+
+<div id="hiso-logo">
+  <img alt="HISO" src="assets/images/hiso-logo.png" height="80" />
+</div>
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li><a href="index.html">IG Home</a></li>
+  <li><a href="usecases.html">Submission Types</a></li>
+  <li><a href="profiles.html">Profiles</a></li>
+  <li><a href="mapping.html">Mapping</a></li>
+  <li><a href="business-rules.html">Business Rules</a></li>
+  <li><a href="terminology.html">Terminology</a></li>
+  <li><a href="identifiers.html">Identifiers</a></li>
+  <li><a href="open-issues.html">Open Issues</a></li>
+  <li><a href="toc.html">Table of Contents</a></li>
+  <li><a href="artifacts.html">Artifact Index</a></li>
+</ul>
+
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>hti-exit-not-done</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
+  
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Narrative Content</a>
+  </li>
+
+
+
+
+  
+    <li>
+      <a href="Bundle-hti-exit-not-done.json.html">JSON</a>
+    </li>
+  
+
+
+
+
+</ul>
+
+
+  <a name="root"> </a>
+
+
+  <h2 id="root">Example Bundle: hti-exit-not-done</h2>
+
+
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <div data-fhir="generated"><p class="res-header-id"/><a name="hti-exit-not-done"> </a><a name="hchti-exit-not-done"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-exit-bundle.html">ACC HTI Exit Bundle</a></p></div><p>Bundle hti-exit-not-done of type collection</p><a name="https-//api.acc.co.nz/fhir/ServiceRequest/hti-sr-exit-1"> </a><a name="ServiceRequest_hti-sr-exit-1"> </a><a name="hcServiceRequest_hti-sr-exit-1"> </a><hr/><p>Entry 1 - fullUrl = https://api.acc.co.nz/fhir/ServiceRequest/hti-sr-exit-1</p><p>Resource ServiceRequest:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-sr-exit-1"> </a><a name="hchti-exit-not-done/hti-sr-exit-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-servicerequest-exit.html">ACC HTI ServiceRequest - Exit</a></p></div><p><b>Referral Received Date</b>: 2026-09-01</p><p><b>Referral Decision Date</b>: 2026-09-02</p><p><b>identifier</b>: <code>https://standards.digital.health.nz/ns/acc-45-number</code>/AB12345</p><p><b>status</b>: Active</p><p><b>intent</b>: Order</p><p><b>code</b>: No display for ServiceRequest.code  (concept: Magnetic resonance imaging)</p><p><b>subject</b>: <a href="Bundle-hti-exit-completed.html#Patient_hti-patient-1">Anonymous Patient (no stated gender), DoB: 1980-05-12 ( https://standards.digital.health.nz/ns/nhi-id#NHI#ZZZ0016 (use: official))</a></p><p><b>requester</b>: <a href="Bundle-hti-exit-completed.html#Practitioner_hti-referrer-1">Anonymous Practitioner (http://hl7.org.nz/fhir/NamingSystem/acc-provider-id#J99966)</a></p><p><b>performer</b>: <a href="Bundle-hti-exit-completed.html#Organization_hti-supplier-1">Example Imaging Ltd (http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id#G12345)</a></p><p><b>note</b>: </p><blockquote><div><p>MRI right knee - suspected meniscal tear following fall.</p>
+</div></blockquote></blockquote><a name="https-//api.acc.co.nz/fhir/Procedure/hti-proc-not-done-1"> </a><a name="Procedure_hti-proc-not-done-1"> </a><a name="hcProcedure_hti-proc-not-done-1"> </a><hr/><p>Entry 2 - fullUrl = https://api.acc.co.nz/fhir/Procedure/hti-proc-not-done-1</p><p>Resource Procedure:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-proc-not-done-1"> </a><a name="hchti-exit-not-done/hti-proc-not-done-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-procedure.html">ACC HTI Procedure</a></p></div><p><b>basedOn</b>: <a href="Bundle-hti-exit-completed.html#ServiceRequest_hti-sr-exit-1">ServiceRequest Magnetic resonance imaging</a></p><p><b>status</b>: Not Done</p><p><b>statusReason</b>: <span title="Codes:{http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason did-not-attend}">Did not attend</span></p><p><b>code</b>: <span title="Codes:{http://snomed.info/sct 113091000}">Magnetic resonance imaging</span></p><p><b>subject</b>: <a href="Bundle-hti-exit-completed.html#Patient_hti-patient-1">Anonymous Patient (no stated gender), DoB: 1980-05-12 ( https://standards.digital.health.nz/ns/nhi-id#NHI#ZZZ0016 (use: official))</a></p></blockquote><a name="https-//api.acc.co.nz/fhir/Patient/hti-patient-1"> </a><a name="Patient_hti-patient-1"> </a><a name="hcPatient_hti-patient-1"> </a><hr/><p>Entry 3 - fullUrl = https://api.acc.co.nz/fhir/Patient/hti-patient-1</p><p>Resource Patient:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-patient-1"> </a><a name="hchti-exit-not-done/hti-patient-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-patient.html">ACC HTI Patient</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Anonymous Patient (no stated gender), DoB: 1980-05-12 ( https://standards.digital.health.nz/ns/nhi-id#NHI#ZZZ0016 (use: official))</p><hr/></blockquote><a name="https-//api.acc.co.nz/fhir/Organization/hti-supplier-1"> </a><a name="Organization_hti-supplier-1"> </a><a name="hcOrganization_hti-supplier-1"> </a><hr/><p>Entry 4 - fullUrl = https://api.acc.co.nz/fhir/Organization/hti-supplier-1</p><p>Resource Organization:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-supplier-1"> </a><a name="hchti-exit-not-done/hti-supplier-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-organization.html">ACC HTI Supplier Organization</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Example Imaging Ltd (http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id#G12345)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Other Id (see the one above)">Other Id:</td><td colspan="3">HPIOrganization/G00001-G</td></tr></table></blockquote><a name="https-//api.acc.co.nz/fhir/Location/hti-facility-1"> </a><a name="Location_hti-facility-1"> </a><a name="hcLocation_hti-facility-1"> </a><hr/><p>Entry 5 - fullUrl = https://api.acc.co.nz/fhir/Location/hti-facility-1</p><p>Resource Location:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-facility-1"> </a><a name="hchti-exit-not-done/hti-facility-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-location.html">ACC HTI Facility</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Example Imaging - Wellington (http://hl7.org.nz/fhir/NamingSystem/acc-facility-id#F1234)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Other Id (see the one above)">Other Id:</td><td colspan="3">HPIFacility/F0K068-D</td></tr></table></blockquote><a name="https-//api.acc.co.nz/fhir/Practitioner/hti-referrer-1"> </a><a name="Practitioner_hti-referrer-1"> </a><a name="hcPractitioner_hti-referrer-1"> </a><hr/><p>Entry 6 - fullUrl = https://api.acc.co.nz/fhir/Practitioner/hti-referrer-1</p><p>Resource Practitioner:</p><blockquote><p class="res-header-id"/><a name="hti-exit-not-done/hti-referrer-1"> </a><a name="hchti-exit-not-done/hti-referrer-1"> </a><div style="display: inline-block; background-color: #d9e0e7; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-acc-hti-practitioner.html">ACC HTI Practitioner</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Anonymous Practitioner (http://hl7.org.nz/fhir/NamingSystem/acc-provider-id#J99966)</p><hr/><table class="grid" data-fhir="generated"><tr><td style="background-color: #f3f5da" title="Other Id (see the one above)">Other Id:</td><td colspan="3">HPIProvider/99ZZZZ</td></tr></table></blockquote></div>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+  
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

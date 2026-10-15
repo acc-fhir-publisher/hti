@@ -1,0 +1,6 @@
+URL,Version,Status,OIDs,Name,Title,Description,Used
+http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason,0.1.0,draft,,AccHtiReferralDeclineReason,HTI Referral Decline Reason,"Coded reasons an HTI supplier declined a referral.",
+http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason,0.1.0,draft,,AccHtiReportDelayReason,HTI Report Delay Reason,"Reasons a radiology report was provided outside the agreed timeframe.",
+http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type,0.1.0,draft,,AccHtiReportType,HTI Report Type,"DiagnosticReport.code for HTI.",
+http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason,0.1.0,draft,,AccHtiServiceNotCompletedReason,HTI Service Not Completed Reason,"Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
+http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason,0.1.0,draft,,AccHtiServiceVarianceReason,HTI Service Variance Reason,"Reasons the delivered procedure differs from the requested procedure.",

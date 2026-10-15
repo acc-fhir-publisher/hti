@@ -1,0 +1,323 @@
+{
+  "package": "hl7.org.nz.fhir.ig.hti",
+  "version": "0.1.0",
+  "fhirVersion": "4.0.1",
+  "extensions": [
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type",
+      "title": "Adverse Event Type",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date",
+      "title": "First Client Contact Attempt Date",
+      "types": [
+        "date"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description",
+      "title": "Delivered Non-Core Service Description",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date",
+      "title": "Referral Decision Date",
+      "types": [
+        "date"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason",
+      "title": "Referral Decline Reason",
+      "types": [
+        "CodeableConcept",
+        "string",
+        "Extension",
+        "Coding",
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other",
+      "title": "Referral Decline Reason - Other",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date",
+      "title": "Referral Received Date",
+      "types": [
+        "date"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-comparison",
+      "title": "Report Comparison",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-delay-reason",
+      "title": "Report Delay Reason",
+      "types": [
+        "CodeableConcept",
+        "string",
+        "Extension",
+        "Coding",
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings",
+      "title": "Report Findings",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason",
+      "title": "Service Not Completed Reason - Other",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason",
+      "title": "Service Variance Reason",
+      "types": [
+        "CodeableConcept",
+        "string",
+        "Extension",
+        "Coding",
+        "string"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other",
+      "title": "Service Variance Reason - Other",
+      "types": [
+        "string"
+      ]
+    }
+  ],
+  "profiles": {
+    "DiagnosticReport": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport",
+        "title": "ACC HTI DiagnosticReport"
+      }
+    ],
+    "Bundle": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle",
+        "title": "ACC HTI Referral Decline Bundle"
+      }
+    ],
+    "Location": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location",
+        "title": "ACC HTI Facility"
+      }
+    ],
+    "Organization": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization",
+        "title": "ACC HTI Supplier Organization"
+      }
+    ],
+    "Patient": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient",
+        "title": "ACC HTI Patient"
+      }
+    ],
+    "Practitioner": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-practitioner",
+        "title": "ACC HTI Practitioner"
+      }
+    ],
+    "Procedure": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure",
+        "title": "ACC HTI Procedure"
+      }
+    ],
+    "ServiceRequest": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest",
+        "title": "ACC HTI ServiceRequest (base)"
+      },
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline",
+        "title": "ACC HTI ServiceRequest - Referral Decline"
+      },
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit",
+        "title": "ACC HTI ServiceRequest - Exit"
+      }
+    ]
+  },
+  "usage": {
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type": [
+      "Procedure"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date": [
+      "Bundle.entry.resource",
+      "ServiceRequest"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description": [
+      "Procedure"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date": [
+      "Bundle.entry.resource",
+      "ServiceRequest"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason": [
+      "Bundle.entry.resource",
+      "ServiceRequest"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other": [
+      "ServiceRequest"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date": [
+      "Bundle.entry.resource",
+      "ServiceRequest"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-comparison": [
+      "Bundle.entry.resource",
+      "DiagnosticReport"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-delay-reason": [
+      "DiagnosticReport"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings": [
+      "Bundle.entry.resource",
+      "DiagnosticReport"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason": [
+      "Procedure"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason": [
+      "Bundle.entry.resource",
+      "Procedure"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other": [
+      "Procedure"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/additional-authorisation": [
+      "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/alias-type": [
+      "Location.alias",
+      "Organization.alias"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/condition-on-practice": [
+      "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/death-date": [
+      "Practitioner"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/dhb": [
+      "Location",
+      "Patient"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/domicile-code": [
+      "Patient"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/educational-qualification": [
+      "Practitioner"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/established": [
+      "Location",
+      "Organization"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/funded-programme": [
+      "Location",
+      "Organization"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship": [
+      "Patient"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/nz-ethnicity": [
+      "Patient",
+      "Practitioner"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/nz-iwi": [
+      "Patient",
+      "Practitioner"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/pho": [
+      "Location",
+      "Patient"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/registration-initial-date": [
+      "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/registration-status-code": [
+      "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/scope-of-practice": [
+      "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth": [
+      "Patient"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice-explanation": [
+      "StructureDefinition.snapshot.element.constraint"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-isCommonBinding": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet": [
+      "StructureDefinition.snapshot.element.binding"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
+      "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/regex": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/structuredefinition-hierarchy": [
+      "StructureDefinition.snapshot.element.type"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name": [
+      "ImplementationGuide.definition.page",
+      "ImplementationGuide.definition.page.page"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter": [
+      "ImplementationGuide.definition"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
+      "ImplementationGuide.dependsOn"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
+      "ImplementationGuide.definition.resource"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/snapshot-base-version": [
+      "StructureDefinition.snapshot"
+    ],
+    "http://hl7.org/fhir/tools/StructureDefinition/type-profile-constraints": [
+      "StructureDefinition.snapshot.element.type.profile"
+    ]
+  }
+}

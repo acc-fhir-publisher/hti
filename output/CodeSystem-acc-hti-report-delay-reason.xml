@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="acc-hti-report-delay-reason"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem acc-hti-report-delay-reason</b></p><a name="acc-hti-report-delay-reason"> </a><a name="hcacc-hti-report-delay-reason"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">radiologist-delay<a name="acc-hti-report-delay-reason-radiologist-delay"> </a></td><td>Radiologist delay</td><td>Delay due to radiologist completion/sign-off timing.</td></tr><tr><td style="white-space:nowrap">administration-delay<a name="acc-hti-report-delay-reason-administration-delay"> </a></td><td>Administration delay</td><td>Delay due to administrative processing or sending.</td></tr><tr><td style="white-space:nowrap">technical-issue<a name="acc-hti-report-delay-reason-technical-issue"> </a></td><td>Technical issue</td><td>Delay due to a system, integration or technical issue.</td></tr><tr><td style="white-space:nowrap">report-correction-required<a name="acc-hti-report-delay-reason-report-correction-required"> </a></td><td>Report correction required</td><td>Delay due to an amendment or correction requirement.</td></tr><tr><td style="white-space:nowrap">other<a name="acc-hti-report-delay-reason-other"> </a></td><td>Other</td><td>Other reason.</td></tr></table></div>
+  </text>
+  <url value="http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason"/>
+  <version value="0.1.0"/>
+  <name value="AccHtiReportDelayReason"/>
+  <title value="HTI Report Delay Reason"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-10-16"/>
+  <publisher value="Accident Compensation Corporation"/>
+  <contact>
+    <name value="Accident Compensation Corporation"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.acc.co.nz"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="integrationsupport@acc.co.nz"/>
+    </telecom>
+  </contact>
+  <description value="Reasons a radiology report was provided outside the agreed timeframe."/>
+  <copyright value="ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="5"/>
+  <concept>
+    <code value="radiologist-delay"/>
+    <display value="Radiologist delay"/>
+    <definition value="Delay due to radiologist completion/sign-off timing."/>
+  </concept>
+  <concept>
+    <code value="administration-delay"/>
+    <display value="Administration delay"/>
+    <definition value="Delay due to administrative processing or sending."/>
+  </concept>
+  <concept>
+    <code value="technical-issue"/>
+    <display value="Technical issue"/>
+    <definition value="Delay due to a system, integration or technical issue."/>
+  </concept>
+  <concept>
+    <code value="report-correction-required"/>
+    <display value="Report correction required"/>
+    <definition value="Delay due to an amendment or correction requirement."/>
+  </concept>
+  <concept>
+    <code value="other"/>
+    <display value="Other"/>
+    <definition value="Other reason."/>
+  </concept>
+</CodeSystem>

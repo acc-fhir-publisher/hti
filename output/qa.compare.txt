@@ -1,0 +1,294 @@
+HTI : Validation Results
+=========================================
+
+err = 0, warn = 60, info = 50, broken links = 0
+$--
+Generated $--. FHIR version $-- for hl7.org.nz.fhir.ig.hti#$-- (canonical = http://hl7.org.nz/fhir)
+ Build Errors : 0 / 12 / 0
+ /ig/fsh-generated/resources/Bundle-hti-exit-completed : 0 / 6 / 31
+ /ig/fsh-generated/resources/Bundle-hti-exit-not-done : 0 / 4 / 20
+ /ig/fsh-generated/resources/Bundle-hti-exit-stopped : 0 / 6 / 31
+ /ig/fsh-generated/resources/Bundle-hti-referral-decline : 0 / 4 / 17
+ /ig/fsh-generated/resources/CodeSystem-acc-hti-referral-decline-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/CodeSystem-acc-hti-report-delay-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/CodeSystem-acc-hti-report-type : 0 / 1 / 2
+ /ig/fsh-generated/resources/CodeSystem-acc-hti-service-not-completed-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/CodeSystem-acc-hti-service-variance-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/ImplementationGuide-hl7.org.nz.fhir.ig.hti : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-adverse-event-type : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-diagnosticreport : 0 / 0 / 6
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-exit-bundle : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-first-client-contact-attempt-date : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-location : 0 / 1 / 4
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-non-core-service-description : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-organization : 0 / 0 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-patient : 0 / 0 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-practitioner : 0 / 0 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-procedure : 0 / 0 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decision-date : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-bundle : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason-other : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-received-date : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-comparison : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-delay-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-findings : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-not-completed-other-reason : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason : 0 / 0 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason-other : 0 / 1 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest : 0 / 4 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline : 0 / 1 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-exit : 0 / 1 / 3
+ /ig/fsh-generated/resources/ValueSet-acc-hti-not-done-reason : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-referral-decline-reason : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-report-delay-reason : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-report-type : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-service-not-completed-reason : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-service-variance-reason : 0 / 1 / 1
+ /ig/fsh-generated/resources/ValueSet-acc-hti-stopped-reason : 0 / 1 / 1
+</table>
+
+== n/a ==
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 176
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
+WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
+WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide
+WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in the produced implementation guide
+
+
+== fsh-generated/resources/Bundle-hti-exit-completed.json ==
+WARNING: Bundle/hti-exit-completed: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
+INFORMATION: Bundle/hti-exit-completed: Bundle.entry[1].resource.extension[0].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason|0.1.0
+INFORMATION: Bundle/hti-exit-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.1.0
+INFORMATION: Bundle/hti-exit-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
+WARNING: Bundle/hti-exit-completed: Bundle.entry[4].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
+WARNING: Bundle/hti-exit-completed: Bundle.entry[5].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
+WARNING: Bundle/hti-exit-completed: Bundle.entry[6].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+WARNING: Bundle/hti-exit-completed: Bundle.entry[7].resource/*Practitioner/hti-radiologist-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+WARNING: Bundle/hti-exit-completed: Bundle.entry[8].resource/*Practitioner/hti-report-provider-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+
+
+== fsh-generated/resources/Bundle-hti-exit-not-done.json ==
+WARNING: Bundle/hti-exit-not-done: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
+INFORMATION: Bundle/hti-exit-not-done: Bundle.entry[1].resource/*Procedure/hti-proc-not-done-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason|0.1.0
+WARNING: Bundle/hti-exit-not-done: Bundle.entry[3].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
+WARNING: Bundle/hti-exit-not-done: Bundle.entry[4].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
+WARNING: Bundle/hti-exit-not-done: Bundle.entry[5].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+
+
+== fsh-generated/resources/Bundle-hti-exit-stopped.json ==
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
+INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[1].resource/*Procedure/hti-proc-stopped-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason|0.1.0
+INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.1.0
+INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[4].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[5].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[6].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[7].resource/*Practitioner/hti-radiologist-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+WARNING: Bundle/hti-exit-stopped: Bundle.entry[8].resource/*Practitioner/hti-report-provider-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+
+
+== fsh-generated/resources/Bundle-hti-referral-decline.json ==
+INFORMATION: Bundle/hti-referral-decline: Bundle.entry[0].resource.extension[2].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason|0.1.0
+WARNING: Bundle/hti-referral-decline: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
+WARNING: Bundle/hti-referral-decline: Bundle.entry[2].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
+WARNING: Bundle/hti-referral-decline: Bundle.entry[3].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
+WARNING: Bundle/hti-referral-decline: Bundle.entry[4].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+
+
+== fsh-generated/resources/CodeSystem-acc-hti-referral-decline-reason.json ==
+INFORMATION: CodeSystem/acc-hti-referral-decline-reason: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+WARNING: Resource: The resource CodeSystem/acc-hti-referral-decline-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-acc-hti-report-delay-reason.json ==
+INFORMATION: CodeSystem/acc-hti-report-delay-reason: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+WARNING: Resource: The resource CodeSystem/acc-hti-report-delay-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-acc-hti-report-type.json ==
+INFORMATION: CodeSystem/acc-hti-report-type: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+WARNING: Resource: The resource CodeSystem/acc-hti-report-type should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-acc-hti-service-not-completed-reason.json ==
+INFORMATION: CodeSystem/acc-hti-service-not-completed-reason: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+WARNING: Resource: The resource CodeSystem/acc-hti-service-not-completed-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/CodeSystem-acc-hti-service-variance-reason.json ==
+INFORMATION: CodeSystem/acc-hti-service-variance-reason: CodeSystem: Most code systems defined in HL7 IGs will need to move to THO later during the process. Consider giving this code system a THO URL now (See https://confluence.hl7.org/display/TSMG/Terminology+Play+Book, and/or talk to TSMG)
+WARNING: Resource: The resource CodeSystem/acc-hti-service-variance-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ImplementationGuide-hl7.org.nz.fhir.ig.hti.json ==
+WARNING: ImplementationGuide/hl7.org.nz.fhir.ig.hti: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package hl7.terminology.r4#5.5.0 released on 2024-03-09, but the most recent appropriate version is 7.4.0. This reference is getting old and the more recent version should be considered
+INFORMATION: Resource: The resource ImplementationGuide/hl7.org.nz.fhir.ig.hti could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-adverse-event-type.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-adverse-event-type could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-diagnosticreport.json ==
+INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.3.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
+INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.snapshot.element[19].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.1.0
+INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.differential.element[7].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.1.0
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-diagnosticreport could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-exit-bundle.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-exit-bundle could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-first-client-contact-attempt-date.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-first-client-contact-attempt-date could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-location.json ==
+INFORMATION: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[39].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.3.0 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[42].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-non-core-service-description.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-non-core-service-description could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-organization.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-patient.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-patient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-practitioner.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-practitioner'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-procedure.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-procedure could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-referral-decision-date.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decision-date could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-bundle.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline-bundle could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason-other.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline-reason-other could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-referral-received-date.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-received-date could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-report-comparison.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-report-comparison could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-report-delay-reason.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-report-delay-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-delay-reason'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-report-findings.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-report-findings could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-service-not-completed-other-reason.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-not-completed-other-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-variance-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason-other.json ==
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-variance-reason-other could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other'): The Implementation Guide contains no examples for this extension
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-servicerequest.json ==
+WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[42].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
+WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[0].constraint[6]: hti-sr-1: The left side is inherently a collection, and so the expression 'extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date').value >= extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date').value' may fail or return false if there is more than one item in the content being evaluated
+WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[0].constraint[6]: hti-sr-1: The right side is inherently a collection, and so this expression 'extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date').value >= extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date').value' may fail or return false if there is more than one item in the content being evaluated
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest'): The Implementation Guide contains no examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline.json ==
+WARNING: StructureDefinition/acc-hti-servicerequest-decline: StructureDefinition.snapshot.element[45].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest-decline could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-exit.json ==
+WARNING: StructureDefinition/acc-hti-servicerequest-exit: StructureDefinition.snapshot.element[42].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
+INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest-exit could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit'): The Implementation Guide contains no explicitly linked examples for this profile
+
+
+== fsh-generated/resources/ValueSet-acc-hti-not-done-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-not-done-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-procedure.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-procedure should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-procedure-status.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-procedure-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-referral-decline-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-referral-decline-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-report-delay-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-report-delay-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-report-type.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-report-type should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-service-not-completed-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-service-not-completed-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-service-variance-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-service-variance-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/ValueSet-acc-hti-stopped-reason.json ==
+WARNING: Resource: The resource ValueSet/acc-hti-stopped-reason should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+

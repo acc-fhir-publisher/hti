@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+<link href="assets/css/logos.css" rel="stylesheet"/>
+<link href="assets/css/colours.css" rel="stylesheet" />
+<link href="assets/css/fonts.css" rel="stylesheet" />
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+
+    <style type="text/css">h2{--heading-prefix:"9"}
+    h3,h4,h5,h6{--heading-prefix:"9.0"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+        <!-- Placeholder for child template header declarations -->
+
+<div id="acc-logo">
+  <img alt="Accident Compensation Corporation" src="assets/images/acc-logo.png" height="80" />
+</div>
+
+<div id="hiso-logo">
+  <img alt="HISO" src="assets/images/hiso-logo.png" height="80" />
+</div>
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li><a href="index.html">IG Home</a></li>
+  <li><a href="usecases.html">Submission Types</a></li>
+  <li><a href="profiles.html">Profiles</a></li>
+  <li><a href="mapping.html">Mapping</a></li>
+  <li><a href="business-rules.html">Business Rules</a></li>
+  <li><a href="terminology.html">Terminology</a></li>
+  <li><a href="identifiers.html">Identifiers</a></li>
+  <li><a href="open-issues.html">Open Issues</a></li>
+  <li><a href="toc.html">Table of Contents</a></li>
+  <li><a href="artifacts.html">Artifact Index</a></li>
+</ul>
+
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><b>Artifacts Summary</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<style type="text/css">
+h2:before{color:silver;counter-increment:section;content:var(--heading-prefix) " ";}
+h3:before{color:silver;counter-increment:sub-section;content:var(--heading-prefix) "." counter(sub-section) " ";}
+h4:before{color:silver;counter-increment:composite;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) " ";}
+h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) " ";}
+h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
+</style>
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <h2>Artifacts Summary</h2>
+  
+  
+  
+  <!--DO NOT EDIT THIS FILE - It is generated by https://github.com/HL7/ig-template-base/blob/master/scripts/createArtifactSummary.xslt and any changes made will be overwritten--><div xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:f="http://hl7.org/fhir"
+     xmlns:html="http://www.w3.org/1999/xhtml"
+     class="markdown-toc">
+   <p>Contents:</p>
+   <ul>
+      <li>
+         <a href="#1">Structures: Resource Profiles</a>
+      </li>
+      <li>
+         <a href="#2">Structures: Extension Definitions</a>
+      </li>
+      <li>
+         <a href="#3">Terminology: Value Sets</a>
+      </li>
+      <li>
+         <a href="#4">Terminology: Code Systems</a>
+      </li>
+      <li>
+         <a href="#5">Example: Example Instances</a>
+      </li>
+   </ul>
+</div>
+<div xmlns="http://www.w3.org/1999/xhtml"
+     xmlns:f="http://hl7.org/fhir"
+     xmlns:html="http://www.w3.org/1999/xhtml">
+   <p>This page provides a list of the FHIR artifacts defined as part of this implementation guide.</p>
+   <a name="1"> </a>
+   <h3>Structures: Resource Profiles </h3>
+    <p>These define constraints on FHIR resources for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-diagnosticreport.html"
+                  title="StructureDefinition/acc-hti-diagnosticreport">ACC HTI DiagnosticReport</a>
+            </td>
+            <td>
+<p>Metadata and key content of the radiology report produced for the HTI procedure. The PDF report itself is out of scope.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-exit-bundle.html"
+                  title="StructureDefinition/acc-hti-exit-bundle">ACC HTI Exit Bundle</a>
+            </td>
+            <td>
+<p>Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-location.html"
+                  title="StructureDefinition/acc-hti-location">ACC HTI Facility</a>
+            </td>
+            <td>
+<p>The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-patient.html"
+                  title="StructureDefinition/acc-hti-patient">ACC HTI Patient</a>
+            </td>
+            <td>
+<p>The client receiving, or intended to receive, the HTI service. Provides NHI and/or date of birth for client and claim matching.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-practitioner.html"
+                  title="StructureDefinition/acc-hti-practitioner">ACC HTI Practitioner</a>
+            </td>
+            <td>
+<p>A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID is mandatory; HPI CPN is optional.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-procedure.html"
+                  title="StructureDefinition/acc-hti-procedure">ACC HTI Procedure</a>
+            </td>
+            <td>
+<p>The imaging procedure delivered, attempted (stopped) or planned but not done, as part of the HTI pathway.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-referral-decline-bundle.html"
+                  title="StructureDefinition/acc-hti-referral-decline-bundle">ACC HTI Referral Decline Bundle</a>
+            </td>
+            <td>
+<p>Submitted when the supplier declines an HTI referral; no service or report information is present.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-servicerequest.html"
+                  title="StructureDefinition/acc-hti-servicerequest">ACC HTI ServiceRequest (base)</a>
+            </td>
+            <td>
+<p>Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Exit and Referral Decline profiles.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-servicerequest-exit.html"
+                  title="StructureDefinition/acc-hti-servicerequest-exit">ACC HTI ServiceRequest - Exit</a>
+            </td>
+            <td>
+<p>The accepted HTI referral, as submitted in an HTI Exit bundle.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-servicerequest-decline.html"
+                  title="StructureDefinition/acc-hti-servicerequest-decline">ACC HTI ServiceRequest - Referral Decline</a>
+            </td>
+            <td>
+<p>An HTI referral declined by the supplier, with the decline reason.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-organization.html"
+                  title="StructureDefinition/acc-hti-organization">ACC HTI Supplier Organization</a>
+            </td>
+            <td>
+<p>The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="2"> </a>
+   <h3>Structures: Extension Definitions </h3>
+    <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-adverse-event-type.html"
+                  title="StructureDefinition/acc-hti-adverse-event-type">Adverse Event Type</a>
+            </td>
+            <td>
+<p>Free-text description of a self-identified adverse event (SC-043).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-non-core-service-description.html"
+                  title="StructureDefinition/acc-hti-non-core-service-description">Delivered Non-Core Service Description</a>
+            </td>
+            <td>
+<p>Description of a delivered non-core service (SC-029).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-first-client-contact-attempt-date.html"
+                  title="StructureDefinition/acc-hti-first-client-contact-attempt-date">First Client Contact Attempt Date</a>
+            </td>
+            <td>
+<p>Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-referral-decision-date.html"
+                  title="StructureDefinition/acc-hti-referral-decision-date">Referral Decision Date</a>
+            </td>
+            <td>
+<p>Date the supplier made a decision on the referral (SC-016).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-referral-decline-reason.html"
+                  title="StructureDefinition/acc-hti-referral-decline-reason">Referral Decline Reason</a>
+            </td>
+            <td>
+<p>Coded reason the supplier declined the referral (SC-018).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-referral-decline-reason-other.html"
+                  title="StructureDefinition/acc-hti-referral-decline-reason-other">Referral Decline Reason - Other</a>
+            </td>
+            <td>
+<p>Free-text decline reason when the coded reason is other (SC-019).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-referral-received-date.html"
+                  title="StructureDefinition/acc-hti-referral-received-date">Referral Received Date</a>
+            </td>
+            <td>
+<p>Date the HTI supplier received the referral (SC-008).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-report-comparison.html"
+                  title="StructureDefinition/acc-hti-report-comparison">Report Comparison</a>
+            </td>
+            <td>
+<p>Comparison with previous imaging (SC-044).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-report-delay-reason.html"
+                  title="StructureDefinition/acc-hti-report-delay-reason">Report Delay Reason</a>
+            </td>
+            <td>
+<p>Coded reason the report was provided outside the agreed timeframe (SC-039).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-report-findings.html"
+                  title="StructureDefinition/acc-hti-report-findings">Report Findings</a>
+            </td>
+            <td>
+<p>Body of the report describing what the radiologist observed (SC-045).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-service-not-completed-other-reason.html"
+                  title="StructureDefinition/acc-hti-service-not-completed-other-reason">Service Not Completed Reason - Other</a>
+            </td>
+            <td>
+<p>Free-text reason when Procedure.statusReason is other (SC-025).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-service-variance-reason.html"
+                  title="StructureDefinition/acc-hti-service-variance-reason">Service Variance Reason</a>
+            </td>
+            <td>
+<p>Coded reason the delivered procedure differs from the requested procedure (SC-031).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-service-variance-reason-other.html"
+                  title="StructureDefinition/acc-hti-service-variance-reason-other">Service Variance Reason - Other</a>
+            </td>
+            <td>
+<p>Free-text variance reason when the coded variance reason is other.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="3"> </a>
+   <h3>Terminology: Value Sets </h3>
+    <p>These define sets of codes used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-procedure.html"
+                  title="ValueSet/acc-hti-procedure">ACC HTI Procedure</a>
+            </td>
+            <td>
+<table>
+  <tbody>
+    <tr>
+      <td>DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005</td>
+      <td>Imaging (procedure)</td>
+      <td>is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.</td>
+    </tr>
+  </tbody>
+</table>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-not-done-reason.html"
+                  title="ValueSet/acc-hti-not-done-reason">HTI Not-Done Reason</a>
+            </td>
+            <td>
+<p>Reasons allowed when Procedure.status = not-done.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-procedure-status.html"
+                  title="ValueSet/acc-hti-procedure-status">HTI Procedure Status</a>
+            </td>
+            <td>
+<p>Procedure.status values allowed for HTI (Service Completion Code).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-referral-decline-reason.html"
+                  title="ValueSet/acc-hti-referral-decline-reason">HTI Referral Decline Reason</a>
+            </td>
+            <td>
+<p>HTI referral decline reasons.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-report-delay-reason.html"
+                  title="ValueSet/acc-hti-report-delay-reason">HTI Report Delay Reason</a>
+            </td>
+            <td>
+<p>HTI report delay reasons.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-report-type.html"
+                  title="ValueSet/acc-hti-report-type">HTI Report Type</a>
+            </td>
+            <td>
+<p>Single-value value set for DiagnosticReport.code.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-service-not-completed-reason.html"
+                  title="ValueSet/acc-hti-service-not-completed-reason">HTI Service Not Completed Reason</a>
+            </td>
+            <td>
+<p>All HTI service not completed reasons.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-service-variance-reason.html"
+                  title="ValueSet/acc-hti-service-variance-reason">HTI Service Variance Reason</a>
+            </td>
+            <td>
+<p>HTI service variance reasons.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-stopped-reason.html"
+                  title="ValueSet/acc-hti-stopped-reason">HTI Stopped Reason</a>
+            </td>
+            <td>
+<p>Reasons allowed when Procedure.status = stopped.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="4"> </a>
+   <h3>Terminology: Code Systems </h3>
+    <p>These define new code systems used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-referral-decline-reason.html"
+                  title="CodeSystem/acc-hti-referral-decline-reason">HTI Referral Decline Reason</a>
+            </td>
+            <td>
+<p>Coded reasons an HTI supplier declined a referral.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-report-delay-reason.html"
+                  title="CodeSystem/acc-hti-report-delay-reason">HTI Report Delay Reason</a>
+            </td>
+            <td>
+<p>Reasons a radiology report was provided outside the agreed timeframe.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-report-type.html"
+                  title="CodeSystem/acc-hti-report-type">HTI Report Type</a>
+            </td>
+            <td>
+<p>DiagnosticReport.code for HTI.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-service-not-completed-reason.html"
+                  title="CodeSystem/acc-hti-service-not-completed-reason">HTI Service Not Completed Reason</a>
+            </td>
+            <td>
+<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-service-variance-reason.html"
+                  title="CodeSystem/acc-hti-service-variance-reason">HTI Service Variance Reason</a>
+            </td>
+            <td>
+<p>Reasons the delivered procedure differs from the requested procedure.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="5"> </a>
+   <h3>Example: Example Instances </h3>
+    <p>These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-exit-completed.html" title="Bundle/hti-exit-completed">hti-exit-completed</a>
+            </td>
+            <td>
+<p>HTI Exit - procedure completed and reported, delivered procedure differs from requested (variance reason supplied).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-exit-not-done.html" title="Bundle/hti-exit-not-done">hti-exit-not-done</a>
+            </td>
+            <td>
+<p>HTI Exit - client did not attend; no DiagnosticReport.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-exit-stopped.html" title="Bundle/hti-exit-stopped">hti-exit-stopped</a>
+            </td>
+            <td>
+<p>HTI Exit - procedure stopped (claustrophobia); a report is still produced.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-referral-decline.html"
+                  title="Bundle/hti-referral-decline">hti-referral-decline</a>
+            </td>
+            <td>
+<p>HTI Referral Decline - client could not be contacted.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+</div>
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+  
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="acc-hti-referral-decline-reason"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem acc-hti-referral-decline-reason</b></p><a name="acc-hti-referral-decline-reason"> </a><a name="hcacc-hti-referral-decline-reason"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">incomplete-referral<a name="acc-hti-referral-decline-reason-incomplete-referral"> </a></td><td>Incomplete referral</td><td>Referral does not contain required information.</td></tr><tr><td style="white-space:nowrap">inappropriate-referral<a name="acc-hti-referral-decline-reason-inappropriate-referral"> </a></td><td>Inappropriate referral</td><td>Referral is not clinically appropriate for the requested HTI service.</td></tr><tr><td style="white-space:nowrap">client-not-contactable<a name="acc-hti-referral-decline-reason-client-not-contactable"> </a></td><td>Client could not be contacted</td><td>Supplier could not contact the client after agreed attempts.</td></tr><tr><td style="white-space:nowrap">client-declined<a name="acc-hti-referral-decline-reason-client-declined"> </a></td><td>Client declined</td><td>Client declined to proceed with the service (prior to service occurring).</td></tr><tr><td style="white-space:nowrap">not-eligible<a name="acc-hti-referral-decline-reason-not-eligible"> </a></td><td>Not eligible</td><td>Referral does not meet eligibility or contractual entry criteria.</td></tr><tr><td style="white-space:nowrap">acc-prior-approval-declined<a name="acc-hti-referral-decline-reason-acc-prior-approval-declined"> </a></td><td>ACC prior approval declined</td><td>ACC prior approval was declined or not available.</td></tr><tr><td style="white-space:nowrap">other<a name="acc-hti-referral-decline-reason-other"> </a></td><td>Other</td><td>Other reason - free-text description required.</td></tr></table></div>
+  </text>
+  <url value="http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason"/>
+  <version value="0.1.0"/>
+  <name value="AccHtiReferralDeclineReason"/>
+  <title value="HTI Referral Decline Reason"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-10-16"/>
+  <publisher value="Accident Compensation Corporation"/>
+  <contact>
+    <name value="Accident Compensation Corporation"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.acc.co.nz"/>
+    </telecom>
+    <telecom>
+      <system value="email"/>
+      <value value="integrationsupport@acc.co.nz"/>
+    </telecom>
+  </contact>
+  <description value="Coded reasons an HTI supplier declined a referral."/>
+  <copyright value="ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."/>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="7"/>
+  <concept>
+    <code value="incomplete-referral"/>
+    <display value="Incomplete referral"/>
+    <definition value="Referral does not contain required information."/>
+  </concept>
+  <concept>
+    <code value="inappropriate-referral"/>
+    <display value="Inappropriate referral"/>
+    <definition value="Referral is not clinically appropriate for the requested HTI service."/>
+  </concept>
+  <concept>
+    <code value="client-not-contactable"/>
+    <display value="Client could not be contacted"/>
+    <definition value="Supplier could not contact the client after agreed attempts."/>
+  </concept>
+  <concept>
+    <code value="client-declined"/>
+    <display value="Client declined"/>
+    <definition value="Client declined to proceed with the service (prior to service occurring)."/>
+  </concept>
+  <concept>
+    <code value="not-eligible"/>
+    <display value="Not eligible"/>
+    <definition value="Referral does not meet eligibility or contractual entry criteria."/>
+  </concept>
+  <concept>
+    <code value="acc-prior-approval-declined"/>
+    <display value="ACC prior approval declined"/>
+    <definition value="ACC prior approval was declined or not available."/>
+  </concept>
+  <concept>
+    <code value="other"/>
+    <display value="Other"/>
+    <definition value="Other reason - free-text description required."/>
+  </concept>
+</CodeSystem>

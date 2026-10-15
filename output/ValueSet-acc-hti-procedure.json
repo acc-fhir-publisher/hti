@@ -1,0 +1,39 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "acc-hti-procedure",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-procedure</b></p><a name=\"acc-hti-procedure\"> </a><a name=\"hcacc-hti-procedure\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span> where concept  is-a 363679005 (Imaging)</li></ul></div>"
+  },
+  "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure",
+  "version" : "0.1.0",
+  "name" : "AccHtiProcedureVS",
+  "title" : "ACC HTI Procedure",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-10-16",
+  "publisher" : "Accident Compensation Corporation",
+  "contact" : [{
+    "name" : "Accident Compensation Corporation",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.acc.co.nz"
+    },
+    {
+      "system" : "email",
+      "value" : "integrationsupport@acc.co.nz"
+    }]
+  }],
+  "description" : "DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.",
+  "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
+  "compose" : {
+    "include" : [{
+      "system" : "http://snomed.info/sct",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "is-a",
+        "value" : "363679005"
+      }]
+    }]
+  }
+}
