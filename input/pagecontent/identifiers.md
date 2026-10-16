@@ -1,3 +1,5 @@
+Identifier systems used in this guide.
+
 | Identifier | System | Element | Card. |
 |---|---|---|---|
 | ACC45 claim number | `https://standards.digital.health.nz/ns/acc-45-number` | ServiceRequest.identifier | 1..1 |

@@ -1,3 +1,5 @@
+Mapping of source form fields to FHIR elements.
+
 | SC ID | HTI field | Exit | Decline | FHIR element |
 |---|---|---|---|---|
 | SC-001 | Service Type | - | - | Implied by bundle profile |

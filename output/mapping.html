@@ -146,41 +146,252 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>| SC ID | HTI field | Exit | Decline | FHIR element |
-|—|—|—|—|—|
-| SC-001 | Service Type | - | - | Implied by bundle profile |
-| SC-002 | ACC Claim Number | Y | Y | ServiceRequest.identifier[claimNumber] |
-| SC-003 | Client DOB | Y | Y | Patient.birthDate |
-| SC-004 | Client NHI | Y | Y | Patient.identifier[NHI] |
-| SC-005 | Supplier ID | Y | Y | ServiceRequest.performer -&gt; Organization.identifier[accVendorId] |
-| SC-007 | Facility ID | Y | Y | ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId] |
-| SC-008 | Referral Received Date | Y | Y | ServiceRequest.extension[referralReceivedDate] |
-| SC-009 | Referring Provider ID | Y | Y | ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId] |
-| SC-012 | Requested Procedure | Y | Y | ServiceRequest.code (SNOMED CT) |
-| SC-013 | Description of Requested Service | Y | Y | ServiceRequest.note.text |
-| SC-014 | Requested Side | - | - | n/a - procedure codes are site/laterality specific |
-| SC-015 | First client contact attempt date | - | Y | ServiceRequest.extension[firstClientContactAttemptDate] |
-| SC-016 | Referral Decision Date | Y | Y | ServiceRequest.extension[referralDecisionDate] |
-| SC-017 | Referral Outcome | - | - | Implied by bundle profile |
-| SC-018 | Decline Reason | - | Y | ServiceRequest.extension[declineReason] |
-| SC-019 | Decline Reason - Other | - | Y | ServiceRequest.extension[declineReasonOther] |
-| SC-024 | Service Not Completed Reason | Y | - | Procedure.status + Procedure.statusReason |
-| SC-025 | Service Not Completed - Other | Y | - | Procedure.extension[serviceNotCompletedOtherReason] |
-| SC-026 | Service Delivered Date | Y | - | Procedure.performedDateTime |
-| SC-027 | Delivered Procedure | Y | - | Procedure.code (SNOMED CT) |
-| SC-029 | Delivered Non-Core Service Description | Y | - | Procedure.extension[nonCoreServiceDescription] |
-| SC-030 | Delivered Side | - | - | n/a - in procedure code |
-| SC-031 | Service Variance Reason | Y | - | Procedure.extension[serviceVarianceReason] (+ …Other) |
-| SC-035 | Service Delivered Provider ID | Y | - | Procedure.performer.actor -&gt; Practitioner |
-| SC-037 | Report Completed Date | Y | - | DiagnosticReport.issued |
-| SC-038 | Report Received Date | - | - | System-derived by ACC API |
-| SC-039 | Report Delay Reason | Y | - | DiagnosticReport.extension[reportDelayReason] |
-| SC-040 | Report Provider ID | Y | - | DiagnosticReport.resultsInterpreter -&gt; Practitioner |
-| SC-042 | Imaging Technique | Y | - | Procedure.note.text |
-| SC-043 | Adverse Event Type | Y | - | Procedure.extension[adverseEventType] |
-| SC-044 | Report Comparison | Y | - | DiagnosticReport.extension[reportComparison] |
-| SC-045 | Report Findings | Y | - | DiagnosticReport.extension[reportFindings] |
-| SC-046 | Interpretation / Comment | Y | - | DiagnosticReport.conclusion |</p>
+<p>Mapping of source form fields to FHIR elements.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>SC ID</th>
+      <th>HTI field</th>
+      <th>Exit</th>
+      <th>Decline</th>
+      <th>FHIR element</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>SC-001</td>
+      <td>Service Type</td>
+      <td>-</td>
+      <td>-</td>
+      <td>Implied by bundle profile</td>
+    </tr>
+    <tr>
+      <td>SC-002</td>
+      <td>ACC Claim Number</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.identifier[claimNumber]</td>
+    </tr>
+    <tr>
+      <td>SC-003</td>
+      <td>Client DOB</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>Patient.birthDate</td>
+    </tr>
+    <tr>
+      <td>SC-004</td>
+      <td>Client NHI</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>Patient.identifier[NHI]</td>
+    </tr>
+    <tr>
+      <td>SC-005</td>
+      <td>Supplier ID</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.performer -&gt; Organization.identifier[accVendorId]</td>
+    </tr>
+    <tr>
+      <td>SC-007</td>
+      <td>Facility ID</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId]</td>
+    </tr>
+    <tr>
+      <td>SC-008</td>
+      <td>Referral Received Date</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.extension[referralReceivedDate]</td>
+    </tr>
+    <tr>
+      <td>SC-009</td>
+      <td>Referring Provider ID</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId]</td>
+    </tr>
+    <tr>
+      <td>SC-012</td>
+      <td>Requested Procedure</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.code (SNOMED CT)</td>
+    </tr>
+    <tr>
+      <td>SC-013</td>
+      <td>Description of Requested Service</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.note.text</td>
+    </tr>
+    <tr>
+      <td>SC-014</td>
+      <td>Requested Side</td>
+      <td>-</td>
+      <td>-</td>
+      <td>n/a - procedure codes are site/laterality specific</td>
+    </tr>
+    <tr>
+      <td>SC-015</td>
+      <td>First client contact attempt date</td>
+      <td>-</td>
+      <td>Y</td>
+      <td>ServiceRequest.extension[firstClientContactAttemptDate]</td>
+    </tr>
+    <tr>
+      <td>SC-016</td>
+      <td>Referral Decision Date</td>
+      <td>Y</td>
+      <td>Y</td>
+      <td>ServiceRequest.extension[referralDecisionDate]</td>
+    </tr>
+    <tr>
+      <td>SC-017</td>
+      <td>Referral Outcome</td>
+      <td>-</td>
+      <td>-</td>
+      <td>Implied by bundle profile</td>
+    </tr>
+    <tr>
+      <td>SC-018</td>
+      <td>Decline Reason</td>
+      <td>-</td>
+      <td>Y</td>
+      <td>ServiceRequest.extension[declineReason]</td>
+    </tr>
+    <tr>
+      <td>SC-019</td>
+      <td>Decline Reason - Other</td>
+      <td>-</td>
+      <td>Y</td>
+      <td>ServiceRequest.extension[declineReasonOther]</td>
+    </tr>
+    <tr>
+      <td>SC-024</td>
+      <td>Service Not Completed Reason</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.status + Procedure.statusReason</td>
+    </tr>
+    <tr>
+      <td>SC-025</td>
+      <td>Service Not Completed - Other</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.extension[serviceNotCompletedOtherReason]</td>
+    </tr>
+    <tr>
+      <td>SC-026</td>
+      <td>Service Delivered Date</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.performedDateTime</td>
+    </tr>
+    <tr>
+      <td>SC-027</td>
+      <td>Delivered Procedure</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.code (SNOMED CT)</td>
+    </tr>
+    <tr>
+      <td>SC-029</td>
+      <td>Delivered Non-Core Service Description</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.extension[nonCoreServiceDescription]</td>
+    </tr>
+    <tr>
+      <td>SC-030</td>
+      <td>Delivered Side</td>
+      <td>-</td>
+      <td>-</td>
+      <td>n/a - in procedure code</td>
+    </tr>
+    <tr>
+      <td>SC-031</td>
+      <td>Service Variance Reason</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.extension[serviceVarianceReason] (+ …Other)</td>
+    </tr>
+    <tr>
+      <td>SC-035</td>
+      <td>Service Delivered Provider ID</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.performer.actor -&gt; Practitioner</td>
+    </tr>
+    <tr>
+      <td>SC-037</td>
+      <td>Report Completed Date</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.issued</td>
+    </tr>
+    <tr>
+      <td>SC-038</td>
+      <td>Report Received Date</td>
+      <td>-</td>
+      <td>-</td>
+      <td>System-derived by ACC API</td>
+    </tr>
+    <tr>
+      <td>SC-039</td>
+      <td>Report Delay Reason</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.extension[reportDelayReason]</td>
+    </tr>
+    <tr>
+      <td>SC-040</td>
+      <td>Report Provider ID</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.resultsInterpreter -&gt; Practitioner</td>
+    </tr>
+    <tr>
+      <td>SC-042</td>
+      <td>Imaging Technique</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.note.text</td>
+    </tr>
+    <tr>
+      <td>SC-043</td>
+      <td>Adverse Event Type</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.extension[adverseEventType]</td>
+    </tr>
+    <tr>
+      <td>SC-044</td>
+      <td>Report Comparison</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.extension[reportComparison]</td>
+    </tr>
+    <tr>
+      <td>SC-045</td>
+      <td>Report Findings</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.extension[reportFindings]</td>
+    </tr>
+    <tr>
+      <td>SC-046</td>
+      <td>Interpretation / Comment</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>DiagnosticReport.conclusion</td>
+    </tr>
+  </tbody>
+</table>
 
 
 
@@ -201,7 +412,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

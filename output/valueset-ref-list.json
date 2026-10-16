@@ -18,8 +18,8 @@
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",

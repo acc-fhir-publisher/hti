@@ -1,3 +1,5 @@
+Code systems and value sets used in this guide.
+
 | Value set | Used by | Binding |
 |---|---|---|
 | [ACC HTI Procedure](ValueSet-acc-hti-procedure.html) | ServiceRequest.code, Procedure.code | required (DRAFT placeholder: SNOMED CT << 363679005 Imaging) |

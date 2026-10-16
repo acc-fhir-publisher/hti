@@ -1,4 +1,5 @@
 ### Enforced in profiles (FHIRPath invariants)
+
 | Key | Rule |
 |---|---|
 | hti-pat-1 | Patient must have NHI or birthDate (or both) |
@@ -16,6 +17,7 @@
 | (slices) | ACC Claim Number, ACC Vendor ID, ACC Provider ID, ACC Facility ID mandatory |
 
 ### Service completion mapping
+
 | Service Completion Code | Procedure.status | Procedure.statusReason |
 |---|---|---|
 | Completed | completed | - |

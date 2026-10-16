@@ -41,9 +41,9 @@
     "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
     "uses" : {
     },
-    "ValueSet-acc-hti-service-not-completed-reason.html" : "HTI Service Not Completed Reason",
+    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
     "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
-    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason"
+    "ValueSet-acc-hti-service-not-completed-reason.html" : "HTI Service Not Completed Reason"
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",

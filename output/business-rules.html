@@ -152,28 +152,98 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 </div>
 <h3 id="enforced-in-profiles-fhirpath-invariants">Enforced in profiles (FHIRPath invariants)</h3>
-<p>| Key | Rule |
-|—|—|
-| hti-pat-1 | Patient must have NHI or birthDate (or both) |
-| hti-sr-1 | Referral decision date &gt;= referral received date |
-| hti-srd-1 | Decline Reason - Other present iff decline reason = other |
-| hti-srd-2 | First contact attempt date required when decline reason = client-not-contactable |
-| hti-proc-1 | statusReason absent iff status = completed |
-| hti-proc-2 | not-done reasons: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other |
-| hti-proc-3 | stopped reasons: contraindication, claustrophobia, other |
-| hti-proc-4 | Service Not Completed - Other present iff statusReason = other |
-| hti-proc-5 | Variance Reason - Other present iff variance reason = other |
-| hti-proc-6 | Imaging technique and radiologist required unless not-done |
-| hti-exit-1 | DiagnosticReport absent iff Procedure.status = not-done |
-| hti-exit-2 | Variance reason required when Procedure.code differs from ServiceRequest.code |
-| (slices) | ACC Claim Number, ACC Vendor ID, ACC Provider ID, ACC Facility ID mandatory |</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Key</th>
+      <th>Rule</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>hti-pat-1</td>
+      <td>Patient must have NHI or birthDate (or both)</td>
+    </tr>
+    <tr>
+      <td>hti-sr-1</td>
+      <td>Referral decision date &gt;= referral received date</td>
+    </tr>
+    <tr>
+      <td>hti-srd-1</td>
+      <td>Decline Reason - Other present iff decline reason = other</td>
+    </tr>
+    <tr>
+      <td>hti-srd-2</td>
+      <td>First contact attempt date required when decline reason = client-not-contactable</td>
+    </tr>
+    <tr>
+      <td>hti-proc-1</td>
+      <td>statusReason absent iff status = completed</td>
+    </tr>
+    <tr>
+      <td>hti-proc-2</td>
+      <td>not-done reasons: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other</td>
+    </tr>
+    <tr>
+      <td>hti-proc-3</td>
+      <td>stopped reasons: contraindication, claustrophobia, other</td>
+    </tr>
+    <tr>
+      <td>hti-proc-4</td>
+      <td>Service Not Completed - Other present iff statusReason = other</td>
+    </tr>
+    <tr>
+      <td>hti-proc-5</td>
+      <td>Variance Reason - Other present iff variance reason = other</td>
+    </tr>
+    <tr>
+      <td>hti-proc-6</td>
+      <td>Imaging technique and radiologist required unless not-done</td>
+    </tr>
+    <tr>
+      <td>hti-exit-1</td>
+      <td>DiagnosticReport absent iff Procedure.status = not-done</td>
+    </tr>
+    <tr>
+      <td>hti-exit-2</td>
+      <td>Variance reason required when Procedure.code differs from ServiceRequest.code</td>
+    </tr>
+    <tr>
+      <td>(slices)</td>
+      <td>ACC Claim Number, ACC Vendor ID, ACC Provider ID, ACC Facility ID mandatory</td>
+    </tr>
+  </tbody>
+</table>
 
 <h3 id="service-completion-mapping">Service completion mapping</h3>
-<p>| Service Completion Code | Procedure.status | Procedure.statusReason |
-|—|—|—|
-| Completed | completed | - |
-| Did not attend / Client cancelled / Supplier cancelled / Unable to contact client / Service no longer required / Other | not-done | matching code |
-| Contraindication / Claustrophobia / Other | stopped | matching code |</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Service Completion Code</th>
+      <th>Procedure.status</th>
+      <th>Procedure.statusReason</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Completed</td>
+      <td>completed</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>Did not attend / Client cancelled / Supplier cancelled / Unable to contact client / Service no longer required / Other</td>
+      <td>not-done</td>
+      <td>matching code</td>
+    </tr>
+    <tr>
+      <td>Contraindication / Claustrophobia / Other</td>
+      <td>stopped</td>
+      <td>matching code</td>
+    </tr>
+  </tbody>
+</table>
 
 <h3 id="enforced-by-the-acc-api-not-expressible-in-profiles">Enforced by the ACC API (not expressible in profiles)</h3>
 <ul>
@@ -202,7 +272,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

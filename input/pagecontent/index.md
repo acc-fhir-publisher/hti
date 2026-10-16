@@ -13,6 +13,7 @@ It implements *SC - High Tech Imaging - FHIR Alignment* (v0.1, draft) and the co
 API design, authentication/authorisation, EOS persistence, downstream reporting and document (PDF) management.
 
 ### Core resources
+
 | Resource | HTI usage |
 |---|---|
 | [ServiceRequest](StructureDefinition-acc-hti-servicerequest.html) | Referral received and requested imaging procedure |

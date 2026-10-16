@@ -146,15 +146,54 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>| Value set | Used by | Binding |
-|—|—|—|
-| <a href="ValueSet-acc-hti-procedure.html">ACC HTI Procedure</a> | ServiceRequest.code, Procedure.code | required (DRAFT placeholder: SNOMED CT « 363679005 Imaging) |
-| <a href="ValueSet-acc-hti-procedure-status.html">HTI Procedure Status</a> | Procedure.status | required |
-| <a href="ValueSet-acc-hti-service-not-completed-reason.html">HTI Service Not Completed Reason</a> | Procedure.statusReason | required |
-| <a href="ValueSet-acc-hti-referral-decline-reason.html">HTI Referral Decline Reason</a> | decline reason extension | required |
-| <a href="ValueSet-acc-hti-service-variance-reason.html">HTI Service Variance Reason</a> | variance reason extension | required |
-| <a href="ValueSet-acc-hti-report-delay-reason.html">HTI Report Delay Reason</a> | report delay extension | required |
-| <a href="ValueSet-acc-hti-report-type.html">HTI Report Type</a> | DiagnosticReport.code | required (single value) |</p>
+<p>Code systems and value sets used in this guide.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Value set</th>
+      <th>Used by</th>
+      <th>Binding</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="ValueSet-acc-hti-procedure.html">ACC HTI Procedure</a></td>
+      <td>ServiceRequest.code, Procedure.code</td>
+      <td>required (DRAFT placeholder: SNOMED CT « 363679005 Imaging)</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-procedure-status.html">HTI Procedure Status</a></td>
+      <td>Procedure.status</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-service-not-completed-reason.html">HTI Service Not Completed Reason</a></td>
+      <td>Procedure.statusReason</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-referral-decline-reason.html">HTI Referral Decline Reason</a></td>
+      <td>decline reason extension</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-service-variance-reason.html">HTI Service Variance Reason</a></td>
+      <td>variance reason extension</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-report-delay-reason.html">HTI Report Delay Reason</a></td>
+      <td>report delay extension</td>
+      <td>required</td>
+    </tr>
+    <tr>
+      <td><a href="ValueSet-acc-hti-report-type.html">HTI Report Type</a></td>
+      <td>DiagnosticReport.code</td>
+      <td>required (single value)</td>
+    </tr>
+  </tbody>
+</table>
 
 <p>ACC service item codes (e.g. R11A, T30, X26) are contractual/billing constructs and are deliberately <strong>not</strong> used for the clinical procedure.</p>
 
@@ -177,7 +216,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

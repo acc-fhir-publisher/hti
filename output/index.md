@@ -8,7 +8,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.1.0 |
-| Draft as of 2026-10-15 | *Computable Name*:HTI |
+| Draft as of 2026-10-16 | *Computable Name*:HTI |
 
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
@@ -28,7 +28,15 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 
 ### Core resources
 
-| Resource | HTI usage | |—|—| | [ServiceRequest](StructureDefinition-acc-hti-servicerequest.md) | Referral received and requested imaging procedure | | [Procedure](StructureDefinition-acc-hti-procedure.md) | Imaging procedure delivered, stopped or not done | | [DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md) | Radiology report metadata/content | | [Patient](StructureDefinition-acc-hti-patient.md) | Client (NHI and/or DOB) | | [Organization](StructureDefinition-acc-hti-organization.md) | HTI supplier | | [Practitioner](StructureDefinition-acc-hti-practitioner.md) | Referrer, radiologist, report provider | | [Location](StructureDefinition-acc-hti-location.md) | Facility |
+| | |
+| :--- | :--- |
+| [ServiceRequest](StructureDefinition-acc-hti-servicerequest.md) | Referral received and requested imaging procedure |
+| [Procedure](StructureDefinition-acc-hti-procedure.md) | Imaging procedure delivered, stopped or not done |
+| [DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md) | Radiology report metadata/content |
+| [Patient](StructureDefinition-acc-hti-patient.md) | Client (NHI and/or DOB) |
+| [Organization](StructureDefinition-acc-hti-organization.md) | HTI supplier |
+| [Practitioner](StructureDefinition-acc-hti-practitioner.md) | Referrer, radiologist, report provider |
+| [Location](StructureDefinition-acc-hti-location.md) | Facility |
 
 
 
@@ -43,7 +51,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-10-15T23:17:48+00:00",
+  "date" : "2026-10-16T00:58:37+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

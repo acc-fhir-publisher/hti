@@ -146,16 +146,68 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>| Identifier | System | Element | Card. |
-|—|—|—|—|
-| ACC45 claim number | <code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/acc-45-number</code> | ServiceRequest.identifier | 1..1 |
-| NHI | <code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/nhi-id</code> | Patient.identifier | 0..1 (NHI or DOB) |
-| ACC Vendor ID | <code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id</code> <strong>(placeholder)</strong> | Organization.identifier | 1..1 |
-| HPI Organisation ID | <code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-organisation-id</code> | Organization.identifier | 0..1 |
-| ACC Provider ID | <code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</code> <strong>(placeholder)</strong> | Practitioner.identifier | 1..1 |
-| HPI CPN | <code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-person-id</code> | Practitioner.identifier | 0..1 |
-| ACC Facility ID | <code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-facility-id</code> <strong>(placeholder)</strong> | Location.identifier | 1..1 |
-| HPI Facility ID | <code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-facility-id</code> | Location.identifier | 0..1 |</p>
+<p>Identifier systems used in this guide.</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Identifier</th>
+      <th>System</th>
+      <th>Element</th>
+      <th>Card.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>ACC45 claim number</td>
+      <td><code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/acc-45-number</code></td>
+      <td>ServiceRequest.identifier</td>
+      <td>1..1</td>
+    </tr>
+    <tr>
+      <td>NHI</td>
+      <td><code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/nhi-id</code></td>
+      <td>Patient.identifier</td>
+      <td>0..1 (NHI or DOB)</td>
+    </tr>
+    <tr>
+      <td>ACC Vendor ID</td>
+      <td><code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id</code> <strong>(placeholder)</strong></td>
+      <td>Organization.identifier</td>
+      <td>1..1</td>
+    </tr>
+    <tr>
+      <td>HPI Organisation ID</td>
+      <td><code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-organisation-id</code></td>
+      <td>Organization.identifier</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>ACC Provider ID</td>
+      <td><code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</code> <strong>(placeholder)</strong></td>
+      <td>Practitioner.identifier</td>
+      <td>1..1</td>
+    </tr>
+    <tr>
+      <td>HPI CPN</td>
+      <td><code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-person-id</code></td>
+      <td>Practitioner.identifier</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>ACC Facility ID</td>
+      <td><code class="language-plaintext highlighter-rouge">http://hl7.org.nz/fhir/NamingSystem/acc-facility-id</code> <strong>(placeholder)</strong></td>
+      <td>Location.identifier</td>
+      <td>1..1</td>
+    </tr>
+    <tr>
+      <td>HPI Facility ID</td>
+      <td><code class="language-plaintext highlighter-rouge">https://standards.digital.health.nz/ns/hpi-facility-id</code></td>
+      <td>Location.identifier</td>
+      <td>0..1</td>
+    </tr>
+  </tbody>
+</table>
 
 
 
@@ -176,7 +228,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Thu, Oct 15, 2026 23:17+0000">2026-10-15</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
