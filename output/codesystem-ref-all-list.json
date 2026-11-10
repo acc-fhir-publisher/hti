@@ -1,7 +1,20 @@
 {
   "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureStatusReason",
+    "title" : "HTI Procedure Status Reason",
+    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
+    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason"
+  },
+  {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReferralDeclineReason",
     "title" : "HTI Referral Decline Reason",
@@ -12,7 +25,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReportDelayReason",
     "title" : "HTI Report Delay Reason",
@@ -23,7 +36,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReportType",
     "title" : "HTI Report Type",
@@ -33,21 +46,8 @@
     "ValueSet-acc-hti-report-type.html" : "HTI Report Type"
   },
   {
-    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason",
-    "version" : "0.1.0",
-    "status" : "draft",
-    "name" : "AccHtiServiceNotCompletedReason",
-    "title" : "HTI Service Not Completed Reason",
-    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
-    "uses" : {
-    },
-    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
-    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
-    "ValueSet-acc-hti-service-not-completed-reason.html" : "HTI Service Not Completed Reason"
-  },
-  {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiServiceVarianceReason",
     "title" : "HTI Service Variance Reason",
@@ -138,8 +138,8 @@
     "oids" : ["2.16.840.1.113883.4.642.4.58"],
     "uses" : {
     },
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/nhi-use-code" : "Valid use values for NHI",
-    "http://hl7.org/fhir/R4/valueset-identifier-use.html" : "IdentifierUse"
+    "http://hl7.org/fhir/R4/valueset-identifier-use.html" : "IdentifierUse",
+    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/nhi-use-code" : "Valid use values for NHI"
   },
   {
     "url" : "http://hl7.org/fhir/link-type",
@@ -235,21 +235,21 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
-    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
-    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
-    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
     "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
-    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
-    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
-    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+    "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure",
     "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
+    "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
     "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
-    "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure"
+    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
+    "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
+    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
+    "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
+    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/contactentity-type",

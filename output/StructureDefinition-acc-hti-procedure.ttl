@@ -10,15 +10,15 @@
   fhir:Resource.id [ fhir:value "acc-hti-procedure"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: StructureDefinition acc-hti-procedure</b></p><a name=\"acc-hti-procedure\"> </a><a name=\"hcacc-hti-procedure\"> </a><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"xhtTableBorder0\"><tr class=\"xhtRowBorder1\"><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"The logical name of the element\">Name</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Information about the use of the element\">Flags</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Minimum and Maximum # of times the element can appear in the instance\">Card.</a></th><th scope=\"col\" style=\"; width: 100px\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Reference to the type of the element\">Type</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Additional information about the element\">Description &amp; Constraints</a><span style=\"float: right\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/></a></span></th></tr><tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck1.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_resource.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Resource\" class=\"hierarchy\"/> <a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure\">Procedure</a><a name=\"Procedure\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/conformance-rules.html#constraints\" title=\"This element has or is affected by constraints ( hti-proc-1, hti-proc-2, hti-proc-3, hti-proc-4, hti-proc-5, hti-proc-6 )\" class=\"xhtConstraintStyle\">C</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/procedure.html\">Procedure</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"constraint\">Constraints: </span><span title=\"statusReason must be absent when status is 'completed' and present otherwise.\" class=\"xhtPieceBold constraint\">hti-proc-1</span><span class=\"constraint\">, </span><span title=\"When status is 'not-done', statusReason must be one of: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other.\" class=\"xhtPieceBold constraint\">hti-proc-2</span><span class=\"constraint\">, </span><span title=\"When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, other.\" class=\"xhtPieceBold constraint\">hti-proc-3</span><span class=\"constraint\">, </span><span title=\"Service Not Completed Reason - Other must be supplied if, and only if, statusReason is 'other'.\" class=\"xhtPieceBold constraint\">hti-proc-4</span><span class=\"constraint\">, </span><span title=\"Service Variance Reason - Other must be supplied if, and only if, the service variance reason is 'other'.\" class=\"xhtPieceBold constraint\">hti-proc-5</span><span class=\"constraint\">, </span><span title=\"Imaging technique (note) and the radiologist (performer) are required unless status is 'not-done'.\" class=\"xhtPieceBold constraint\">hti-proc-6</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck13.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_extension_simple.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Simple Extension\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension\">Slices for extension</a><a name=\"Procedure.extension\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceBold\">Slice: </span>Unordered, Open by value:url</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:serviceNotCompletedOtherReason\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason\">extension:serviceNotCompletedOtherReason</a><a name=\"Procedure.extension:serviceNotCompletedOtherReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Service Not Completed Reason - Other</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-service-not-completed-other-reason.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:nonCoreServiceDescription\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description\">extension:nonCoreServiceDescription</a><a name=\"Procedure.extension:nonCoreServiceDescription\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Delivered Non-Core Service Description</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-non-core-service-description.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:adverseEventType\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type\">extension:adverseEventType</a><a name=\"Procedure.extension:adverseEventType\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Adverse Event Type</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-adverse-event-type.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:serviceVarianceReason\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason\">extension:serviceVarianceReason</a><a name=\"Procedure.extension:serviceVarianceReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#CodeableConcept\">CodeableConcept</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Service Variance Reason</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-service-variance-reason.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason</a><br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-service-variance-reason.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason\" class=\"binding\">HTI Service Variance Reason</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck124.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:serviceVarianceReasonOther\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other\">extension:serviceVarianceReasonOther</a><a name=\"Procedure.extension:serviceVarianceReasonOther\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Service Variance Reason - Other</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-service-variance-reason-other.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.basedOn\">basedOn</a><a name=\"Procedure.basedOn\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-servicerequest-exit.html\">ACC HTI ServiceRequest - Exit</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.status\">status</a><a name=\"Procedure.status\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">completed | stopped | not-done (Service Completion Code, SC-024)<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-procedure-status.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status\" class=\"binding\">HTI Procedure Status</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.statusReason\">statusReason</a><a name=\"Procedure.statusReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Service not completed reason (SC-024); see hti-proc-1..3<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-service-not-completed-reason.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason\" class=\"binding\">HTI Service Not Completed Reason</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.statusReason.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.statusReason.coding\">coding</a><a name=\"Procedure.statusReason.coding\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.code\">code</a><a name=\"Procedure.code\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Delivered (or planned) procedure (SNOMED CT) (SC-027)<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-procedure.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure\" class=\"binding\">ACC HTI Procedure</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.subject\">subject</a><a name=\"Procedure.subject\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-patient.html\">ACC HTI Patient</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_primitive.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Primitive Data Type\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performed[x]\">performed[x]</a><a name=\"Procedure.performed_x_\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#dateTime\">dateTime</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\">Service delivered date (SC-026)</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performer\">performer</a><a name=\"Procedure.performer\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.performer.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performer.actor\">actor</a><a name=\"Procedure.performer.actor\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-practitioner.html\">ACC HTI Practitioner</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\">Service delivered provider / radiologist (SC-035)</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck01.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.note\">note</a><a name=\"Procedure.note\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck000.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.note.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.note.text\">text</a><a name=\"Procedure.note.text\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Imaging technique (SC-042)</td></tr>#xD;\n<tr><td colspan=\"5\" class=\"hierarchy\"><br/><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/> Documentation for this format</a></td></tr></table></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: StructureDefinition acc-hti-procedure</b></p><a name=\"acc-hti-procedure\"> </a><a name=\"hcacc-hti-procedure\"> </a><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" class=\"xhtTableBorder0\"><tr class=\"xhtRowBorder1\"><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"The logical name of the element\">Name</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Information about the use of the element\">Flags</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Minimum and Maximum # of times the element can appear in the instance\">Card.</a></th><th scope=\"col\" style=\"; width: 100px\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Reference to the type of the element\">Type</a></th><th scope=\"col\" style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Additional information about the element\">Description &amp; Constraints</a><span style=\"float: right\"><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/></a></span></th></tr><tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck1.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_resource.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Resource\" class=\"hierarchy\"/> <a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure\">Procedure</a><a name=\"Procedure\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/conformance-rules.html#constraints\" title=\"This element has or is affected by constraints ( hti-proc-1, hti-proc-2, hti-proc-3, hti-proc-4, hti-proc-6, hti-proc-7 )\" class=\"xhtConstraintStyle\">C</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/procedure.html\">Procedure</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"constraint\">Constraints: </span><span title=\"statusReason must be absent when status is 'completed' and present otherwise.\" class=\"xhtPieceBold constraint\">hti-proc-1</span><span class=\"constraint\">, </span><span title=\"When status is 'not-done', statusReason must be one of: client-did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, infrastructure-issue, other.\" class=\"xhtPieceBold constraint\">hti-proc-2</span><span class=\"constraint\">, </span><span title=\"When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, infrastructure-issue, other.\" class=\"xhtPieceBold constraint\">hti-proc-3</span><span class=\"constraint\">, </span><span title=\"Service Not Completed Reason - Other must be supplied if, and only if, statusReason is 'other'.\" class=\"xhtPieceBold constraint\">hti-proc-4</span><span class=\"constraint\">, </span><span title=\"The radiologist (performer) is required unless status is 'not-done'.\" class=\"xhtPieceBold constraint\">hti-proc-6</span><span class=\"constraint\">, </span><span title=\"An accession number (identifier type ACSN) is required when status is 'completed'.\" class=\"xhtPieceBold constraint\">hti-proc-7</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck13.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_extension_simple.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Simple Extension\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension\">Slices for extension</a><a name=\"Procedure.extension\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceBold\">Slice: </span>Unordered, Open by value:url</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:serviceNotCompletedOtherReason\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason\">extension:serviceNotCompletedOtherReason</a><a name=\"Procedure.extension:serviceNotCompletedOtherReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Service Not Completed Reason - Other</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-service-not-completed-other-reason.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:nonCoreServiceDescription\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description\">extension:nonCoreServiceDescription</a><a name=\"Procedure.extension:nonCoreServiceDescription\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Delivered Non-Core Service Description</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-non-core-service-description.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck134.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:adverseEventType\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type\">extension:adverseEventType</a><a name=\"Procedure.extension:adverseEventType\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#string\">string</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Adverse Event Type</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-adverse-event-type.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type</a></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck124.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for extension.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.extension:serviceVarianceReason\" title=\"Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason\">extension:serviceVarianceReason</a><a name=\"Procedure.extension:serviceVarianceReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#CodeableConcept\">CodeableConcept</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceDeEmphasized\">Service Variance Reason</span><br/><span class=\"xhtPieceBold\">URL: </span><a href=\"StructureDefinition-acc-hti-service-variance-reason.html\">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason</a><br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-service-variance-reason.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason\" class=\"binding\">HTI Service Variance Reason</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck13.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Slice Definition\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.identifier\" class=\"xhtPieceItalic\">Slices for identifier</a><a name=\"Procedure.identifier\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceItalic\"/></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceBold xhtPieceItalic\">Slice: </span><span class=\"xhtPieceItalic\">Unordered, Open by pattern:type</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck125.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end_slicer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_slice_item.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Slice Item\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for identifier.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.identifier:accessionNumber\" title=\"Slice accessionNumber\">identifier:accessionNumber</a><a name=\"Procedure.identifier:accessionNumber\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">0..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Accession number (PACS image reference); required when status = completed (hti-proc-7)</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck1250.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_slice.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for identifier.identifier:accessionNumber.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.identifier:accessionNumber.type\">type</a><a name=\"Procedure.identifier:accessionNumber.type\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceBold\">Required Pattern: </span><div><pre class=\"json\"><code>{\n  \"coding\" : [\n    {\n      \"system\" : \"http://terminology.hl7.org/CodeSystem/v2-0203\",\n      \"code\" : <span title=\"Accession ID\">\"ACSN\"</span>\n    }\n  ]\n}</code></pre></div></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck1240.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_blank.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end_slice.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.Slices for identifier.identifier:accessionNumber.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.identifier:accessionNumber.value\">value</a><a name=\"Procedure.identifier:accessionNumber.value\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.basedOn\">basedOn</a><a name=\"Procedure.basedOn\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-servicerequest-exit.html\">ACC HTI ServiceRequest - Exit</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.status\">status</a><a name=\"Procedure.status\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">completed | stopped | not-done (Service Completion Code, SC-024)<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-procedure-status.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status\" class=\"binding\">HTI Procedure Status</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.statusReason\">statusReason</a><a name=\"Procedure.statusReason\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Procedure status reason (SC-024); see hti-proc-1..3<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-procedure-status-reason.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason\" class=\"binding\">HTI Procedure Status Reason</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.statusReason.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.statusReason.coding\">coding</a><a name=\"Procedure.statusReason.coding\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..1</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.code\">code</a><a name=\"Procedure.code\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">Delivered (or planned) procedure (SNOMED CT) (SC-027)<br class=\"binding\"/><span class=\"xhtPieceBold binding\">Binding: </span><a href=\"ValueSet-acc-hti-procedure.html\" title=\"http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure\" class=\"binding\">ACC HTI Procedure</a><span class=\"binding\"> (</span><a href=\"http://hl7.org/fhir/R4/terminologies.html#required\" title=\"To be conformant, the concept in this element SHALL be from the specified value set.\" class=\"binding\">required</a><span class=\"binding\">)</span></td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.subject\">subject</a><a name=\"Procedure.subject\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-patient.html\">ACC HTI Patient</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck10.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_primitive.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Primitive Data Type\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performed[x]\">performed[x]</a><a name=\"Procedure.performed_x_\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\">1..</td><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/datatypes.html#dateTime\">dateTime</a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\">Service delivered date (planned date when not-done) (SC-026)</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck11.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performer\">performer</a><a name=\"Procedure.performer\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowEven\"><td style=\"background-image: url(tbl_bck100.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vline.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_reference.png\" alt=\"\" style=\"background-color: white; background-color: inherit\" title=\"Reference to another Resource\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.performer.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.performer.actor\">actor</a><a name=\"Procedure.performer.actor\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><a href=\"http://hl7.org/fhir/R4/references.html\">Reference</a>(<a href=\"StructureDefinition-acc-hti-practitioner.html\">ACC HTI Practitioner</a>)</td><td style=\"\" class=\"hierarchy xhtCellBorder0\">Service delivered provider / radiologist (SC-035)</td></tr>#xD;\n<tr class=\"xhtRowBorder0 xhtRowOdd\"><td style=\"background-image: url(tbl_bck00.png)\" class=\"hierarchy xhtCellBorder0 xhtCellNoWrap\"><img src=\"tbl_spacer.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"tbl_vjoin_end.png\" alt=\"\" style=\"background-color: inherit\" class=\"hierarchy\"/><img src=\"icon_element.gif\" alt=\"\" style=\"background-color: #F7F7F7; background-color: inherit\" title=\"Element\" class=\"hierarchy\"/> <span style=\"position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0\" class=\"sr-only\">Procedure.</span><a href=\"StructureDefinition-acc-hti-procedure-definitions.html#Procedure.note\" class=\"xhtPieceStrikeout\">note</a><a name=\"Procedure.note\"> </a></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"><span class=\"xhtPieceStrikeout\"/><span class=\"xhtPieceStrikeout\"/><span class=\"xhtPieceStrikeout\">..</span><span class=\"xhtPieceStrikeout\">0</span></td><td style=\"\" class=\"hierarchy xhtCellBorder0\"/><td style=\"\" class=\"hierarchy xhtCellBorder0\"/></tr>#xD;\n<tr><td colspan=\"5\" class=\"hierarchy\"><br/><a href=\"https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views\" title=\"Legend for this format\"><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABmJLR0QA/wD/AP+gvaeTAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAB3RJTUUH3goXBCwdPqAP0wAAAldJREFUOMuNk0tIlFEYhp9z/vE2jHkhxXA0zJCMitrUQlq4lnSltEqCFhFG2MJFhIvIFpkEWaTQqjaWZRkp0g26URZkTpbaaOJkDqk10szoODP//7XIMUe0elcfnPd9zsfLOYplGrpRwZaqTtw3K7PtGem7Q6FoidbGgqHVy/HRb669R+56zx7eRV1L31JGxYbBtjKK93cxeqfyQHbehkZbUkK20goELEuIzEd+dHS+qz/Y8PTSif0FnGkbiwcAjHaU1+QWOptFiyCLp/LnKptpqIuXHx6rbR26kJcBX3yLgBfnd7CxwJmflpP2wUg0HIAoUUpZBmKzELGWcN8nAr6Gpu7tLU/CkwAaoKTWRSQyt89Q8w6J+oVQkKnBoblH7V0PPvUOvDYXfopE/SJmALsxnVm6LbkotrUtNowMeIrVrBcBpaMmdS0j9df7abpSuy7HWehwJdt1lhVwi/J58U5beXGAF6c3UXLycw1wdFklArBn87xdh0ZsZtArghBdAA3+OEDVubG4UEzP6x1FOWneHh2VDAHBAt80IbdXDcesNoCvs3E5AFyNSU5nbrDPZpcUEQQTFZiEVx+51fxMhhyJEAgvlriadIJZZksRuwBYMOPBbO3hePVVqgEJhFeUuFLhIPkRP6BQLIBrmMenujm/3g4zc398awIe90Zb5A1vREALqneMcYgP/xVQWlG+Ncu5vgwwlaUNx+3799rfe96u9K0JSDXcOzOTJg4B6IgmXfsygc7/Bvg9g9E58/cDVmGIBOP/zT8Bz1zqWqpbXIsd0O9hajXfL6u4BaOS6SeWAAAAAElFTkSuQmCC\" alt=\"doco\" style=\"background-color: inherit\"/> Documentation for this format</a></td></tr></table></div>"
   ] ;
   fhir:StructureDefinition.url [ fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"] ;
-  fhir:StructureDefinition.version [ fhir:value "0.1.0"] ;
+  fhir:StructureDefinition.version [ fhir:value "0.2.0"] ;
   fhir:StructureDefinition.name [ fhir:value "HtiProcedure"] ;
   fhir:StructureDefinition.title [ fhir:value "ACC HTI Procedure"] ;
   fhir:StructureDefinition.status [ fhir:value "draft"] ;
   fhir:StructureDefinition.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-10-16"^^xsd:date] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-11-11"^^xsd:date] ;
   fhir:StructureDefinition.publisher [ fhir:value "Accident Compensation Corporation"] ;
   fhir:StructureDefinition.contact [
      fhir:index 0 ;
@@ -157,8 +157,8 @@
          fhir:index 6 ;
          fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-2" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'not-done', statusReason must be one of: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'other')).exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'not-done', statusReason must be one of: client-did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, infrastructure-issue, other." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('client-did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'infrastructure-issue' | 'other')).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -167,8 +167,8 @@
          fhir:index 7 ;
          fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-3" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, other." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('contraindication' | 'claustrophobia' | 'other')).exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, infrastructure-issue, other." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('contraindication' | 'claustrophobia' | 'infrastructure-issue' | 'other')).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -185,20 +185,20 @@
          ]
        ], [
          fhir:index 9 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-5" ] ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-6" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Service Variance Reason - Other must be supplied if, and only if, the service variance reason is 'other'." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason').value.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other').exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "The radiologist (performer) is required unless status is 'not-done'." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status != 'not-done' implies performer.actor.exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
          ]
        ], [
          fhir:index 10 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-6" ] ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-7" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Imaging technique (note) and the radiologist (performer) are required unless status is 'not-done'." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status != 'not-done' implies (note.text.exists() and performer.actor.exists())" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "An accession number (identifier type ACSN) is required when status is 'completed'." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'completed' implies identifier.where(type.coding.where(system='http://terminology.hl7.org/CodeSystem/v2-0203' and code='ACSN').exists() and value.exists()).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -759,67 +759,6 @@
        ]
      ], [
        fhir:index 12 ;
-       fhir:Element.id [ fhir:value "Procedure.extension:serviceVarianceReasonOther" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.extension" ] ;
-       fhir:ElementDefinition.sliceName [ fhir:value "serviceVarianceReasonOther" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Additional content defined by implementations" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "May be used to represent additional information that is not part of the basic definition of the resource. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." ] ;
-       fhir:ElementDefinition.comment [ fhir:value "There can be no stigma associated with the use of extensions by any application, project, or standard - regardless of the institution or jurisdiction that uses or defines the extensions.  The use of extensions is what allows the FHIR specification to retain a core level of simplicity for everyone." ] ;
-       fhir:ElementDefinition.alias [
-         fhir:value "extensions" ;
-         fhir:index 0
-       ], [
-         fhir:value "user content" ;
-         fhir:index 1
-       ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "DomainResource.extension" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "*" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "Extension" ] ;
-         fhir:ElementDefinition.type.profile [
-           fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other" ;
-           fhir:index 0 ;
-           fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other>
-         ]
-       ] ;
-       fhir:ElementDefinition.constraint [
-         fhir:index 0 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
-         ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ext-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Must have either extensions or value[x], not both" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "extension.exists() != value.exists()" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "exists(f:extension)!=exists(f:*[starts-with(local-name(.), \"value\")])" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Extension" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Extension>
-         ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
-       ]
-     ], [
-       fhir:index 13 ;
        fhir:Element.id [ fhir:value "Procedure.modifierExtension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.modifierExtension" ] ;
        fhir:ElementDefinition.short [ fhir:value "Extensions that cannot be ignored" ] ;
@@ -876,9 +815,18 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
        ]
      ], [
-       fhir:index 14 ;
+       fhir:index 13 ;
        fhir:Element.id [ fhir:value "Procedure.identifier" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.identifier" ] ;
+       fhir:ElementDefinition.slicing [
+         fhir:ElementDefinition.slicing.discriminator [
+           fhir:index 0 ;
+           fhir:ElementDefinition.slicing.discriminator.type [ fhir:value "pattern" ] ;
+           fhir:ElementDefinition.slicing.discriminator.path [ fhir:value "type" ]
+         ] ;
+         fhir:ElementDefinition.slicing.description [ fhir:value "Slice by identifier type" ] ;
+         fhir:ElementDefinition.slicing.rules [ fhir:value "open" ]
+       ] ;
        fhir:ElementDefinition.short [ fhir:value "External Identifiers for this procedure" ] ;
        fhir:ElementDefinition.definition [ fhir:value "Business identifiers assigned to this procedure by the performer or other systems which remain constant as the resource is updated and is propagated from server to server." ] ;
        fhir:ElementDefinition.comment [ fhir:value "This is a business identifier, not a resource identifier (see [discussion](resource.html#identifiers)).  It is best practice for the identifier to only appear on a single resource instance, however business practices may occasionally dictate that multiple resource instances with the same identifier can exist - possibly even with different resource types.  For example, multiple Patient and Person resource instances might share the same social insurance number." ] ;
@@ -926,7 +874,472 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".id" ]
        ]
      ], [
+       fhir:index 14 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier" ] ;
+       fhir:ElementDefinition.sliceName [ fhir:value "accessionNumber" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Accession number (PACS image reference); required when status = completed (hti-proc-7)" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Business identifiers assigned to this procedure by the performer or other systems which remain constant as the resource is updated and is propagated from server to server." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "This is a business identifier, not a resource identifier (see [discussion](resource.html#identifiers)).  It is best practice for the identifier to only appear on a single resource instance, however business practices may occasionally dictate that multiple resource instances with the same identifier can exist - possibly even with different resource types.  For example, multiple Patient and Person resource instances might share the same social insurance number." ] ;
+       fhir:ElementDefinition.requirements [ fhir:value "Allows identification of the procedure as it is known by various participating systems and in a way that remains consistent across servers." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Procedure.identifier" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "*" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "Identifier" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "workflow" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "Event.identifier" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "w5" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "FiveWs.identifier" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "Some combination of ORC-2 / ORC-3 / OBR-2 / OBR-3 / IPC-1 / IPC-2 / IPC-3 / IPC-4" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value ".id" ]
+       ]
+     ], [
        fhir:index 15 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.id" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.id" ] ;
+       fhir:ElementDefinition.representation [
+         fhir:value "xmlAttr" ;
+         fhir:index 0
+       ] ;
+       fhir:ElementDefinition.short [ fhir:value "Unique id for inter-element referencing" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Element.id" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:Element.extension [
+           fhir:index 0 ;
+           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type" ] ;
+           fhir:Extension.valueUrl [ fhir:value "string" ]
+         ] ;
+         fhir:ElementDefinition.type.code [ fhir:value "http://hl7.org/fhirpath/System.String" ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
+       ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.extension" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.extension" ] ;
+       fhir:ElementDefinition.slicing [
+         fhir:ElementDefinition.slicing.discriminator [
+           fhir:index 0 ;
+           fhir:ElementDefinition.slicing.discriminator.type [ fhir:value "value" ] ;
+           fhir:ElementDefinition.slicing.discriminator.path [ fhir:value "url" ]
+         ] ;
+         fhir:ElementDefinition.slicing.description [ fhir:value "Extensions are always sliced by (at least) url" ] ;
+         fhir:ElementDefinition.slicing.rules [ fhir:value "open" ]
+       ] ;
+       fhir:ElementDefinition.short [ fhir:value "Additional content defined by implementations" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "There can be no stigma associated with the use of extensions by any application, project, or standard - regardless of the institution or jurisdiction that uses or defines the extensions.  The use of extensions is what allows the FHIR specification to retain a core level of simplicity for everyone." ] ;
+       fhir:ElementDefinition.alias [
+         fhir:value "extensions" ;
+         fhir:index 0
+       ], [
+         fhir:value "user content" ;
+         fhir:index 1
+       ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "*" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Element.extension" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "*" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "Extension" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ext-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "Must have either extensions or value[x], not both" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "extension.exists() != value.exists()" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "exists(f:extension)!=exists(f:*[starts-with(local-name(.), \"value\")])" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Extension" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Extension>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
+       ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.use" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.use" ] ;
+       fhir:ElementDefinition.short [ fhir:value "usual | official | temp | secondary | old (If known)" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "The purpose of this identifier." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "Applications can assume that an identifier is permanent unless it explicitly says that it is temporary." ] ;
+       fhir:ElementDefinition.requirements [ fhir:value "Allows the appropriate identifier for a particular context of use to be selected from among a set of identifiers." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.use" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "code" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isModifierReason [ fhir:value "This is labeled as \"Is Modifier\" because applications should not mistake a temporary id for a permanent one." ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.binding [
+         fhir:Element.extension [
+           fhir:index 0 ;
+           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName" ] ;
+           fhir:Extension.valueString [ fhir:value "IdentifierUse" ]
+         ] ;
+         fhir:ElementDefinition.binding.strength [ fhir:value "required" ] ;
+         fhir:ElementDefinition.binding.description [ fhir:value "Identifies the purpose for this identifier, if known ." ] ;
+         fhir:ElementDefinition.binding.valueSet [
+           fhir:value "http://hl7.org/fhir/ValueSet/identifier-use|4.0.1" ;
+           fhir:link <http://hl7.org/fhir/ValueSet/identifier-use|4.0.1>
+         ]
+       ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "Role.code or implied by context" ]
+       ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.type" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.type" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Description of identifier" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "A coded type for the identifier that can be used to determine which identifier to use for a specific purpose." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "This element deals only with general categories of identifiers.  It SHOULD not be used for codes that correspond 1..1 with the Identifier.system. Some identifiers may fall into multiple categories due to common usage.   Where the system is known, a type is unnecessary because the type is always part of the system definition. However systems often need to handle identifiers where the system is not known. There is not a 1:1 relationship between type and system, since many different systems have the same type." ] ;
+       fhir:ElementDefinition.requirements [ fhir:value "Allows users to make use of identifiers when the identifier system is not known." ] ;
+       fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.type" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "CodeableConcept" ]
+       ] ;
+       fhir:ElementDefinition.patternCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "ACSN" ]
+         ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.binding [
+         fhir:Element.extension [
+           fhir:index 0 ;
+           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName" ] ;
+           fhir:Extension.valueString [ fhir:value "IdentifierType" ]
+         ], [
+           fhir:index 1 ;
+           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/elementdefinition-isCommonBinding" ] ;
+           fhir:Extension.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+         ] ;
+         fhir:ElementDefinition.binding.strength [ fhir:value "extensible" ] ;
+         fhir:ElementDefinition.binding.description [ fhir:value "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose." ] ;
+         fhir:ElementDefinition.binding.valueSet [
+           fhir:value "http://hl7.org/fhir/ValueSet/identifier-type" ;
+           fhir:link <http://hl7.org/fhir/ValueSet/identifier-type>
+         ]
+       ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "CX.5" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "Role.code or implied by context" ]
+       ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.system" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.system" ] ;
+       fhir:ElementDefinition.short [ fhir:value "The namespace for the identifier value" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Establishes the namespace for the value - that is, a URL that describes a set values that are unique." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "Identifier.system is always case sensitive." ] ;
+       fhir:ElementDefinition.requirements [ fhir:value "There are many sets  of identifiers.  To perform matching of two identifiers, we need to know what set we're dealing with. The system identifies a particular set of unique identifiers." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.system" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "uri" ]
+       ] ;
+       fhir:ElementDefinition.example [
+         fhir:index 0 ;
+         fhir:ElementDefinition.example.label [ fhir:value "General" ] ;
+         fhir:ElementDefinition.example.valueUri [ fhir:value "http://www.acme.com/identifiers/patient" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "CX.4 / EI-2-4" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "II.root or Role.id.root" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "servd" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "./IdentifierType" ]
+       ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.value" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.value" ] ;
+       fhir:ElementDefinition.short [ fhir:value "The value that is unique" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "The portion of the identifier typically relevant to the user and which is unique within the context of the system." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "If the value is a full URI, then the system SHALL be urn:ietf:rfc:3986.  The value's primary purpose is computational mapping.  As a result, it may be normalized for comparison purposes (e.g. removing non-significant whitespace, dashes, etc.)  A value formatted for human display can be conveyed using the [Rendered Value extension](extension-rendered-value.html). Identifier.value is to be treated as case sensitive unless knowledge of the Identifier.system allows the processer to be confident that non-case-sensitive processing is safe." ] ;
+       fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.value" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "string" ]
+       ] ;
+       fhir:ElementDefinition.example [
+         fhir:index 0 ;
+         fhir:ElementDefinition.example.label [ fhir:value "General" ] ;
+         fhir:ElementDefinition.example.valueString [ fhir:value "123456" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "CX.1 / EI.1" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "II.extension or II.root if system indicates OID or GUID (Or Role.id.extension or root)" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "servd" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "./Value" ]
+       ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.period" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.period" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Time period when id is/was valid for use" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Time period during which identifier is/was valid for use." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.period" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "Period" ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "CX.7 + CX.8" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "Role.effectiveTime or implied by context" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "servd" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "./StartDate and ./EndDate" ]
+       ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.assigner" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.assigner" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Organization that issued id (may be just text)" ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Organization that issued/manages the identifier." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "The Identifier.assigner may omit the .reference element and only contain a .display element reflecting the name or other textual information about the assigning organization." ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.base [
+         fhir:ElementDefinition.base.path [ fhir:value "Identifier.assigner" ] ;
+         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+         fhir:ElementDefinition.base.max [ fhir:value "1" ]
+       ] ;
+       fhir:ElementDefinition.type [
+         fhir:index 0 ;
+         fhir:ElementDefinition.type.code [ fhir:value "Reference" ] ;
+         fhir:ElementDefinition.type.targetProfile [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Organization" ;
+           fhir:index 0 ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Organization>
+         ]
+       ] ;
+       fhir:ElementDefinition.constraint [
+         fhir:index 0 ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
+         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
+         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
+         fhir:ElementDefinition.constraint.source [
+           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
+           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
+         ]
+       ] ;
+       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
+       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
+       fhir:ElementDefinition.mapping [
+         fhir:index 0 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "CX.4 / (CX.4,CX.9,CX.10)" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "II.assigningAuthorityName but note that this is an improper use by the definition of the field.  Also Role.scoper" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ElementDefinition.mapping.identity [ fhir:value "servd" ] ;
+         fhir:ElementDefinition.mapping.map [ fhir:value "./IdentifierIssuingAuthority" ]
+       ]
+     ], [
+       fhir:index 23 ;
        fhir:Element.id [ fhir:value "Procedure.instantiatesCanonical" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.instantiatesCanonical" ] ;
        fhir:ElementDefinition.short [ fhir:value "Instantiates FHIR protocol or definition" ] ;
@@ -987,7 +1400,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=DEFN].target" ]
        ]
      ], [
-       fhir:index 16 ;
+       fhir:index 24 ;
        fhir:Element.id [ fhir:value "Procedure.instantiatesUri" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.instantiatesUri" ] ;
        fhir:ElementDefinition.short [ fhir:value "Instantiates external protocol or definition" ] ;
@@ -1028,7 +1441,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=DEFN].target" ]
        ]
      ], [
-       fhir:index 17 ;
+       fhir:index 25 ;
        fhir:Element.id [ fhir:value "Procedure.basedOn" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.basedOn" ] ;
        fhir:ElementDefinition.short [ fhir:value "A request for this procedure" ] ;
@@ -1077,7 +1490,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=FLFS].target[classCode=(various e.g. PROC, OBS, PCPR, ACT,  moodCode=RQO].code" ]
        ]
      ], [
-       fhir:index 18 ;
+       fhir:index 26 ;
        fhir:Element.id [ fhir:value "Procedure.partOf" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.partOf" ] ;
        fhir:ElementDefinition.short [ fhir:value "Part of referenced event" ] ;
@@ -1135,7 +1548,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".inboundRelationship[typeCode=COMP].source[classCode=SBADM or PROC or OBS, moodCode=EVN]" ]
        ]
      ], [
-       fhir:index 19 ;
+       fhir:index 27 ;
        fhir:Element.id [ fhir:value "Procedure.status" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.status" ] ;
        fhir:ElementDefinition.short [ fhir:value "completed | stopped | not-done (Service Completion Code, SC-024)" ] ;
@@ -1188,10 +1601,10 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "statusCode" ]
        ]
      ], [
-       fhir:index 20 ;
+       fhir:index 28 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Service not completed reason (SC-024); see hti-proc-1..3" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Procedure status reason (SC-024); see hti-proc-1..3" ] ;
        fhir:ElementDefinition.definition [ fhir:value "Captures the reason for the current state of the procedure." ] ;
        fhir:ElementDefinition.comment [ fhir:value "This is generally only used for \"exception\" statuses such as \"not-done\", \"suspended\" or \"aborted\". The reason for performing the event at all is captured in reasonCode, not here." ] ;
        fhir:ElementDefinition.alias [
@@ -1229,8 +1642,8 @@
        fhir:ElementDefinition.binding [
          fhir:ElementDefinition.binding.strength [ fhir:value "required" ] ;
          fhir:ElementDefinition.binding.valueSet [
-           fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason" ;
-           fhir:link <http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason>
+           fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason" ;
+           fhir:link <http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason>
          ]
        ] ;
        fhir:ElementDefinition.mapping [
@@ -1243,7 +1656,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".reason.Observation.value" ]
        ]
      ], [
-       fhir:index 21 ;
+       fhir:index 29 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason.id" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason.id" ] ;
        fhir:ElementDefinition.representation [
@@ -1276,7 +1689,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 22 ;
+       fhir:index 30 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason.extension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason.extension" ] ;
        fhir:ElementDefinition.slicing [
@@ -1340,7 +1753,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 23 ;
+       fhir:index 31 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason.coding" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason.coding" ] ;
        fhir:ElementDefinition.short [ fhir:value "Code defined by a terminology system" ] ;
@@ -1386,7 +1799,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "fhir:CodeableConcept.coding rdfs:subPropertyOf dt:CD.coding" ]
        ]
      ], [
-       fhir:index 24 ;
+       fhir:index 32 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason.text" ] ;
        fhir:Element.extension [
          fhir:index 0 ;
@@ -1437,7 +1850,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "fhir:CodeableConcept.text rdfs:subPropertyOf dt:CD.originalText" ]
        ]
      ], [
-       fhir:index 25 ;
+       fhir:index 33 ;
        fhir:Element.id [ fhir:value "Procedure.category" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.category" ] ;
        fhir:ElementDefinition.short [ fhir:value "Classification of the procedure" ] ;
@@ -1490,7 +1903,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=\"COMP].target[classCode=\"LIST\", moodCode=\"EVN\"].code" ]
        ]
      ], [
-       fhir:index 26 ;
+       fhir:index 34 ;
        fhir:Element.id [ fhir:value "Procedure.code" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.code" ] ;
        fhir:ElementDefinition.short [ fhir:value "Delivered (or planned) procedure (SNOMED CT) (SC-027)" ] ;
@@ -1550,7 +1963,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".code" ]
        ]
      ], [
-       fhir:index 27 ;
+       fhir:index 35 ;
        fhir:Element.id [ fhir:value "Procedure.subject" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.subject" ] ;
        fhir:ElementDefinition.short [ fhir:value "Who the procedure was performed on" ] ;
@@ -1611,7 +2024,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "FiveWs.subject" ]
        ]
      ], [
-       fhir:index 28 ;
+       fhir:index 36 ;
        fhir:Element.id [ fhir:value "Procedure.encounter" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.encounter" ] ;
        fhir:ElementDefinition.short [ fhir:value "Encounter created as part of" ] ;
@@ -1665,10 +2078,10 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".inboundRelationship[typeCode=COMP].source[classCode=ENC, moodCode=EVN]" ]
        ]
      ], [
-       fhir:index 29 ;
+       fhir:index 37 ;
        fhir:Element.id [ fhir:value "Procedure.performed[x]" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performed[x]" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Service delivered date (SC-026)" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Service delivered date (planned date when not-done) (SC-026)" ] ;
        fhir:ElementDefinition.definition [ fhir:value "Estimated or actual date, date-time, period, or age when the procedure was performed.  Allows a period to support complex procedures that span more than one date, and also allows for the length of the procedure to be captured." ] ;
        fhir:ElementDefinition.comment [ fhir:value "Age is generally used when the patient reports an age at which the procedure was performed. Range is generally used when the patient reports an age range when the procedure was performed, such as sometime between 20-25 years old.  dateTime supports a range of precision due to some procedures being reported as past procedures that might not have millisecond precision while other procedures performed and documented during the encounter might have more precise UTC timestamps with timezone." ] ;
        fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
@@ -1714,7 +2127,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".effectiveTime" ]
        ]
      ], [
-       fhir:index 30 ;
+       fhir:index 38 ;
        fhir:Element.id [ fhir:value "Procedure.recorder" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.recorder" ] ;
        fhir:ElementDefinition.short [ fhir:value "Who recorded the procedure" ] ;
@@ -1771,7 +2184,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=AUT].role" ]
        ]
      ], [
-       fhir:index 31 ;
+       fhir:index 39 ;
        fhir:Element.id [ fhir:value "Procedure.asserter" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.asserter" ] ;
        fhir:ElementDefinition.short [ fhir:value "Person who asserts this procedure" ] ;
@@ -1828,7 +2241,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=INF].role" ]
        ]
      ], [
-       fhir:index 32 ;
+       fhir:index 40 ;
        fhir:Element.id [ fhir:value "Procedure.performer" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer" ] ;
        fhir:ElementDefinition.short [ fhir:value "The people who performed the procedure" ] ;
@@ -1868,7 +2281,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=PRF]" ]
        ]
      ], [
-       fhir:index 33 ;
+       fhir:index 41 ;
        fhir:Element.id [ fhir:value "Procedure.performer.id" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.id" ] ;
        fhir:ElementDefinition.representation [
@@ -1901,7 +2314,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 34 ;
+       fhir:index 42 ;
        fhir:Element.id [ fhir:value "Procedure.performer.extension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.extension" ] ;
        fhir:ElementDefinition.short [ fhir:value "Additional content defined by implementations" ] ;
@@ -1956,7 +2369,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 35 ;
+       fhir:index 43 ;
        fhir:Element.id [ fhir:value "Procedure.performer.modifierExtension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.modifierExtension" ] ;
        fhir:ElementDefinition.short [ fhir:value "Extensions that cannot be ignored even if unrecognized" ] ;
@@ -2016,7 +2429,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
        ]
      ], [
-       fhir:index 36 ;
+       fhir:index 44 ;
        fhir:Element.id [ fhir:value "Procedure.performer.function" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.function" ] ;
        fhir:ElementDefinition.short [ fhir:value "Type of performance" ] ;
@@ -2074,7 +2487,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".functionCode" ]
        ]
      ], [
-       fhir:index 37 ;
+       fhir:index 45 ;
        fhir:Element.id [ fhir:value "Procedure.performer.actor" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.actor" ] ;
        fhir:ElementDefinition.short [ fhir:value "Service delivered provider / radiologist (SC-035)" ] ;
@@ -2128,7 +2541,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".role" ]
        ]
      ], [
-       fhir:index 38 ;
+       fhir:index 46 ;
        fhir:Element.id [ fhir:value "Procedure.performer.onBehalfOf" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.onBehalfOf" ] ;
        fhir:ElementDefinition.short [ fhir:value "Organization the device or practitioner was acting for" ] ;
@@ -2170,7 +2583,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".scoper" ]
        ]
      ], [
-       fhir:index 39 ;
+       fhir:index 47 ;
        fhir:Element.id [ fhir:value "Procedure.location" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.location" ] ;
        fhir:ElementDefinition.short [ fhir:value "Where the procedure happened" ] ;
@@ -2216,7 +2629,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=LOC].role[classCode=SDLOC]" ]
        ]
      ], [
-       fhir:index 40 ;
+       fhir:index 48 ;
        fhir:Element.id [ fhir:value "Procedure.reasonCode" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.reasonCode" ] ;
        fhir:ElementDefinition.short [ fhir:value "Coded reason procedure performed" ] ;
@@ -2274,7 +2687,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".reasonCode" ]
        ]
      ], [
-       fhir:index 41 ;
+       fhir:index 49 ;
        fhir:Element.id [ fhir:value "Procedure.reasonReference" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.reasonReference" ] ;
        fhir:ElementDefinition.short [ fhir:value "The justification that the procedure was performed" ] ;
@@ -2340,7 +2753,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".reasonCode" ]
        ]
      ], [
-       fhir:index 42 ;
+       fhir:index 50 ;
        fhir:Element.id [ fhir:value "Procedure.bodySite" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.bodySite" ] ;
        fhir:ElementDefinition.short [ fhir:value "Target body sites" ] ;
@@ -2394,7 +2807,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".targetSiteCode" ]
        ]
      ], [
-       fhir:index 43 ;
+       fhir:index 51 ;
        fhir:Element.id [ fhir:value "Procedure.outcome" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.outcome" ] ;
        fhir:ElementDefinition.short [ fhir:value "The result of procedure" ] ;
@@ -2444,7 +2857,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=OUT].target.text" ]
        ]
      ], [
-       fhir:index 44 ;
+       fhir:index 52 ;
        fhir:Element.id [ fhir:value "Procedure.report" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.report" ] ;
        fhir:ElementDefinition.short [ fhir:value "Any report resulting from the procedure" ] ;
@@ -2494,7 +2907,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".inboundRelationship[typeCode=SUBJ].source[classCode=OBS, moodCode=EVN]" ]
        ]
      ], [
-       fhir:index 45 ;
+       fhir:index 53 ;
        fhir:Element.id [ fhir:value "Procedure.complication" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.complication" ] ;
        fhir:ElementDefinition.short [ fhir:value "Complication following the procedure" ] ;
@@ -2544,7 +2957,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=OUTC].target[classCode=OBS, code=\"complication\", moodCode=EVN].value" ]
        ]
      ], [
-       fhir:index 46 ;
+       fhir:index 54 ;
        fhir:Element.id [ fhir:value "Procedure.complicationDetail" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.complicationDetail" ] ;
        fhir:ElementDefinition.short [ fhir:value "A condition that is a result of the procedure" ] ;
@@ -2586,7 +2999,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=OUTC].target[classCode=OBS, code=\"complication\", moodCode=EVN].value" ]
        ]
      ], [
-       fhir:index 47 ;
+       fhir:index 55 ;
        fhir:Element.id [ fhir:value "Procedure.followUp" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.followUp" ] ;
        fhir:ElementDefinition.short [ fhir:value "Instructions for follow up" ] ;
@@ -2635,13 +3048,14 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".outboundRelationship[typeCode=COMP].target[classCode=ACT, moodCode=INT].code" ]
        ]
      ], [
-       fhir:index 48 ;
+       fhir:index 56 ;
        fhir:Element.id [ fhir:value "Procedure.note" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.note" ] ;
        fhir:ElementDefinition.short [ fhir:value "Additional information about the procedure" ] ;
        fhir:ElementDefinition.definition [ fhir:value "Any other notes and comments about the procedure." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "Imaging technique is carried on the DiagnosticReport (acc-hti-imaging-technique extension)." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
+       fhir:ElementDefinition.max [ fhir:value "0" ] ;
        fhir:ElementDefinition.base [
          fhir:ElementDefinition.base.path [ fhir:value "Procedure.note" ] ;
          fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
@@ -2679,245 +3093,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".inboundRelationship[typeCode=SUBJ].source[classCode=OBS, moodCode=EVN, code=\"annotation\"].value" ]
        ]
      ], [
-       fhir:index 49 ;
-       fhir:Element.id [ fhir:value "Procedure.note.id" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.id" ] ;
-       fhir:ElementDefinition.representation [
-         fhir:value "xmlAttr" ;
-         fhir:index 0
-       ] ;
-       fhir:ElementDefinition.short [ fhir:value "Unique id for inter-element referencing" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces." ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "Element.id" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "1" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:Element.extension [
-           fhir:index 0 ;
-           fhir:Extension.url [ fhir:value "http://hl7.org/fhir/StructureDefinition/structuredefinition-fhir-type" ] ;
-           fhir:Extension.valueUrl [ fhir:value "string" ]
-         ] ;
-         fhir:ElementDefinition.type.code [ fhir:value "http://hl7.org/fhirpath/System.String" ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
-       ]
-     ], [
-       fhir:index 50 ;
-       fhir:Element.id [ fhir:value "Procedure.note.extension" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.extension" ] ;
-       fhir:ElementDefinition.slicing [
-         fhir:ElementDefinition.slicing.discriminator [
-           fhir:index 0 ;
-           fhir:ElementDefinition.slicing.discriminator.type [ fhir:value "value" ] ;
-           fhir:ElementDefinition.slicing.discriminator.path [ fhir:value "url" ]
-         ] ;
-         fhir:ElementDefinition.slicing.description [ fhir:value "Extensions are always sliced by (at least) url" ] ;
-         fhir:ElementDefinition.slicing.rules [ fhir:value "open" ]
-       ] ;
-       fhir:ElementDefinition.short [ fhir:value "Additional content defined by implementations" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." ] ;
-       fhir:ElementDefinition.comment [ fhir:value "There can be no stigma associated with the use of extensions by any application, project, or standard - regardless of the institution or jurisdiction that uses or defines the extensions.  The use of extensions is what allows the FHIR specification to retain a core level of simplicity for everyone." ] ;
-       fhir:ElementDefinition.alias [
-         fhir:value "extensions" ;
-         fhir:index 0
-       ], [
-         fhir:value "user content" ;
-         fhir:index 1
-       ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "*" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "Element.extension" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "*" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "Extension" ]
-       ] ;
-       fhir:ElementDefinition.constraint [
-         fhir:index 0 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
-         ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ext-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Must have either extensions or value[x], not both" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "extension.exists() != value.exists()" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "exists(f:extension)!=exists(f:*[starts-with(local-name(.), \"value\")])" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Extension" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Extension>
-         ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
-       ]
-     ], [
-       fhir:index 51 ;
-       fhir:Element.id [ fhir:value "Procedure.note.author[x]" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.author[x]" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Individual responsible for the annotation" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "The individual responsible for making the annotation." ] ;
-       fhir:ElementDefinition.comment [ fhir:value "Organization is used when there's no need for specific attribution as to who made the comment." ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "Annotation.author[x]" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "1" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "Reference" ] ;
-         fhir:ElementDefinition.type.targetProfile [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Practitioner" ;
-           fhir:index 0 ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Practitioner>
-         ], [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Patient" ;
-           fhir:index 1 ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Patient>
-         ], [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/RelatedPerson" ;
-           fhir:index 2 ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/RelatedPerson>
-         ], [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Organization" ;
-           fhir:index 3 ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Organization>
-         ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.type.code [ fhir:value "string" ]
-       ] ;
-       fhir:ElementDefinition.constraint [
-         fhir:index 0 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
-         ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "Act.participant[typeCode=AUT].role" ]
-       ]
-     ], [
-       fhir:index 52 ;
-       fhir:Element.id [ fhir:value "Procedure.note.time" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.time" ] ;
-       fhir:ElementDefinition.short [ fhir:value "When the annotation was made" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "Indicates when this particular annotation was made." ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "Annotation.time" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "1" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "dateTime" ]
-       ] ;
-       fhir:ElementDefinition.constraint [
-         fhir:index 0 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
-         ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "Act.effectiveTime" ]
-       ]
-     ], [
-       fhir:index 53 ;
-       fhir:Element.id [ fhir:value "Procedure.note.text" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.text" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Imaging technique (SC-042)" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "The text of the annotation in markdown format." ] ;
-       fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.base [
-         fhir:ElementDefinition.base.path [ fhir:value "Annotation.text" ] ;
-         fhir:ElementDefinition.base.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
-         fhir:ElementDefinition.base.max [ fhir:value "1" ]
-       ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "markdown" ]
-       ] ;
-       fhir:ElementDefinition.constraint [
-         fhir:index 0 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "ele-1" ] ;
-         fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "All FHIR elements must have a @value or children" ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "hasValue() or (children().count() > id.count())" ] ;
-         fhir:ElementDefinition.constraint.xpath [ fhir:value "@value|f:*|h:div" ] ;
-         fhir:ElementDefinition.constraint.source [
-           fhir:value "http://hl7.org/fhir/StructureDefinition/Element" ;
-           fhir:link <http://hl7.org/fhir/StructureDefinition/Element>
-         ]
-       ] ;
-       fhir:ElementDefinition.isModifier [ fhir:value "false"^^xsd:boolean ] ;
-       fhir:ElementDefinition.isSummary [ fhir:value "true"^^xsd:boolean ] ;
-       fhir:ElementDefinition.mapping [
-         fhir:index 0 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "v2" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
-       ], [
-         fhir:index 1 ;
-         fhir:ElementDefinition.mapping.identity [ fhir:value "rim" ] ;
-         fhir:ElementDefinition.mapping.map [ fhir:value "Act.text" ]
-       ]
-     ], [
-       fhir:index 54 ;
+       fhir:index 57 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice" ] ;
        fhir:ElementDefinition.short [ fhir:value "Manipulated, implanted, or removed device" ] ;
@@ -2953,7 +3129,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=DEV].role[classCode=MANU]" ]
        ]
      ], [
-       fhir:index 55 ;
+       fhir:index 58 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice.id" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice.id" ] ;
        fhir:ElementDefinition.representation [
@@ -2986,7 +3162,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 56 ;
+       fhir:index 59 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice.extension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice.extension" ] ;
        fhir:ElementDefinition.short [ fhir:value "Additional content defined by implementations" ] ;
@@ -3041,7 +3217,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "n/a" ]
        ]
      ], [
-       fhir:index 57 ;
+       fhir:index 60 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice.modifierExtension" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice.modifierExtension" ] ;
        fhir:ElementDefinition.short [ fhir:value "Extensions that cannot be ignored even if unrecognized" ] ;
@@ -3101,7 +3277,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value "N/A" ]
        ]
      ], [
-       fhir:index 58 ;
+       fhir:index 61 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice.action" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice.action" ] ;
        fhir:ElementDefinition.short [ fhir:value "Kind of change to device" ] ;
@@ -3150,7 +3326,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".inboundRelationship[typeCode=SUBJ].source[classCode=OBS, moodCode=EVN, code=\"procedure device action\"].value=:procedure device action codes" ]
        ]
      ], [
-       fhir:index 59 ;
+       fhir:index 62 ;
        fhir:Element.id [ fhir:value "Procedure.focalDevice.manipulated" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.focalDevice.manipulated" ] ;
        fhir:ElementDefinition.short [ fhir:value "Device that was changed" ] ;
@@ -3191,7 +3367,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=DEV].role[classCode=SDLOC]" ]
        ]
      ], [
-       fhir:index 60 ;
+       fhir:index 63 ;
        fhir:Element.id [ fhir:value "Procedure.usedReference" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.usedReference" ] ;
        fhir:ElementDefinition.short [ fhir:value "Items used during procedure" ] ;
@@ -3242,7 +3418,7 @@
          fhir:ElementDefinition.mapping.map [ fhir:value ".participation[typeCode=DEV].role[classCode=MANU] or\n.participation[typeCode=CSM].role[classCode=ADMM] (for Medication or Substance)" ]
        ]
      ], [
-       fhir:index 61 ;
+       fhir:index 64 ;
        fhir:Element.id [ fhir:value "Procedure.usedCode" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.usedCode" ] ;
        fhir:ElementDefinition.short [ fhir:value "Coded items used during the procedure" ] ;
@@ -3312,8 +3488,8 @@
          fhir:index 1 ;
          fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-2" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'not-done', statusReason must be one of: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'other')).exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'not-done', statusReason must be one of: client-did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, infrastructure-issue, other." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('client-did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'infrastructure-issue' | 'other')).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -3322,8 +3498,8 @@
          fhir:index 2 ;
          fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-3" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, other." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('contraindication' | 'claustrophobia' | 'other')).exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, infrastructure-issue, other." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('contraindication' | 'claustrophobia' | 'infrastructure-issue' | 'other')).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -3340,20 +3516,20 @@
          ]
        ], [
          fhir:index 4 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-5" ] ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-6" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Service Variance Reason - Other must be supplied if, and only if, the service variance reason is 'other'." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason').value.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other').exists()" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "The radiologist (performer) is required unless status is 'not-done'." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status != 'not-done' implies performer.actor.exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
          ]
        ], [
          fhir:index 5 ;
-         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-6" ] ;
+         fhir:ElementDefinition.constraint.key [ fhir:value "hti-proc-7" ] ;
          fhir:ElementDefinition.constraint.severity [ fhir:value "error" ] ;
-         fhir:ElementDefinition.constraint.human [ fhir:value "Imaging technique (note) and the radiologist (performer) are required unless status is 'not-done'." ] ;
-         fhir:ElementDefinition.constraint.expression [ fhir:value "status != 'not-done' implies (note.text.exists() and performer.actor.exists())" ] ;
+         fhir:ElementDefinition.constraint.human [ fhir:value "An accession number (identifier type ACSN) is required when status is 'completed'." ] ;
+         fhir:ElementDefinition.constraint.expression [ fhir:value "status = 'completed' implies identifier.where(type.coding.where(system='http://terminology.hl7.org/CodeSystem/v2-0203' and code='ACSN').exists() and value.exists()).exists()" ] ;
          fhir:ElementDefinition.constraint.source [
            fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure" ;
            fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure>
@@ -3438,22 +3614,44 @@
        ]
      ], [
        fhir:index 6 ;
-       fhir:Element.id [ fhir:value "Procedure.extension:serviceVarianceReasonOther" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.extension" ] ;
-       fhir:ElementDefinition.sliceName [ fhir:value "serviceVarianceReasonOther" ] ;
-       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ] ;
-       fhir:ElementDefinition.type [
-         fhir:index 0 ;
-         fhir:ElementDefinition.type.code [ fhir:value "Extension" ] ;
-         fhir:ElementDefinition.type.profile [
-           fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other" ;
+       fhir:Element.id [ fhir:value "Procedure.identifier" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier" ] ;
+       fhir:ElementDefinition.slicing [
+         fhir:ElementDefinition.slicing.discriminator [
            fhir:index 0 ;
-           fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other>
-         ]
+           fhir:ElementDefinition.slicing.discriminator.type [ fhir:value "pattern" ] ;
+           fhir:ElementDefinition.slicing.discriminator.path [ fhir:value "type" ]
+         ] ;
+         fhir:ElementDefinition.slicing.description [ fhir:value "Slice by identifier type" ] ;
+         fhir:ElementDefinition.slicing.rules [ fhir:value "open" ]
        ]
      ], [
        fhir:index 7 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier" ] ;
+       fhir:ElementDefinition.sliceName [ fhir:value "accessionNumber" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Accession number (PACS image reference); required when status = completed (hti-proc-7)" ] ;
+       fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.max [ fhir:value "1" ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.type" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.type" ] ;
+       fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
+       fhir:ElementDefinition.patternCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+           fhir:Coding.code [ fhir:value "ACSN" ]
+         ]
+       ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.id [ fhir:value "Procedure.identifier:accessionNumber.value" ] ;
+       fhir:ElementDefinition.path [ fhir:value "Procedure.identifier.value" ] ;
+       fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ]
+     ], [
+       fhir:index 10 ;
        fhir:Element.id [ fhir:value "Procedure.basedOn" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.basedOn" ] ;
        fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
@@ -3468,7 +3666,7 @@
          ]
        ]
      ], [
-       fhir:index 8 ;
+       fhir:index 11 ;
        fhir:Element.id [ fhir:value "Procedure.status" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.status" ] ;
        fhir:ElementDefinition.short [ fhir:value "completed | stopped | not-done (Service Completion Code, SC-024)" ] ;
@@ -3480,25 +3678,25 @@
          ]
        ]
      ], [
-       fhir:index 9 ;
+       fhir:index 12 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Service not completed reason (SC-024); see hti-proc-1..3" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Procedure status reason (SC-024); see hti-proc-1..3" ] ;
        fhir:ElementDefinition.binding [
          fhir:ElementDefinition.binding.strength [ fhir:value "required" ] ;
          fhir:ElementDefinition.binding.valueSet [
-           fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason" ;
-           fhir:link <http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason>
+           fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason" ;
+           fhir:link <http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason>
          ]
        ]
      ], [
-       fhir:index 10 ;
+       fhir:index 13 ;
        fhir:Element.id [ fhir:value "Procedure.statusReason.coding" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.statusReason.coding" ] ;
        fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ]
      ], [
-       fhir:index 11 ;
+       fhir:index 14 ;
        fhir:Element.id [ fhir:value "Procedure.code" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.code" ] ;
        fhir:ElementDefinition.short [ fhir:value "Delivered (or planned) procedure (SNOMED CT) (SC-027)" ] ;
@@ -3511,7 +3709,7 @@
          ]
        ]
      ], [
-       fhir:index 12 ;
+       fhir:index 15 ;
        fhir:Element.id [ fhir:value "Procedure.subject" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.subject" ] ;
        fhir:ElementDefinition.type [
@@ -3524,17 +3722,17 @@
          ]
        ]
      ], [
-       fhir:index 13 ;
+       fhir:index 16 ;
        fhir:Element.id [ fhir:value "Procedure.performed[x]" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performed[x]" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Service delivered date (SC-026)" ] ;
+       fhir:ElementDefinition.short [ fhir:value "Service delivered date (planned date when not-done) (SC-026)" ] ;
        fhir:ElementDefinition.min [ fhir:value "1"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.type [
          fhir:index 0 ;
          fhir:ElementDefinition.type.code [ fhir:value "dateTime" ]
        ]
      ], [
-       fhir:index 14 ;
+       fhir:index 17 ;
        fhir:Element.id [ fhir:value "Procedure.performer.actor" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.performer.actor" ] ;
        fhir:ElementDefinition.short [ fhir:value "Service delivered provider / radiologist (SC-035)" ] ;
@@ -3548,15 +3746,11 @@
          ]
        ]
      ], [
-       fhir:index 15 ;
+       fhir:index 18 ;
        fhir:Element.id [ fhir:value "Procedure.note" ] ;
        fhir:ElementDefinition.path [ fhir:value "Procedure.note" ] ;
-       fhir:ElementDefinition.max [ fhir:value "1" ]
-     ], [
-       fhir:index 16 ;
-       fhir:Element.id [ fhir:value "Procedure.note.text" ] ;
-       fhir:ElementDefinition.path [ fhir:value "Procedure.note.text" ] ;
-       fhir:ElementDefinition.short [ fhir:value "Imaging technique (SC-042)" ]
+       fhir:ElementDefinition.comment [ fhir:value "Imaging technique is carried on the DiagnosticReport (acc-hti-imaging-technique extension)." ] ;
+       fhir:ElementDefinition.max [ fhir:value "0" ]
      ]
   ] .
 

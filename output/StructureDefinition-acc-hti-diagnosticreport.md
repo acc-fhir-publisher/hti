@@ -1,4 +1,4 @@
-# ACC HTI DiagnosticReport - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# ACC HTI DiagnosticReport - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiDiagnosticReport |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiDiagnosticReport |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -38,12 +38,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-diagnosticre
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-diagnosticreport",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiDiagnosticReport",
   "title" : "ACC HTI DiagnosticReport",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -100,7 +100,18 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-diagnosticre
         "ordered" : false,
         "rules" : "open"
       },
-      "min" : 1
+      "min" : 2
+    },
+    {
+      "id" : "DiagnosticReport.extension:imagingTechnique",
+      "path" : "DiagnosticReport.extension",
+      "sliceName" : "imagingTechnique",
+      "min" : 1,
+      "max" : "1",
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique"]
+      }]
     },
     {
       "id" : "DiagnosticReport.extension:reportFindings",
@@ -128,7 +139,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-diagnosticre
       "id" : "DiagnosticReport.extension:reportDelayReason",
       "path" : "DiagnosticReport.extension",
       "sliceName" : "reportDelayReason",
-      "comment" : "Mandatory if issued is more than 5 working days before receipt by ACC. Enforced by the ACC API on create only (not update) - not expressible in the profile.",
+      "comment" : "Optional. Suppliers should provide it when the report is received by ACC more than 5 business days after the service delivered date; the ACC API does not enforce this (Data Points SC-039).",
       "min" : 0,
       "max" : "1",
       "type" : [{

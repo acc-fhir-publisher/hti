@@ -19,7 +19,8 @@ Description: "Metadata and key content of the radiology report produced for the 
 * conclusion 1..1
 * conclusion ^short = "Interpretation / comment / other (SC-046)"
 * extension contains
+    $hti-imaging-technique named imagingTechnique 1..1 and
     $hti-report-findings named reportFindings 1..1 and
     $hti-report-comparison named reportComparison 0..1 and
     $hti-report-delay-reason named reportDelayReason 0..1
-* extension[reportDelayReason] ^comment = "Mandatory if issued is more than 5 working days before receipt by ACC. Enforced by the ACC API on create only (not update) - not expressible in the profile."
+* extension[reportDelayReason] ^comment = "Optional. Suppliers should provide it when the report is received by ACC more than 5 business days after the service delivered date; the ACC API does not enforce this (Data Points SC-039)."

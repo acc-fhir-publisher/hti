@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.1.0 - ci-build
+            <span style="display:inline-block;">0.2.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Open Issues</h2>
   
 
@@ -143,10 +143,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div>
-<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
+<div class="markdown-toc">
+<ul id="markdown-toc">
+  <li><a href="#fhir-alignment-document" id="markdown-toc-fhir-alignment-document">FHIR Alignment document</a></li>
+  <li><a href="#document-vs-data-points-v041126" id="markdown-toc-document-vs-data-points-v041126">Document vs Data Points v041126</a></li>
+  <li><a href="#procedure-value-set-htis-to-snomed-mapping" id="markdown-toc-procedure-value-set-htis-to-snomed-mapping">Procedure value set (HTIS-to-SNOMED mapping)</a></li>
+  <li><a href="#concepts-not-found-in-snomed-ct-international-20250201" id="markdown-toc-concepts-not-found-in-snomed-ct-international-20250201">Concepts not found in SNOMED CT International 20250201</a></li>
+</ul>
+
 </div>
-<p>Issues identified while turning <em>SC - High Tech Imaging - FHIR Alignment v0.1</em> into profiles. To be resolved with the document owner.</p>
+<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment v0.1</em> (revised Nov 2026), <em>SC HTI Data Points DRAFT v041126</em> and the HTIS-to-SNOMED mapping. To be resolved with the document owner.</p>
+
+<h3 id="fhir-alignment-document">FHIR Alignment document</h3>
 
 <table>
   <thead>
@@ -159,73 +167,349 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <tbody>
     <tr>
       <td>1</td>
-      <td>Doc types ServiceRequest.code and .location as <code class="language-plaintext highlighter-rouge">CodeableReference</code> (FHIR R5).</td>
-      <td>R4: <code class="language-plaintext highlighter-rouge">code</code> CodeableConcept, <code class="language-plaintext highlighter-rouge">locationReference</code> Reference(Location)</td>
+      <td>R5 types/elements: <code class="language-plaintext highlighter-rouge">CodeableReference</code> (ServiceRequest.code, .location), <code class="language-plaintext highlighter-rouge">Procedure.occurrenceDateTime</code>, <code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusion</code> as markdown.</td>
+      <td>R4: <code class="language-plaintext highlighter-rouge">code</code> CodeableConcept, <code class="language-plaintext highlighter-rouge">locationReference</code> Reference(Location), <code class="language-plaintext highlighter-rouge">performedDateTime</code>, <code class="language-plaintext highlighter-rouge">conclusion</code> string</td>
     </tr>
     <tr>
       <td>2</td>
       <td>NhiPatient/HpiPractitioner/HpiOrganization/HpiLocation are not published on packages.fhir.org.</td>
-      <td>Based on fhir.org.nz.ig.base 3.0.0 Nz* profiles with NHI/HPI identifier slices</td>
+      <td>fhir.org.nz.ig.base 3.0.0 Nz* profiles with NHI/HPI identifier slices</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>Decline bundle: s3.3.2 shows Location(1), s5.5 omits it.</td>
-      <td>Location 1..1 (SR facility validation requires it)</td>
+      <td>Procedure binding: Exit s4.1 says descendant of 363679005, Decline s5.1 says “refer to Appendix 2” (no procedure VS there).</td>
+      <td>Enumerated ACC HTI Procedure VS for both</td>
     </tr>
     <tr>
       <td>4</td>
-      <td><code class="language-plaintext highlighter-rouge">referral-decline-reason-other</code> shown 1..1.</td>
-      <td>0..1, required iff reason = other</td>
+      <td>Doc references <em>SC HTI Detailed Requirements DRAFT v280926</em>; current workbook is Data Points v041126.</td>
+      <td>Uses v041126</td>
     </tr>
     <tr>
       <td>5</td>
-      <td>Extension named <code class="language-plaintext highlighter-rouge">service-service-stopped-other-reason</code>.</td>
-      <td>Renamed <code class="language-plaintext highlighter-rouge">acc-hti-service-not-completed-other-reason</code></td>
+      <td>Decline section has no Location resource table, although the bundle requires Location 1..1.</td>
+      <td>Same HtiLocation profile as Exit</td>
     </tr>
     <tr>
       <td>6</td>
-      <td>s3.6 status reasons differ from Coded sets v141026 (Client could not tolerate, Infrastructure issue; Unable to contact / Supplier cancelled marked n/a?).</td>
-      <td>Follows doc s3.6</td>
+      <td>ACC Vendor/Provider/Facility identifier systems undefined; accession number system undefined.</td>
+      <td>Placeholder NamingSystem URIs; accession by type only</td>
     </tr>
     <tr>
       <td>7</td>
-      <td>Procedure performed date / imaging technique 1..1 even for not-done.</td>
-      <td>performedDateTime 1..1; note + performer required unless not-done</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>ACC Vendor/Provider/Facility identifier systems undefined.</td>
-      <td>Placeholder NamingSystem URIs</td>
-    </tr>
-    <tr>
-      <td>9</td>
-      <td>ACC HTI Procedure value set not enumerated.</td>
-      <td>SNOMED CT is-a 363679005 placeholder</td>
-    </tr>
-    <tr>
-      <td>10</td>
-      <td>Report Delay Reason “Other” needs free text (xlsx) - no element in doc.</td>
-      <td>Not modelled</td>
-    </tr>
-    <tr>
-      <td>11</td>
-      <td>Referral Outcome “Withdrawn” (xlsx) has no mapping.</td>
-      <td>Not modelled</td>
-    </tr>
-    <tr>
-      <td>12</td>
-      <td>Decline SR.status = completed (vs revoked).</td>
+      <td>Decline SR.status = completed (arguably revoked).</td>
       <td>completed per doc</td>
     </tr>
     <tr>
-      <td>13</td>
-      <td>Bundle type and submission semantics (collection vs transaction/message), amendment keys.</td>
+      <td>8</td>
+      <td>Bundle type, submission semantics and the amendment/correction marker (mocks show “Initial Submission or Correction”).</td>
       <td><code class="language-plaintext highlighter-rouge">collection</code>; API design TBD</td>
     </tr>
     <tr>
-      <td>14</td>
+      <td>9</td>
       <td>Report Findings as an extension vs Observation/presentedForm.</td>
       <td>Extension per doc</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="document-vs-data-points-v041126">Document vs Data Points v041126</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Issue</th>
+      <th>IG interim position</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>10</td>
+      <td>Workbook allows 1..many requested/delivered service codes with Body Side arrays (SC-012/014/027/030); doc models one procedure per pathway with laterality in the code.</td>
+      <td>One procedure per pathway</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>Free-text “Other” for status reason and decline reason: removed from doc, still required by workbook (EOS API Perspective).</td>
+      <td>Retained, required iff code = other</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>Workbook variance reason “Client reason” not in doc.</td>
+      <td>Not included</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>Workbook decline reason / referral outcome “Withdrawn” not in doc.</td>
+      <td>Not included</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>Workbook service-not-completed reasons: “Client could not tolerate” (vs Claustrophobia); “Unable to contact client” and “Supplier cancelled” marked n/a?.</td>
+      <td>Follows doc</td>
+    </tr>
+    <tr>
+      <td>15</td>
+      <td>Facility conditional in workbook (SC-007), 1..1 in doc.</td>
+      <td>1..1</td>
+    </tr>
+    <tr>
+      <td>16</td>
+      <td>Report comparison mandatory with a report in workbook (SC-044), 0..1 in doc.</td>
+      <td>0..1</td>
+    </tr>
+    <tr>
+      <td>17</td>
+      <td>Service delivered / report provider: workbook says ACC Provider ID <strong>or</strong> HPI CPN (SC-035/040); doc and SC-009 say both.</td>
+      <td>Both mandatory</td>
+    </tr>
+    <tr>
+      <td>18</td>
+      <td>Adverse event: SC-043 says coded, Coded sets sheet says free text.</td>
+      <td>Free text</td>
+    </tr>
+    <tr>
+      <td>19</td>
+      <td>Non-core description mandatory for service code X26 (SC-029), but X26 has no SNOMED concept and service item codes are not carried.</td>
+      <td>Optional, not conditionally enforced</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="procedure-value-set-htis-to-snomed-mapping">Procedure value set (HTIS-to-SNOMED mapping)</h3>
+
+<table>
+  <thead>
+    <tr>
+      <th>#</th>
+      <th>Issue</th>
+      <th>IG interim position</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>20</td>
+      <td>10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85.</td>
+      <td>Not representable until mapped</td>
+    </tr>
+    <tr>
+      <td>21</td>
+      <td>26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -&gt; spine scanogram; U58 -&gt; generic echocardiography).</td>
+      <td>Included as provided</td>
+    </tr>
+    <tr>
+      <td>22</td>
+      <td>31 concepts (13 service items) are not in the SNOMED CT International edition used for validation (20250201): 17 UK, 7 US, 4 NL, 1 other national extension, 2 International concepts newer than that release. The IG Publisher reports them as unknown codes. Listed below.</td>
+      <td>Included as provided; NZ edition / terminology-server support to be confirmed or alternative concepts chosen</td>
+    </tr>
+    <tr>
+      <td>23</td>
+      <td>Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code.</td>
+      <td>Service item not carried</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3 id="concepts-not-found-in-snomed-ct-international-20250201">Concepts not found in SNOMED CT International 20250201</h3>
+
+<p>Reported as unknown codes by the IG Publisher terminology check (issue 22).</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Service item</th>
+      <th>SCTID</th>
+      <th>Term</th>
+      <th>Source</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>R03</td>
+      <td>1404668006</td>
+      <td>MRI of left internal auditory meatus with contrast</td>
+      <td>International (newer than 20250201)</td>
+    </tr>
+    <tr>
+      <td>R03</td>
+      <td>1404669003</td>
+      <td>MRI of right internal auditory meatus with contrast</td>
+      <td>International (newer than 20250201)</td>
+    </tr>
+    <tr>
+      <td>R54</td>
+      <td>123791000146104</td>
+      <td>MRI of left lower leg</td>
+      <td>NL</td>
+    </tr>
+    <tr>
+      <td>R54</td>
+      <td>123801000146100</td>
+      <td>MRI of right lower leg</td>
+      <td>NL</td>
+    </tr>
+    <tr>
+      <td>R54</td>
+      <td>124671000146108</td>
+      <td>MRI of left lower leg with contrast</td>
+      <td>NL</td>
+    </tr>
+    <tr>
+      <td>R54</td>
+      <td>124681000146105</td>
+      <td>MRI of right lower leg with contrast</td>
+      <td>NL</td>
+    </tr>
+    <tr>
+      <td>R74</td>
+      <td>157321000000109</td>
+      <td>Magnetic resonance angiography of artery of bilateral upper limbs</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>R76</td>
+      <td>11321000202102</td>
+      <td>Magnetic resonance angiography of artery of pelvis and bilateral lower limbs</td>
+      <td>other national (namespace 1000202)</td>
+    </tr>
+    <tr>
+      <td>T13</td>
+      <td>1137351000000100</td>
+      <td>CT of bilateral orbits proper with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T13</td>
+      <td>1893381000000103</td>
+      <td>CT of bilateral orbits proper</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T47</td>
+      <td>1137721000000106</td>
+      <td>CT of left upper arm</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T47</td>
+      <td>1137731000000108</td>
+      <td>CT of right upper arm</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T47</td>
+      <td>1137751000000101</td>
+      <td>CT of left upper arm with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T47</td>
+      <td>1137761000000103</td>
+      <td>CT of right upper arm with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T54</td>
+      <td>1137481000000101</td>
+      <td>CT of left thigh</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T54</td>
+      <td>1137491000000104</td>
+      <td>CT of right thigh</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T54</td>
+      <td>1137661000000108</td>
+      <td>CT of left thigh with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T54</td>
+      <td>1137671000000101</td>
+      <td>CT of right thigh with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T55</td>
+      <td>384471000119103</td>
+      <td>CT of bilateral hips without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T56</td>
+      <td>410241000119109</td>
+      <td>CT of left knee without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T56</td>
+      <td>410251000119106</td>
+      <td>CT of right knee without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T57</td>
+      <td>1137301000000101</td>
+      <td>CT of left lower leg with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T57</td>
+      <td>1137311000000104</td>
+      <td>CT of right lower leg with contrast</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>T58</td>
+      <td>386221000119106</td>
+      <td>CT of right ankle without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T58</td>
+      <td>386231000119109</td>
+      <td>CT of left ankle without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T59</td>
+      <td>409681000119106</td>
+      <td>CT of left foot without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>T59</td>
+      <td>409691000119109</td>
+      <td>CT of right foot without contrast</td>
+      <td>US</td>
+    </tr>
+    <tr>
+      <td>U53</td>
+      <td>1892861000000106</td>
+      <td>Doppler ultrasonography compression venography of left lower limb</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>U53</td>
+      <td>1892871000000104</td>
+      <td>Doppler ultrasonography compression venography of right lower limb</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>U53</td>
+      <td>1892891000000100</td>
+      <td>Doppler ultrasonography compression venography of left upper limb</td>
+      <td>UK</td>
+    </tr>
+    <tr>
+      <td>U53</td>
+      <td>1892901000000104</td>
+      <td>Doppler ultrasonography compression venography of right upper limb</td>
+      <td>UK</td>
     </tr>
   </tbody>
 </table>
@@ -249,7 +533,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

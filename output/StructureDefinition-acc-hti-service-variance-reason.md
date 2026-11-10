@@ -1,4 +1,4 @@
-# Service Variance Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Service Variance Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiServiceVarianceReason |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiServiceVarianceReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 Coded reason the delivered procedure differs from the requested procedure (SC-031).
@@ -50,12 +50,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-vari
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-service-variance-reason",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiServiceVarianceReason",
   "title" : "Service Variance Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

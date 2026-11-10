@@ -7,11 +7,11 @@
 </div></div>
   </text>
   <url value="http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti"/>
-  <version value="0.1.0"/>
+  <version value="0.2.0"/>
   <name value="HTI"/>
   <title value="New Zealand ACC High Tech Imaging (HTI) Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-10-16T00:58:37+00:00"/>
+  <date value="2026-11-10T22:33:01+00:00"/>
   <publisher value="Accident Compensation Corporation"/>
   <contact>
     <name value="Accident Compensation Corporation"/>
@@ -34,7 +34,7 @@
     </extension>
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.3.0"/>
+    <version value="5.4.0"/>
   </dependsOn>
   <dependsOn id="fhir_org_nz_ig_base">
     <uri value="http://fhir.org.nz/ig/base/ImplementationGuide/fhir.org.nz.ig.base"/>
@@ -336,7 +336,7 @@
         <reference value="StructureDefinition/acc-hti-location"/>
       </reference>
       <name value="ACC HTI Facility"/>
-      <description value="The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional."/>
+      <description value="The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -358,7 +358,7 @@
         <reference value="StructureDefinition/acc-hti-practitioner"/>
       </reference>
       <name value="ACC HTI Practitioner"/>
-      <description value="A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID is mandatory; HPI CPN is optional."/>
+      <description value="A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID and HPI CPN are both mandatory."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -380,7 +380,7 @@
         <reference value="ValueSet/acc-hti-procedure"/>
       </reference>
       <name value="ACC HTI Procedure"/>
-      <description value="DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here."/>
+      <description value="Constrained set of SNOMED CT imaging procedure concepts for ACC High Tech Imaging, derived from the HTIS service schedule to SNOMED CT mapping (Final List). Concepts carry modality, body site, laterality and contrast. ACC service item codes are NOT used for the clinical procedure; the comment against each concept lists the service item(s) it maps from (informative only)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -435,7 +435,7 @@
         <reference value="StructureDefinition/acc-hti-organization"/>
       </reference>
       <name value="ACC HTI Supplier Organization"/>
-      <description value="The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional."/>
+      <description value="The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -491,6 +491,28 @@
       </reference>
       <name value="HTI Procedure Status"/>
       <description value="Procedure.status values allowed for HTI (Service Completion Code)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/acc-hti-procedure-status-reason"/>
+      </reference>
+      <name value="HTI Procedure Status Reason"/>
+      <description value="All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/acc-hti-procedure-status-reason"/>
+      </reference>
+      <name value="HTI Procedure Status Reason"/>
+      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -564,28 +586,6 @@
         <valueString value="ValueSet"/>
       </extension>
       <reference>
-        <reference value="ValueSet/acc-hti-service-not-completed-reason"/>
-      </reference>
-      <name value="HTI Service Not Completed Reason"/>
-      <description value="All HTI service not completed reasons."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="CodeSystem"/>
-      </extension>
-      <reference>
-        <reference value="CodeSystem/acc-hti-service-not-completed-reason"/>
-      </reference>
-      <name value="HTI Service Not Completed Reason"/>
-      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason)."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="ValueSet"/>
-      </extension>
-      <reference>
         <reference value="ValueSet/acc-hti-service-variance-reason"/>
       </reference>
       <name value="HTI Service Variance Reason"/>
@@ -622,7 +622,7 @@
         <reference value="Bundle/hti-exit-completed"/>
       </reference>
       <name value="hti-exit-completed"/>
-      <description value="HTI Exit - procedure completed and reported, delivered procedure differs from requested (variance reason supplied)."/>
+      <description value="HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present."/>
       <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"/>
     </resource>
     <resource>
@@ -663,6 +663,17 @@
         <valueString value="StructureDefinition:extension"/>
       </extension>
       <reference>
+        <reference value="StructureDefinition/acc-hti-imaging-technique"/>
+      </reference>
+      <name value="Imaging Technique"/>
+      <description value="The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
         <reference value="StructureDefinition/acc-hti-referral-decision-date"/>
       </reference>
       <name value="Referral Decision Date"/>
@@ -688,7 +699,7 @@
         <reference value="StructureDefinition/acc-hti-referral-decline-reason-other"/>
       </reference>
       <name value="Referral Decline Reason - Other"/>
-      <description value="Free-text decline reason when the coded reason is other (SC-019)."/>
+      <description value="Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -743,7 +754,7 @@
         <reference value="StructureDefinition/acc-hti-service-not-completed-other-reason"/>
       </reference>
       <name value="Service Not Completed Reason - Other"/>
-      <description value="Free-text reason when Procedure.statusReason is other (SC-025)."/>
+      <description value="Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -755,17 +766,6 @@
       </reference>
       <name value="Service Variance Reason"/>
       <description value="Coded reason the delivered procedure differs from the requested procedure (SC-031)."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/acc-hti-service-variance-reason-other"/>
-      </reference>
-      <name value="Service Variance Reason - Other"/>
-      <description value="Free-text variance reason when the coded variance reason is other."/>
       <exampleBoolean value="false"/>
     </resource>
     <page>

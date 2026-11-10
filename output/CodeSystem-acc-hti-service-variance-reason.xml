@@ -3,15 +3,15 @@
 <CodeSystem xmlns="http://hl7.org/fhir">
   <id value="acc-hti-service-variance-reason"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem acc-hti-service-variance-reason</b></p><a name="acc-hti-service-variance-reason"> </a><a name="hcacc-hti-service-variance-reason"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">clinical-appropriateness<a name="acc-hti-service-variance-reason-clinical-appropriateness"> </a></td><td>Clinical appropriateness</td><td>A different modality/procedure was clinically more appropriate.</td></tr><tr><td style="white-space:nowrap">referrer-discussion<a name="acc-hti-service-variance-reason-referrer-discussion"> </a></td><td>Referrer discussion</td><td>Changed after discussion with, or confirmation from, the referring provider.</td></tr><tr><td style="white-space:nowrap">radiologist-protocol-change<a name="acc-hti-service-variance-reason-radiologist-protocol-change"> </a></td><td>Radiologist protocol change</td><td>Changed following radiologist protocol or clinical judgement.</td></tr><tr><td style="white-space:nowrap">incorrect-referral-code<a name="acc-hti-service-variance-reason-incorrect-referral-code"> </a></td><td>Incorrect referral code</td><td>Requested service code was incorrect or did not match the clinical request.</td></tr><tr><td style="white-space:nowrap">requested-service-unavailable<a name="acc-hti-service-variance-reason-requested-service-unavailable"> </a></td><td>Requested service unavailable</td><td>Requested service was unavailable and an appropriate alternative was delivered.</td></tr><tr><td style="white-space:nowrap">other<a name="acc-hti-service-variance-reason-other"> </a></td><td>Other</td><td>Other reason - free-text description required.</td></tr></table></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem acc-hti-service-variance-reason</b></p><a name="acc-hti-service-variance-reason"> </a><a name="hcacc-hti-service-variance-reason"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">appropriateness<a name="acc-hti-service-variance-reason-appropriateness"> </a></td><td>Clinical appropriateness</td><td>A different modality/procedure was clinically more appropriate.</td></tr><tr><td style="white-space:nowrap">referrer-discussion<a name="acc-hti-service-variance-reason-referrer-discussion"> </a></td><td>Referrer discussion</td><td>Changed after discussion with, or confirmation from, the referring provider.</td></tr><tr><td style="white-space:nowrap">protocol-change<a name="acc-hti-service-variance-reason-protocol-change"> </a></td><td>Radiologist protocol change</td><td>Changed following radiologist protocol or clinical judgement.</td></tr><tr><td style="white-space:nowrap">incorrect-referral<a name="acc-hti-service-variance-reason-incorrect-referral"> </a></td><td>Incorrect referral code</td><td>Requested service code was incorrect or did not match the clinical request.</td></tr><tr><td style="white-space:nowrap">service-unavailable<a name="acc-hti-service-variance-reason-service-unavailable"> </a></td><td>Requested service unavailable</td><td>Requested service was unavailable and an appropriate alternative was delivered.</td></tr><tr><td style="white-space:nowrap">other<a name="acc-hti-service-variance-reason-other"> </a></td><td>Other</td><td>Other agreed reason.</td></tr></table></div>
   </text>
   <url value="http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason"/>
-  <version value="0.1.0"/>
+  <version value="0.2.0"/>
   <name value="AccHtiServiceVarianceReason"/>
   <title value="HTI Service Variance Reason"/>
   <status value="draft"/>
   <experimental value="true"/>
-  <date value="2026-10-16"/>
+  <date value="2026-11-11"/>
   <publisher value="Accident Compensation Corporation"/>
   <contact>
     <name value="Accident Compensation Corporation"/>
@@ -30,7 +30,7 @@
   <content value="complete"/>
   <count value="6"/>
   <concept>
-    <code value="clinical-appropriateness"/>
+    <code value="appropriateness"/>
     <display value="Clinical appropriateness"/>
     <definition value="A different modality/procedure was clinically more appropriate."/>
   </concept>
@@ -40,23 +40,23 @@
     <definition value="Changed after discussion with, or confirmation from, the referring provider."/>
   </concept>
   <concept>
-    <code value="radiologist-protocol-change"/>
+    <code value="protocol-change"/>
     <display value="Radiologist protocol change"/>
     <definition value="Changed following radiologist protocol or clinical judgement."/>
   </concept>
   <concept>
-    <code value="incorrect-referral-code"/>
+    <code value="incorrect-referral"/>
     <display value="Incorrect referral code"/>
     <definition value="Requested service code was incorrect or did not match the clinical request."/>
   </concept>
   <concept>
-    <code value="requested-service-unavailable"/>
+    <code value="service-unavailable"/>
     <display value="Requested service unavailable"/>
     <definition value="Requested service was unavailable and an appropriate alternative was delivered."/>
   </concept>
   <concept>
     <code value="other"/>
     <display value="Other"/>
-    <definition value="Other reason - free-text description required."/>
+    <definition value="Other agreed reason."/>
   </concept>
 </CodeSystem>

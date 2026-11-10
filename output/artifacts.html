@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+    <title>Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.1.0 - ci-build
+            <span style="display:inline-block;">0.2.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Artifacts Summary</h2>
   
   
@@ -189,7 +189,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-location">ACC HTI Facility</a>
             </td>
             <td>
-<p>The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional.</p>
+<p>The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory.</p>
 </td>
          </tr>
          <tr>
@@ -207,7 +207,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-practitioner">ACC HTI Practitioner</a>
             </td>
             <td>
-<p>A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID is mandatory; HPI CPN is optional.</p>
+<p>A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID and HPI CPN are both mandatory.</p>
 </td>
          </tr>
          <tr>
@@ -261,7 +261,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-organization">ACC HTI Supplier Organization</a>
             </td>
             <td>
-<p>The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional.</p>
+<p>The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory.</p>
 </td>
          </tr>
       </tbody>
@@ -301,6 +301,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-imaging-technique.html"
+                  title="StructureDefinition/acc-hti-imaging-technique">Imaging Technique</a>
+            </td>
+            <td>
+<p>The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
                <a href="StructureDefinition-acc-hti-referral-decision-date.html"
                   title="StructureDefinition/acc-hti-referral-decision-date">Referral Decision Date</a>
             </td>
@@ -323,7 +332,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-referral-decline-reason-other">Referral Decline Reason - Other</a>
             </td>
             <td>
-<p>Free-text decline reason when the coded reason is other (SC-019).</p>
+<p>Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.</p>
 </td>
          </tr>
          <tr>
@@ -368,7 +377,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-service-not-completed-other-reason">Service Not Completed Reason - Other</a>
             </td>
             <td>
-<p>Free-text reason when Procedure.statusReason is other (SC-025).</p>
+<p>Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.</p>
 </td>
          </tr>
          <tr>
@@ -378,15 +387,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Coded reason the delivered procedure differs from the requested procedure (SC-031).</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="StructureDefinition-acc-hti-service-variance-reason-other.html"
-                  title="StructureDefinition/acc-hti-service-variance-reason-other">Service Variance Reason - Other</a>
-            </td>
-            <td>
-<p>Free-text variance reason when the coded variance reason is other.</p>
 </td>
          </tr>
       </tbody>
@@ -403,15 +403,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="ValueSet/acc-hti-procedure">ACC HTI Procedure</a>
             </td>
             <td>
-<table>
-  <tbody>
-    <tr>
-      <td>DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005</td>
-      <td>Imaging (procedure)</td>
-      <td>is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.</td>
-    </tr>
-  </tbody>
-</table>
+<p>Constrained set of SNOMED CT imaging procedure concepts for ACC High Tech Imaging, derived from the HTIS service schedule to SNOMED CT mapping (Final List). Concepts carry modality, body site, laterality and contrast. ACC service item codes are NOT used for the clinical procedure; the comment against each concept lists the service item(s) it maps from (informative only).</p>
 </td>
          </tr>
          <tr>
@@ -430,6 +422,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>Procedure.status values allowed for HTI (Service Completion Code).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-acc-hti-procedure-status-reason.html"
+                  title="ValueSet/acc-hti-procedure-status-reason">HTI Procedure Status Reason</a>
+            </td>
+            <td>
+<p>All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3.</p>
 </td>
          </tr>
          <tr>
@@ -461,15 +462,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="ValueSet-acc-hti-service-not-completed-reason.html"
-                  title="ValueSet/acc-hti-service-not-completed-reason">HTI Service Not Completed Reason</a>
-            </td>
-            <td>
-<p>All HTI service not completed reasons.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="ValueSet-acc-hti-service-variance-reason.html"
                   title="ValueSet/acc-hti-service-variance-reason">HTI Service Variance Reason</a>
             </td>
@@ -494,6 +486,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <table class="grid">
       <col style="width:20%"/>
       <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-acc-hti-procedure-status-reason.html"
+                  title="CodeSystem/acc-hti-procedure-status-reason">HTI Procedure Status Reason</a>
+            </td>
+            <td>
+<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2.</p>
+</td>
+         </tr>
          <tr>
             <td style="column-width:30%">
                <a href="CodeSystem-acc-hti-referral-decline-reason.html"
@@ -523,15 +524,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="CodeSystem-acc-hti-service-not-completed-reason.html"
-                  title="CodeSystem/acc-hti-service-not-completed-reason">HTI Service Not Completed Reason</a>
-            </td>
-            <td>
-<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="CodeSystem-acc-hti-service-variance-reason.html"
                   title="CodeSystem/acc-hti-service-variance-reason">HTI Service Variance Reason</a>
             </td>
@@ -552,7 +544,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                <a href="Bundle-hti-exit-completed.html" title="Bundle/hti-exit-completed">hti-exit-completed</a>
             </td>
             <td>
-<p>HTI Exit - procedure completed and reported, delivered procedure differs from requested (variance reason supplied).</p>
+<p>HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.</p>
 </td>
          </tr>
          <tr>
@@ -600,7 +592,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

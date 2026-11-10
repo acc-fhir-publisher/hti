@@ -12,6 +12,8 @@
   <sch:pattern>
     <sch:title>f:DiagnosticReport</sch:title>
     <sch:rule context="f:DiagnosticReport">
+      <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique']) &gt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique': minimum cardinality of 'extension' is 1</sch:assert>
+      <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings']) &gt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings': minimum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-comparison']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-comparison': maximum cardinality of 'extension' is 1</sch:assert>

@@ -21,10 +21,14 @@ htmlxhtmldisplay","",0,1,"","","","Narrative {[]} {[]}
 "DiagnosticReport.contained","DiagnosticReport.contained","","inline resources
 anonymous resourcescontained resources","",0,*,"","","","Resource {[]} {[]}
 ","Contained, inline Resources","These resources do not have an independent existence apart from the resource that contains them - they cannot be identified independently, and nor can they have their own independent transaction scope.","This should never be done when the content can be identified properly, as once identification is lost, it is extremely difficult (and context dependent) to restore it again. Contained resources may have profiles and tags In their meta elements, but SHALL NOT have security labels.","","","","","","","","",,,,,"",,,,"DomainResource.contained",0,*,"","","N/A"
-"DiagnosticReport.extension","DiagnosticReport.extension","","","",1,*,"","","","Extension {[]} {[]}
+"DiagnosticReport.extension","DiagnosticReport.extension","","","",2,*,"","","","Extension {[]} {[]}
 ","Extension","An Extension","","","","","","","","","",,,,,"","value:url}
 ","",,"open","DomainResource.extension",0,*,"","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
+"DiagnosticReport.extension:imagingTechnique","DiagnosticReport.extension","imagingTechnique","","",1,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique]]} {[]}
+","Imaging Technique","The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
+ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}","n/a","N/A"
 "DiagnosticReport.extension:reportFindings","DiagnosticReport.extension","reportFindings","","",1,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings]]} {[]}
 ","Report Findings","Body of the report describing what the radiologist observed (SC-045).","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
@@ -34,7 +38,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}","n/a","N/A"
 "DiagnosticReport.extension:reportDelayReason","DiagnosticReport.extension","reportDelayReason","","",0,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-delay-reason]]} {[]}
-","Report Delay Reason","Coded reason the report was provided outside the agreed timeframe (SC-039).","Mandatory if issued is more than 5 working days before receipt by ACC. Enforced by the ACC API on create only (not update) - not expressible in the profile.","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+","Report Delay Reason","Coded reason the report was provided outside the agreed timeframe (SC-039).","Optional. Suppliers should provide it when the report is received by ACC more than 5 business days after the service delivered date; the ACC API does not enforce this (Data Points SC-039).","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}","n/a","N/A"
 "DiagnosticReport.modifierExtension","DiagnosticReport.modifierExtension","","extensions

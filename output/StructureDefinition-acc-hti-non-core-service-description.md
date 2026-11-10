@@ -1,4 +1,4 @@
-# Delivered Non-Core Service Description - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Delivered Non-Core Service Description - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiNonCoreServiceDescription |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiNonCoreServiceDescription |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 Description of a delivered non-core service (SC-029).
@@ -47,12 +47,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-non-core-ser
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-non-core-service-description",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiNonCoreServiceDescription",
   "title" : "Delivered Non-Core Service Description",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

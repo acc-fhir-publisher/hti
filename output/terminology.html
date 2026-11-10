@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Terminology - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+    <title>Terminology - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.1.0 - ci-build
+            <span style="display:inline-block;">0.2.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Terminology</h2>
   
 
@@ -160,7 +160,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td><a href="ValueSet-acc-hti-procedure.html">ACC HTI Procedure</a></td>
       <td>ServiceRequest.code, Procedure.code</td>
-      <td>required (DRAFT placeholder: SNOMED CT « 363679005 Imaging)</td>
+      <td>required (enumerated SNOMED CT, generated from the HTIS-to-SNOMED mapping)</td>
     </tr>
     <tr>
       <td><a href="ValueSet-acc-hti-procedure-status.html">HTI Procedure Status</a></td>
@@ -168,9 +168,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>required</td>
     </tr>
     <tr>
-      <td><a href="ValueSet-acc-hti-service-not-completed-reason.html">HTI Service Not Completed Reason</a></td>
+      <td><a href="ValueSet-acc-hti-procedure-status-reason.html">HTI Procedure Status Reason</a></td>
       <td>Procedure.statusReason</td>
-      <td>required</td>
+      <td>required; per-status subsets <a href="ValueSet-acc-hti-not-done-reason.html">not-done</a> and <a href="ValueSet-acc-hti-stopped-reason.html">stopped</a> enforced by invariants</td>
     </tr>
     <tr>
       <td><a href="ValueSet-acc-hti-referral-decline-reason.html">HTI Referral Decline Reason</a></td>
@@ -195,7 +195,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p>ACC service item codes (e.g. R11A, T30, X26) are contractual/billing constructs and are deliberately <strong>not</strong> used for the clinical procedure.</p>
+<p>ACC service item codes (e.g. R11, T30, X26) are contractual/billing constructs and are deliberately <strong>not</strong> used for the clinical procedure. The procedure value set source lists the service item(s) each concept was mapped from as a comment; regenerate it with <code class="language-plaintext highlighter-rouge">python3 -I scripts/gen-procedure-vs.py "&lt;mapping workbook&gt;.xlsx"</code>.</p>
+
+<p>31 concepts in the procedure value set come from national SNOMED CT extensions (UK, US, NL) or International releases newer than the one used for validation, so the terminology check reports them as unknown; see <a href="open-issues.html">Open Issues</a>.</p>
 
 
 
@@ -216,7 +218,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

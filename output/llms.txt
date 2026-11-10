@@ -1,4 +1,4 @@
-# hl7.org.nz.fhir.ig.hti#0.1.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
+# hl7.org.nz.fhir.ig.hti#0.2.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
 
 ## Pages
 
@@ -16,21 +16,21 @@
 
 ### CodeSystems
 
+* [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md)
 * [HTI Referral Decline Reason](CodeSystem-acc-hti-referral-decline-reason.md)
 * [HTI Report Delay Reason](CodeSystem-acc-hti-report-delay-reason.md)
 * [HTI Report Type](CodeSystem-acc-hti-report-type.md)
-* [HTI Service Not Completed Reason](CodeSystem-acc-hti-service-not-completed-reason.md)
 * [HTI Service Variance Reason](CodeSystem-acc-hti-service-variance-reason.md)
 
 ### ValueSets
 
 * [HTI Not-Done Reason](ValueSet-acc-hti-not-done-reason.md)
+* [HTI Procedure Status Reason](ValueSet-acc-hti-procedure-status-reason.md)
 * [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md)
 * [ACC HTI Procedure](ValueSet-acc-hti-procedure.md)
 * [HTI Referral Decline Reason](ValueSet-acc-hti-referral-decline-reason.md)
 * [HTI Report Delay Reason](ValueSet-acc-hti-report-delay-reason.md)
 * [HTI Report Type](ValueSet-acc-hti-report-type.md)
-* [HTI Service Not Completed Reason](ValueSet-acc-hti-service-not-completed-reason.md)
 * [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.md)
 * [HTI Stopped Reason](ValueSet-acc-hti-stopped-reason.md)
 
@@ -52,6 +52,7 @@
 
 * [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md)
 * [First Client Contact Attempt Date](StructureDefinition-acc-hti-first-client-contact-attempt-date.md)
+* [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md)
 * [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md)
 * [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md)
 * [Referral Decline Reason - Other](StructureDefinition-acc-hti-referral-decline-reason-other.md)
@@ -61,7 +62,6 @@
 * [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md)
 * [Report Findings](StructureDefinition-acc-hti-report-findings.md)
 * [Service Not Completed Reason - Other](StructureDefinition-acc-hti-service-not-completed-other-reason.md)
-* [Service Variance Reason - Other](StructureDefinition-acc-hti-service-variance-reason-other.md)
 * [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md)
 
 ### ImplementationGuides

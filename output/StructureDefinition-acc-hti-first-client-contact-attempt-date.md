@@ -1,4 +1,4 @@
-# First Client Contact Attempt Date - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# First Client Contact Attempt Date - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiFirstClientContactAttemptDate |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiFirstClientContactAttemptDate |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable.
@@ -48,12 +48,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-first-client
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-first-client-contact-attempt-date",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiFirstClientContactAttemptDate",
   "title" : "First Client Contact Attempt Date",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

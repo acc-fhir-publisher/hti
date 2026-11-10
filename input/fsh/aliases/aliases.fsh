@@ -1,4 +1,5 @@
 // base / external
+Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
 Alias: $SCT = http://snomed.info/sct
 Alias: $event-status = http://hl7.org/fhir/event-status
 Alias: $nz-patient = http://hl7.org.nz/fhir/StructureDefinition/NzPatient
@@ -40,16 +41,16 @@ Alias: $hti-service-not-completed-other-reason = http://hl7.org.nz/fhir/Structur
 Alias: $hti-non-core-service-description = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description
 Alias: $hti-adverse-event-type = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type
 Alias: $hti-service-variance-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason
-Alias: $hti-service-variance-reason-other = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other
 Alias: $hti-report-delay-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-delay-reason
 Alias: $hti-report-comparison = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-comparison
 Alias: $hti-report-findings = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings
+Alias: $hti-imaging-technique = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique
 
 // terminology
 Alias: $hti-procedure-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure
 Alias: $hti-procedure-status-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status
-Alias: $hti-service-not-completed-reason-cs = http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason
-Alias: $hti-service-not-completed-reason-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason
+Alias: $hti-procedure-status-reason-cs = http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason
+Alias: $hti-procedure-status-reason-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason
 Alias: $hti-not-done-reason-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason
 Alias: $hti-stopped-reason-vs = http://hl7.org.nz/fhir/ValueSet/acc-hti-stopped-reason
 Alias: $hti-referral-decline-reason-cs = http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason

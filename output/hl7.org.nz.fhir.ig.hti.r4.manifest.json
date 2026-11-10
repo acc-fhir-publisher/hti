@@ -1,6 +1,6 @@
 {
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261016005837",
+  "date" : "20261110223301",
   "name" : "hl7.org.nz.fhir.ig.hti"
 }

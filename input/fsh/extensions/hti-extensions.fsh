@@ -28,7 +28,7 @@ Description: "Date the supplier first attempted to contact the client (SC-015). 
 Extension: HtiReferralDeclineReasonOther
 Id: acc-hti-referral-decline-reason-other
 Title: "Referral Decline Reason - Other"
-Description: "Free-text decline reason when the coded reason is other (SC-019)."
+Description: "Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
 * insert Hti-Metadata
 * insert Hti-Extension-Context(ServiceRequest)
 * insert Hti-Simple-Extension(string)
@@ -37,7 +37,7 @@ Description: "Free-text decline reason when the coded reason is other (SC-019)."
 Extension: HtiServiceNotCompletedOtherReason
 Id: acc-hti-service-not-completed-other-reason
 Title: "Service Not Completed Reason - Other"
-Description: "Free-text reason when Procedure.statusReason is other (SC-025)."
+Description: "Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
 * insert Hti-Metadata
 * insert Hti-Extension-Context(Procedure)
 * insert Hti-Simple-Extension(string)
@@ -61,12 +61,12 @@ Description: "Free-text description of a self-identified adverse event (SC-043).
 * insert Hti-Simple-Extension(string)
 * valueString obeys hti-text-max-1000
 
-Extension: HtiServiceVarianceReasonOther
-Id: acc-hti-service-variance-reason-other
-Title: "Service Variance Reason - Other"
-Description: "Free-text variance reason when the coded variance reason is other."
+Extension: HtiImagingTechnique
+Id: acc-hti-imaging-technique
+Title: "Imaging Technique"
+Description: "The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport."
 * insert Hti-Metadata
-* insert Hti-Extension-Context(Procedure)
+* insert Hti-Extension-Context(DiagnosticReport)
 * insert Hti-Simple-Extension(string)
 * valueString obeys hti-text-max-1000
 
@@ -77,7 +77,6 @@ Description: "Comparison with previous imaging (SC-044)."
 * insert Hti-Metadata
 * insert Hti-Extension-Context(DiagnosticReport)
 * insert Hti-Simple-Extension(string)
-* valueString obeys hti-text-max-1000
 
 Extension: HtiReportFindings
 Id: acc-hti-report-findings
@@ -86,7 +85,6 @@ Description: "Body of the report describing what the radiologist observed (SC-04
 * insert Hti-Metadata
 * insert Hti-Extension-Context(DiagnosticReport)
 * insert Hti-Simple-Extension(string)
-* valueString obeys hti-text-max-1000
 
 Extension: HtiReferralDeclineReason
 Id: acc-hti-referral-decline-reason

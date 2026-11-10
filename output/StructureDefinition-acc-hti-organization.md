@@ -1,4 +1,4 @@
-# ACC HTI Supplier Organization - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# ACC HTI Supplier Organization - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,12 +8,12 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiOrganization |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiOrganization |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional. 
+The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory. 
 
 **Usages:**
 
@@ -39,12 +39,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-organization",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiOrganization",
   "title" : "ACC HTI Supplier Organization",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -57,7 +57,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional.",
+  "description" : "The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -97,7 +97,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
         "description" : "Slice by identifier system",
         "rules" : "open"
       },
-      "min" : 1
+      "min" : 2
     },
     {
       "id" : "Organization.identifier:accVendorId",
@@ -123,7 +123,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
       "path" : "Organization.identifier",
       "sliceName" : "hpiOrganisationId",
       "short" : "HPI Organisation ID",
-      "min" : 0,
+      "min" : 1,
       "max" : "1"
     },
     {

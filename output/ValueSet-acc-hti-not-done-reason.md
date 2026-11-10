@@ -1,4 +1,4 @@
-# HTI Not-Done Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# HTI Not-Done Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:AccHtiNotDoneReasonVS |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:AccHtiNotDoneReasonVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -47,12 +47,12 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "acc-hti-not-done-reason",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "AccHtiNotDoneReasonVS",
   "title" : "HTI Not-Done Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -69,9 +69,9 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "compose" : {
     "include" : [{
-      "system" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason",
+      "system" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
       "concept" : [{
-        "code" : "did-not-attend"
+        "code" : "client-did-not-attend"
       },
       {
         "code" : "client-cancelled"
@@ -84,6 +84,9 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
       },
       {
         "code" : "service-no-longer-required"
+      },
+      {
+        "code" : "infrastructure-issue"
       },
       {
         "code" : "other"

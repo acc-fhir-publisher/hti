@@ -1,5 +1,7 @@
 # Task Plan: HTI FHIR Implementation Guide
 
+> **Successor 2026-11-11:** realignment to the revised source docs is tracked in `.planning/2026-11-11-hti-ig-v041126-realignment/`.
+
 ## Goal
 Build an ACC High Tech Imaging (HTI) FHIR R4 IG (FSH/SUSHI + IG Publisher), modelled on the ICP IG (/mnt/s/icp), implementing "SC - High Tech Imaging - FHIR Alignment.docx" v0.1, in a private GitHub repo.
 

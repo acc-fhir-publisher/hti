@@ -1,4 +1,4 @@
-# ACC HTI Patient - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# ACC HTI Patient - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiPatient |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiPatient |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -39,12 +39,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-patient",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiPatient",
   "title" : "ACC HTI Patient",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -92,17 +92,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "Patient",
-      "path" : "Patient",
-      "constraint" : [{
-        "key" : "hti-pat-1",
-        "severity" : "error",
-        "human" : "Either an NHI identifier or a birthDate (or both) must be supplied.",
-        "expression" : "identifier.where(system='https://standards.digital.health.nz/ns/nhi-id').exists() or birthDate.exists()",
-        "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient"
-      }]
-    },
-    {
       "id" : "Patient.identifier:NHI",
       "path" : "Patient.identifier",
       "sliceName" : "NHI",
@@ -113,6 +102,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
       "id" : "Patient.birthDate",
       "path" : "Patient.birthDate",
       "short" : "Client date of birth (SC-003)",
+      "min" : 1,
       "constraint" : [{
         "key" : "hti-date-not-in-future",
         "severity" : "error",

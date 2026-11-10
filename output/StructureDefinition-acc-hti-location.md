@@ -1,4 +1,4 @@
-# ACC HTI Facility - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# ACC HTI Facility - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,12 +8,12 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiLocation |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiLocation |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional. 
+The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory. 
 
 **Usages:**
 
@@ -39,12 +39,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-location",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiLocation",
   "title" : "ACC HTI Facility",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -57,7 +57,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional.",
+  "description" : "The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -87,7 +87,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
         "description" : "Slice by identifier system",
         "rules" : "open"
       },
-      "min" : 1
+      "min" : 2
     },
     {
       "id" : "Location.identifier:accFacilityId",
@@ -113,7 +113,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
       "path" : "Location.identifier",
       "sliceName" : "hpiFacilityId",
       "short" : "HPI Facility ID",
-      "min" : 0,
+      "min" : 1,
       "max" : "1"
     },
     {

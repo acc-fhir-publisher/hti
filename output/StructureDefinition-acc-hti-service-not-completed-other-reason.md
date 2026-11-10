@@ -1,4 +1,4 @@
-# Service Not Completed Reason - Other - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Service Not Completed Reason - Other - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,11 +8,11 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiServiceNotCompletedOtherReason |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiServiceNotCompletedOtherReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
-Free-text reason when Procedure.statusReason is other (SC-025).
+Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.
 
 **Context of Use**
 
@@ -47,12 +47,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-not-
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-service-not-completed-other-reason",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiServiceNotCompletedOtherReason",
   "title" : "Service Not Completed Reason - Other",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -65,7 +65,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-not-
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Free-text reason when Procedure.statusReason is other (SC-025).",
+  "description" : "Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -87,7 +87,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-not-
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Service Not Completed Reason - Other",
-      "definition" : "Free-text reason when Procedure.statusReason is other (SC-025)."
+      "definition" : "Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
     },
     {
       "id" : "Extension.extension",

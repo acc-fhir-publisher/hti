@@ -1,6 +1,6 @@
 {
   "package": "hl7.org.nz.fhir.ig.hti",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "fhirVersion": "4.0.1",
   "extensions": [
     {
@@ -15,6 +15,13 @@
       "title": "First Client Contact Attempt Date",
       "types": [
         "date"
+      ]
+    },
+    {
+      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique",
+      "title": "Imaging Technique",
+      "types": [
+        "string"
       ]
     },
     {
@@ -98,13 +105,6 @@
         "Coding",
         "string"
       ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other",
-      "title": "Service Variance Reason - Other",
-      "types": [
-        "string"
-      ]
     }
   ],
   "profiles": {
@@ -173,6 +173,10 @@
       "Bundle.entry.resource",
       "ServiceRequest"
     ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique": [
+      "Bundle.entry.resource",
+      "DiagnosticReport"
+    ],
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description": [
       "Procedure"
     ],
@@ -207,9 +211,6 @@
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason": [
       "Bundle.entry.resource",
-      "Procedure"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other": [
       "Procedure"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/additional-authorisation": [

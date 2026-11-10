@@ -1,4 +1,4 @@
-# Referral Decline Reason - Other - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Referral Decline Reason - Other - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,11 +8,11 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiReferralDeclineReasonOther |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiReferralDeclineReasonOther |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
-Free-text decline reason when the coded reason is other (SC-019).
+Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.
 
 **Context of Use**
 
@@ -47,12 +47,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-dec
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-referral-decline-reason-other",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiReferralDeclineReasonOther",
   "title" : "Referral Decline Reason - Other",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -65,7 +65,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-dec
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Free-text decline reason when the coded reason is other (SC-019).",
+  "description" : "Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -87,7 +87,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-dec
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Referral Decline Reason - Other",
-      "definition" : "Free-text decline reason when the coded reason is other (SC-019)."
+      "definition" : "Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
     },
     {
       "id" : "Extension.extension",

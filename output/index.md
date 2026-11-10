@@ -1,4 +1,4 @@
-# IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * **IG Home**
@@ -7,14 +7,14 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HTI |
+| *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.2.0 |
+| Draft as of 2026-11-10 | *Computable Name*:HTI |
 
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
-It implements **SC - High Tech Imaging - FHIR Alignment** (v0.1, draft) and the coded sets in **SC HTI Data points DRAFT v141026**.
+It implements **SC HTI - FHIR Alignment** (v0.1, draft, revised Nov 2026), the coded sets and validations in **SC HTI Data Points DRAFT v041126**, and the procedure value set from **SC HTI Mapping - HTIS to SNOMED Procedure Code** (Final List).
 
-> **Status: DRAFT.** Several design points are still open - see [Open Issues](open-issues.md).
+> **Status: DRAFT (0.2.0).** Several design points are still open - see [Open Issues](open-issues.md).
 
 ### Scope
 
@@ -33,10 +33,19 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 | [ServiceRequest](StructureDefinition-acc-hti-servicerequest.md) | Referral received and requested imaging procedure |
 | [Procedure](StructureDefinition-acc-hti-procedure.md) | Imaging procedure delivered, stopped or not done |
 | [DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md) | Radiology report metadata/content |
-| [Patient](StructureDefinition-acc-hti-patient.md) | Client (NHI and/or DOB) |
+| [Patient](StructureDefinition-acc-hti-patient.md) | Client (DOB mandatory, NHI optional) |
 | [Organization](StructureDefinition-acc-hti-organization.md) | HTI supplier |
 | [Practitioner](StructureDefinition-acc-hti-practitioner.md) | Referrer, radiologist, report provider |
 | [Location](StructureDefinition-acc-hti-location.md) | Facility |
+
+### Changes in 0.2.0
+
+* Status reason, variance reason and report delay reason codes aligned to FHIR Alignment Appendix 2; status reason value set renamed `acc-hti-procedure-status-reason`; `infrastructure-issue` added (not-done and stopped).
+* ACC HTI Procedure value set enumerated from the HTIS-to-SNOMED mapping (replaces the `is-a 363679005` placeholder).
+* Procedure accession number (identifier type ACSN), required when completed.
+* Imaging technique moved from `Procedure.note` to a DiagnosticReport extension (1..1).
+* HPI identifiers mandatory for supplier, practitioners and facility; client DOB mandatory.
+* Service Variance Reason - Other extension removed; report delay reason no longer API-enforced.
 
 
 
@@ -47,11 +56,11 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
   "resourceType" : "ImplementationGuide",
   "id" : "hl7.org.nz.fhir.ig.hti",
   "url" : "http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-10-16T00:58:37+00:00",
+  "date" : "2026-11-10T22:33:01+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -76,7 +85,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.3.0"
+    "version" : "5.4.0"
   },
   {
     "id" : "fhir_org_nz_ig_base",
@@ -492,7 +501,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-location"
       },
       "name" : "ACC HTI Facility",
-      "description" : "The facility where the HTI procedure took place (or was to take place). ACC Facility ID is mandatory; HPI Facility ID is optional.",
+      "description" : "The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory.",
       "exampleBoolean" : false
     },
     {
@@ -524,7 +533,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-practitioner"
       },
       "name" : "ACC HTI Practitioner",
-      "description" : "A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID is mandatory; HPI CPN is optional.",
+      "description" : "A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID and HPI CPN are both mandatory.",
       "exampleBoolean" : false
     },
     {
@@ -556,7 +565,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "ValueSet/acc-hti-procedure"
       },
       "name" : "ACC HTI Procedure",
-      "description" : "DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here.",
+      "description" : "Constrained set of SNOMED CT imaging procedure concepts for ACC High Tech Imaging, derived from the HTIS service schedule to SNOMED CT mapping (Final List). Concepts carry modality, body site, laterality and contrast. ACC service item codes are NOT used for the clinical procedure; the comment against each concept lists the service item(s) it maps from (informative only).",
       "exampleBoolean" : false
     },
     {
@@ -636,7 +645,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-organization"
       },
       "name" : "ACC HTI Supplier Organization",
-      "description" : "The contracted HTI supplier. ACC Vendor ID is mandatory; HPI Organisation ID is optional.",
+      "description" : "The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory.",
       "exampleBoolean" : false
     },
     {
@@ -717,6 +726,38 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       "name" : "HTI Procedure Status",
       "description" : "Procedure.status values allowed for HTI (Service Completion Code).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "ValueSet"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "ValueSet-acc-hti-procedure-status-reason.html"
+      }],
+      "reference" : {
+        "reference" : "ValueSet/acc-hti-procedure-status-reason"
+      },
+      "name" : "HTI Procedure Status Reason",
+      "description" : "All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "CodeSystem"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "CodeSystem-acc-hti-procedure-status-reason.html"
+      }],
+      "reference" : {
+        "reference" : "CodeSystem/acc-hti-procedure-status-reason"
+      },
+      "name" : "HTI Procedure Status Reason",
+      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2.",
       "exampleBoolean" : false
     },
     {
@@ -822,38 +863,6 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "ValueSet-acc-hti-service-not-completed-reason.html"
-      }],
-      "reference" : {
-        "reference" : "ValueSet/acc-hti-service-not-completed-reason"
-      },
-      "name" : "HTI Service Not Completed Reason",
-      "description" : "All HTI service not completed reasons.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "CodeSystem"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "CodeSystem-acc-hti-service-not-completed-reason.html"
-      }],
-      "reference" : {
-        "reference" : "CodeSystem/acc-hti-service-not-completed-reason"
-      },
-      "name" : "HTI Service Not Completed Reason",
-      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "ValueSet"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "ValueSet-acc-hti-service-variance-reason.html"
       }],
       "reference" : {
@@ -908,7 +917,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "Bundle/hti-exit-completed"
       },
       "name" : "hti-exit-completed",
-      "description" : "HTI Exit - procedure completed and reported, delivered procedure differs from requested (variance reason supplied).",
+      "description" : "HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.",
       "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"
     },
     {
@@ -966,6 +975,22 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-acc-hti-imaging-technique.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/acc-hti-imaging-technique"
+      },
+      "name" : "Imaging Technique",
+      "description" : "The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-acc-hti-referral-decision-date.html"
       }],
       "reference" : {
@@ -1004,7 +1029,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-referral-decline-reason-other"
       },
       "name" : "Referral Decline Reason - Other",
-      "description" : "Free-text decline reason when the coded reason is other (SC-019).",
+      "description" : "Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.",
       "exampleBoolean" : false
     },
     {
@@ -1084,7 +1109,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-service-not-completed-other-reason"
       },
       "name" : "Service Not Completed Reason - Other",
-      "description" : "Free-text reason when Procedure.statusReason is other (SC-025).",
+      "description" : "Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues.",
       "exampleBoolean" : false
     },
     {
@@ -1101,22 +1126,6 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       "name" : "Service Variance Reason",
       "description" : "Coded reason the delivered procedure differs from the requested procedure (SC-031).",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-acc-hti-service-variance-reason-other.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/acc-hti-service-variance-reason-other"
-      },
-      "name" : "Service Variance Reason - Other",
-      "description" : "Free-text variance reason when the coded variance reason is other.",
       "exampleBoolean" : false
     }],
     "page" : {

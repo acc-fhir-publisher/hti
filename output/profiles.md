@@ -1,4 +1,4 @@
-# Profiles - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Profiles - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * **Profiles**

@@ -1,4 +1,4 @@
-# Adverse Event Type - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# Adverse Event Type - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiAdverseEventType |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiAdverseEventType |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 Free-text description of a self-identified adverse event (SC-043).
@@ -47,12 +47,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-adverse-even
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-adverse-event-type",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiAdverseEventType",
   "title" : "Adverse Event Type",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

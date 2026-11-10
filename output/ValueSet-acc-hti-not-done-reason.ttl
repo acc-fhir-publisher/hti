@@ -10,15 +10,15 @@
   fhir:Resource.id [ fhir:value "acc-hti-not-done-reason"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-not-done-reason</b></p><a name=\"acc-hti-not-done-reason\"> </a><a name=\"hcacc-hti-not-done-reason\"> </a><ul><li>Include these codes as defined in <a href=\"CodeSystem-acc-hti-service-not-completed-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-did-not-attend\">did-not-attend</a></td><td style=\"color: #cccccc\">Did not attend</td><td>Client did not attend the scheduled HTI service and did not cancel prior.</td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-client-cancelled\">client-cancelled</a></td><td style=\"color: #cccccc\">Client cancelled</td><td>Client cancelled before the scheduled HTI service date.</td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-supplier-cancelled\">supplier-cancelled</a></td><td style=\"color: #cccccc\">Supplier cancelled</td><td>Supplier cancelled or was not able to perform the service.</td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-unable-to-contact-client\">unable-to-contact-client</a></td><td style=\"color: #cccccc\">Unable to contact client</td><td>Supplier could not contact the client to arrange the service.</td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-service-no-longer-required\">service-no-longer-required</a></td><td style=\"color: #cccccc\">Service no longer required</td><td>Service was no longer required by the time of appointment or decision.</td></tr><tr><td><a href=\"CodeSystem-acc-hti-service-not-completed-reason.html#acc-hti-service-not-completed-reason-other\">other</a></td><td style=\"color: #cccccc\">Other</td><td>Other reason - free-text description required.</td></tr></table></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-not-done-reason</b></p><a name=\"acc-hti-not-done-reason\"> </a><a name=\"hcacc-hti-not-done-reason\"> </a><ul><li>Include these codes as defined in <a href=\"CodeSystem-acc-hti-procedure-status-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.2.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-client-did-not-attend\">client-did-not-attend</a></td><td style=\"color: #cccccc\">Client did not attend</td><td>Client did not attend the scheduled HTI service and did not cancel prior. (not-done)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-client-cancelled\">client-cancelled</a></td><td style=\"color: #cccccc\">Client cancelled</td><td>Client cancelled before the scheduled HTI service date. (not-done)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-supplier-cancelled\">supplier-cancelled</a></td><td style=\"color: #cccccc\">Supplier cancelled</td><td>Supplier cancelled or was not able to perform the service. (not-done)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-unable-to-contact-client\">unable-to-contact-client</a></td><td style=\"color: #cccccc\">Unable to contact client</td><td>Supplier could not contact the client to arrange the service. (not-done)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-service-no-longer-required\">service-no-longer-required</a></td><td style=\"color: #cccccc\">Service no longer required</td><td>Service was no longer required by the time of appointment or decision. (not-done)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-infrastructure-issue\">infrastructure-issue</a></td><td style=\"color: #cccccc\">Infrastructure issue</td><td>Infrastructure (e.g. power or machine) issue prevented or interrupted the service. (not-done or stopped)</td></tr><tr><td><a href=\"CodeSystem-acc-hti-procedure-status-reason.html#acc-hti-procedure-status-reason-other\">other</a></td><td style=\"color: #cccccc\">Other</td><td>Other reason - free-text description required. (not-done or stopped)</td></tr></table></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason"] ;
-  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.version [ fhir:value "0.2.0"] ;
   fhir:ValueSet.name [ fhir:value "AccHtiNotDoneReasonVS"] ;
   fhir:ValueSet.title [ fhir:value "HTI Not-Done Reason"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-10-16"^^xsd:date] ;
+  fhir:ValueSet.date [ fhir:value "2026-11-11"^^xsd:date] ;
   fhir:ValueSet.publisher [ fhir:value "Accident Compensation Corporation"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;
@@ -38,10 +38,10 @@
   fhir:ValueSet.compose [
      fhir:ValueSet.compose.include [
        fhir:index 0 ;
-       fhir:ValueSet.compose.include.system [ fhir:value "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason" ] ;
+       fhir:ValueSet.compose.include.system [ fhir:value "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason" ] ;
        fhir:ValueSet.compose.include.concept [
          fhir:index 0 ;
-         fhir:ValueSet.compose.include.concept.code [ fhir:value "did-not-attend" ]
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "client-did-not-attend" ]
        ], [
          fhir:index 1 ;
          fhir:ValueSet.compose.include.concept.code [ fhir:value "client-cancelled" ]
@@ -56,6 +56,9 @@
          fhir:ValueSet.compose.include.concept.code [ fhir:value "service-no-longer-required" ]
        ], [
          fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "infrastructure-issue" ]
+       ], [
+         fhir:index 6 ;
          fhir:ValueSet.compose.include.concept.code [ fhir:value "other" ]
        ]
      ]

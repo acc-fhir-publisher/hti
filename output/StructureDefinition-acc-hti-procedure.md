@@ -1,4 +1,4 @@
-# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:HtiProcedure |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:HtiProcedure |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -38,12 +38,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-procedure",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "HtiProcedure",
   "title" : "ACC HTI Procedure",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -98,15 +98,15 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
       {
         "key" : "hti-proc-2",
         "severity" : "error",
-        "human" : "When status is 'not-done', statusReason must be one of: did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, other.",
-        "expression" : "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'other')).exists()",
+        "human" : "When status is 'not-done', statusReason must be one of: client-did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, infrastructure-issue, other.",
+        "expression" : "status = 'not-done' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('client-did-not-attend' | 'client-cancelled' | 'supplier-cancelled' | 'unable-to-contact-client' | 'service-no-longer-required' | 'infrastructure-issue' | 'other')).exists()",
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       },
       {
         "key" : "hti-proc-3",
         "severity" : "error",
-        "human" : "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, other.",
-        "expression" : "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason' and code in ('contraindication' | 'claustrophobia' | 'other')).exists()",
+        "human" : "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, infrastructure-issue, other.",
+        "expression" : "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('contraindication' | 'claustrophobia' | 'infrastructure-issue' | 'other')).exists()",
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       },
       {
@@ -117,17 +117,17 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       },
       {
-        "key" : "hti-proc-5",
+        "key" : "hti-proc-6",
         "severity" : "error",
-        "human" : "Service Variance Reason - Other must be supplied if, and only if, the service variance reason is 'other'.",
-        "expression" : "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason').value.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other').exists()",
+        "human" : "The radiologist (performer) is required unless status is 'not-done'.",
+        "expression" : "status != 'not-done' implies performer.actor.exists()",
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       },
       {
-        "key" : "hti-proc-6",
+        "key" : "hti-proc-7",
         "severity" : "error",
-        "human" : "Imaging technique (note) and the radiologist (performer) are required unless status is 'not-done'.",
-        "expression" : "status != 'not-done' implies (note.text.exists() and performer.actor.exists())",
+        "human" : "An accession number (identifier type ACSN) is required when status is 'completed'.",
+        "expression" : "status = 'completed' implies identifier.where(type.coding.where(system='http://terminology.hl7.org/CodeSystem/v2-0203' and code='ACSN').exists() and value.exists()).exists()",
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       }]
     },
@@ -188,15 +188,40 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
       }]
     },
     {
-      "id" : "Procedure.extension:serviceVarianceReasonOther",
-      "path" : "Procedure.extension",
-      "sliceName" : "serviceVarianceReasonOther",
+      "id" : "Procedure.identifier",
+      "path" : "Procedure.identifier",
+      "slicing" : {
+        "discriminator" : [{
+          "type" : "pattern",
+          "path" : "type"
+        }],
+        "description" : "Slice by identifier type",
+        "rules" : "open"
+      }
+    },
+    {
+      "id" : "Procedure.identifier:accessionNumber",
+      "path" : "Procedure.identifier",
+      "sliceName" : "accessionNumber",
+      "short" : "Accession number (PACS image reference); required when status = completed (hti-proc-7)",
       "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason-other"]
-      }]
+      "max" : "1"
+    },
+    {
+      "id" : "Procedure.identifier:accessionNumber.type",
+      "path" : "Procedure.identifier.type",
+      "min" : 1,
+      "patternCodeableConcept" : {
+        "coding" : [{
+          "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+          "code" : "ACSN"
+        }]
+      }
+    },
+    {
+      "id" : "Procedure.identifier:accessionNumber.value",
+      "path" : "Procedure.identifier.value",
+      "min" : 1
     },
     {
       "id" : "Procedure.basedOn",
@@ -220,10 +245,10 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
     {
       "id" : "Procedure.statusReason",
       "path" : "Procedure.statusReason",
-      "short" : "Service not completed reason (SC-024); see hti-proc-1..3",
+      "short" : "Procedure status reason (SC-024); see hti-proc-1..3",
       "binding" : {
         "strength" : "required",
-        "valueSet" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-not-completed-reason"
+        "valueSet" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason"
       }
     },
     {
@@ -253,7 +278,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
     {
       "id" : "Procedure.performed[x]",
       "path" : "Procedure.performed[x]",
-      "short" : "Service delivered date (SC-026)",
+      "short" : "Service delivered date (planned date when not-done) (SC-026)",
       "min" : 1,
       "type" : [{
         "code" : "dateTime"
@@ -271,12 +296,8 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
     {
       "id" : "Procedure.note",
       "path" : "Procedure.note",
-      "max" : "1"
-    },
-    {
-      "id" : "Procedure.note.text",
-      "path" : "Procedure.note.text",
-      "short" : "Imaging technique (SC-042)"
+      "comment" : "Imaging technique is carried on the DiagnosticReport (acc-hti-imaging-technique extension).",
+      "max" : "0"
     }]
   }
 }

@@ -1,7 +1,20 @@
 {
   "codeSystems" : [{
+    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
+    "version" : "0.2.0",
+    "status" : "draft",
+    "name" : "AccHtiProcedureStatusReason",
+    "title" : "HTI Procedure Status Reason",
+    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2.",
+    "uses" : {
+    },
+    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
+    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason"
+  },
+  {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReferralDeclineReason",
     "title" : "HTI Referral Decline Reason",
@@ -12,7 +25,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReportDelayReason",
     "title" : "HTI Report Delay Reason",
@@ -23,7 +36,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiReportType",
     "title" : "HTI Report Type",
@@ -33,21 +46,8 @@
     "ValueSet-acc-hti-report-type.html" : "HTI Report Type"
   },
   {
-    "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-not-completed-reason",
-    "version" : "0.1.0",
-    "status" : "draft",
-    "name" : "AccHtiServiceNotCompletedReason",
-    "title" : "HTI Service Not Completed Reason",
-    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason).",
-    "uses" : {
-    },
-    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
-    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
-    "ValueSet-acc-hti-service-not-completed-reason.html" : "HTI Service Not Completed Reason"
-  },
-  {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",
-    "version" : "0.1.0",
+    "version" : "0.2.0",
     "status" : "draft",
     "name" : "AccHtiServiceVarianceReason",
     "title" : "HTI Service Variance Reason",

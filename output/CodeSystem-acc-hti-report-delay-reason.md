@@ -1,4 +1,4 @@
-# HTI Report Delay Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0
+# HTI Report Delay Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason | *Version*:0.1.0 |
-| Draft as of 2026-10-16 | *Computable Name*:AccHtiReportDelayReason |
+| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason | *Version*:0.2.0 |
+| Draft as of 2026-11-11 | *Computable Name*:AccHtiReportDelayReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -28,12 +28,12 @@ Reasons a radiology report was provided outside the agreed timeframe.
   "resourceType" : "CodeSystem",
   "id" : "acc-hti-report-delay-reason",
   "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
-  "version" : "0.1.0",
+  "version" : "0.2.0",
   "name" : "AccHtiReportDelayReason",
   "title" : "HTI Report Delay Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-10-16",
+  "date" : "2026-11-11",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -67,7 +67,7 @@ Reasons a radiology report was provided outside the agreed timeframe.
     "definition" : "Delay due to a system, integration or technical issue."
   },
   {
-    "code" : "report-correction-required",
+    "code" : "correction-required",
     "display" : "Report correction required",
     "definition" : "Delay due to an amendment or correction requirement."
   },

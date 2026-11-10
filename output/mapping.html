@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Business-to-FHIR Mapping - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.1.0</title>
+    <title>Business-to-FHIR Mapping - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.1.0 - ci-build
+            <span style="display:inline-block;">0.2.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Business-to-FHIR Mapping</h2>
   
 
@@ -146,7 +146,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Mapping of source form fields to FHIR elements.</p>
+<p>Mapping of source data points (<em>SC HTI Data Points DRAFT v041126</em>, “Data requirements &amp; validations”) to FHIR elements.</p>
 
 <table>
   <thead>
@@ -178,28 +178,28 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Client DOB</td>
       <td>Y</td>
       <td>Y</td>
-      <td>Patient.birthDate</td>
+      <td>Patient.birthDate (1..1)</td>
     </tr>
     <tr>
       <td>SC-004</td>
       <td>Client NHI</td>
       <td>Y</td>
       <td>Y</td>
-      <td>Patient.identifier[NHI]</td>
+      <td>Patient.identifier[NHI] (0..1)</td>
     </tr>
     <tr>
       <td>SC-005</td>
       <td>Supplier ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.performer -&gt; Organization.identifier[accVendorId]</td>
+      <td>ServiceRequest.performer -&gt; Organization.identifier[accVendorId] + [hpiOrganisationId]</td>
     </tr>
     <tr>
       <td>SC-007</td>
       <td>Facility ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId]</td>
+      <td>ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId] + [hpiFacilityId]</td>
     </tr>
     <tr>
       <td>SC-008</td>
@@ -213,14 +213,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Referring Provider ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId]</td>
+      <td>ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId] + [hpiPersonId]</td>
     </tr>
     <tr>
       <td>SC-012</td>
       <td>Requested Procedure</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.code (SNOMED CT)</td>
+      <td>ServiceRequest.code (ACC HTI Procedure, SNOMED CT)</td>
     </tr>
     <tr>
       <td>SC-013</td>
@@ -269,7 +269,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Decline Reason - Other</td>
       <td>-</td>
       <td>Y</td>
-      <td>ServiceRequest.extension[declineReasonOther]</td>
+      <td>ServiceRequest.extension[declineReasonOther] (see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-024</td>
@@ -283,21 +283,21 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Service Not Completed - Other</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.extension[serviceNotCompletedOtherReason]</td>
+      <td>Procedure.extension[serviceNotCompletedOtherReason] (see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-026</td>
       <td>Service Delivered Date</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.performedDateTime</td>
+      <td>Procedure.performedDateTime (planned date when not-done)</td>
     </tr>
     <tr>
       <td>SC-027</td>
       <td>Delivered Procedure</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.code (SNOMED CT)</td>
+      <td>Procedure.code (ACC HTI Procedure, SNOMED CT)</td>
     </tr>
     <tr>
       <td>SC-029</td>
@@ -314,11 +314,18 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>n/a - in procedure code</td>
     </tr>
     <tr>
+      <td>-</td>
+      <td>Accession Number</td>
+      <td>Y</td>
+      <td>-</td>
+      <td>Procedure.identifier[accessionNumber] (type ACSN)</td>
+    </tr>
+    <tr>
       <td>SC-031</td>
       <td>Service Variance Reason</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.extension[serviceVarianceReason] (+ …Other)</td>
+      <td>Procedure.extension[serviceVarianceReason]</td>
     </tr>
     <tr>
       <td>SC-035</td>
@@ -360,14 +367,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Imaging Technique</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.note.text</td>
+      <td>DiagnosticReport.extension[imagingTechnique]</td>
     </tr>
     <tr>
       <td>SC-043</td>
       <td>Adverse Event Type</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.extension[adverseEventType]</td>
+      <td>Procedure.extension[adverseEventType] (free text)</td>
     </tr>
     <tr>
       <td>SC-044</td>
@@ -393,6 +400,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
+<p>SC IDs are taken from the workbook; several IDs are reused for different fields there (e.g. SC-026), so the field name is the reliable key.</p>
+
 
 
 
@@ -412,7 +421,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Fri, Oct 16, 2026 00:58+0000">2026-10-16</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

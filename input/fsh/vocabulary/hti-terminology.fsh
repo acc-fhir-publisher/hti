@@ -1,38 +1,41 @@
-CodeSystem: AccHtiServiceNotCompletedReason
-Id: acc-hti-service-not-completed-reason
-Title: "HTI Service Not Completed Reason"
-Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason)."
-* ^url = $hti-service-not-completed-reason-cs
+CodeSystem: AccHtiProcedureStatusReason
+Id: acc-hti-procedure-status-reason
+Title: "HTI Procedure Status Reason"
+Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2."
+* ^url = $hti-procedure-status-reason-cs
 * ^caseSensitive = true
 * insert Hti-Metadata
-* #did-not-attend "Did not attend" "Client did not attend the scheduled HTI service and did not cancel prior."
-* #client-cancelled "Client cancelled" "Client cancelled before the scheduled HTI service date."
-* #supplier-cancelled "Supplier cancelled" "Supplier cancelled or was not able to perform the service."
-* #unable-to-contact-client "Unable to contact client" "Supplier could not contact the client to arrange the service."
-* #service-no-longer-required "Service no longer required" "Service was no longer required by the time of appointment or decision."
-* #contraindication "Contraindication" "Service could not proceed (was stopped) due to a clinical contraindication."
-* #claustrophobia "Claustrophobia" "Service was stopped because the client could not tolerate the procedure (e.g. claustrophobia)."
-* #other "Other" "Other reason - free-text description required."
+* #client-did-not-attend "Client did not attend" "Client did not attend the scheduled HTI service and did not cancel prior. (not-done)"
+* #client-cancelled "Client cancelled" "Client cancelled before the scheduled HTI service date. (not-done)"
+* #supplier-cancelled "Supplier cancelled" "Supplier cancelled or was not able to perform the service. (not-done)"
+* #unable-to-contact-client "Unable to contact client" "Supplier could not contact the client to arrange the service. (not-done)"
+* #service-no-longer-required "Service no longer required" "Service was no longer required by the time of appointment or decision. (not-done)"
+* #infrastructure-issue "Infrastructure issue" "Infrastructure (e.g. power or machine) issue prevented or interrupted the service. (not-done or stopped)"
+* #contraindication "Contraindication" "Service could not proceed (was stopped) due to a clinical contraindication. (stopped)"
+* #claustrophobia "Claustrophobia" "Service was stopped because the client could not tolerate the procedure (e.g. claustrophobia). (stopped)"
+* #other "Other" "Other reason - free-text description required. (not-done or stopped)"
 
-ValueSet: AccHtiServiceNotCompletedReasonVS
-Id: acc-hti-service-not-completed-reason
-Title: "HTI Service Not Completed Reason"
-Description: "All HTI service not completed reasons."
-* ^url = $hti-service-not-completed-reason-vs
+ValueSet: AccHtiProcedureStatusReasonVS
+Id: acc-hti-procedure-status-reason
+Title: "HTI Procedure Status Reason"
+Description: "All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3."
+* ^url = $hti-procedure-status-reason-vs
 * insert Hti-Metadata
-* include codes from system $hti-service-not-completed-reason-cs
+* include codes from system $hti-procedure-status-reason-cs
+
 ValueSet: AccHtiNotDoneReasonVS
 Id: acc-hti-not-done-reason
 Title: "HTI Not-Done Reason"
 Description: "Reasons allowed when Procedure.status = not-done."
 * ^url = $hti-not-done-reason-vs
 * insert Hti-Metadata
-* $hti-service-not-completed-reason-cs#did-not-attend
-* $hti-service-not-completed-reason-cs#client-cancelled
-* $hti-service-not-completed-reason-cs#supplier-cancelled
-* $hti-service-not-completed-reason-cs#unable-to-contact-client
-* $hti-service-not-completed-reason-cs#service-no-longer-required
-* $hti-service-not-completed-reason-cs#other
+* $hti-procedure-status-reason-cs#client-did-not-attend
+* $hti-procedure-status-reason-cs#client-cancelled
+* $hti-procedure-status-reason-cs#supplier-cancelled
+* $hti-procedure-status-reason-cs#unable-to-contact-client
+* $hti-procedure-status-reason-cs#service-no-longer-required
+* $hti-procedure-status-reason-cs#infrastructure-issue
+* $hti-procedure-status-reason-cs#other
 
 ValueSet: AccHtiStoppedReasonVS
 Id: acc-hti-stopped-reason
@@ -40,9 +43,10 @@ Title: "HTI Stopped Reason"
 Description: "Reasons allowed when Procedure.status = stopped."
 * ^url = $hti-stopped-reason-vs
 * insert Hti-Metadata
-* $hti-service-not-completed-reason-cs#contraindication
-* $hti-service-not-completed-reason-cs#claustrophobia
-* $hti-service-not-completed-reason-cs#other
+* $hti-procedure-status-reason-cs#contraindication
+* $hti-procedure-status-reason-cs#claustrophobia
+* $hti-procedure-status-reason-cs#infrastructure-issue
+* $hti-procedure-status-reason-cs#other
 
 ValueSet: AccHtiProcedureStatusVS
 Id: acc-hti-procedure-status
@@ -83,12 +87,12 @@ Description: "Reasons the delivered procedure differs from the requested procedu
 * ^url = $hti-service-variance-reason-cs
 * ^caseSensitive = true
 * insert Hti-Metadata
-* #clinical-appropriateness "Clinical appropriateness" "A different modality/procedure was clinically more appropriate."
+* #appropriateness "Clinical appropriateness" "A different modality/procedure was clinically more appropriate."
 * #referrer-discussion "Referrer discussion" "Changed after discussion with, or confirmation from, the referring provider."
-* #radiologist-protocol-change "Radiologist protocol change" "Changed following radiologist protocol or clinical judgement."
-* #incorrect-referral-code "Incorrect referral code" "Requested service code was incorrect or did not match the clinical request."
-* #requested-service-unavailable "Requested service unavailable" "Requested service was unavailable and an appropriate alternative was delivered."
-* #other "Other" "Other reason - free-text description required."
+* #protocol-change "Radiologist protocol change" "Changed following radiologist protocol or clinical judgement."
+* #incorrect-referral "Incorrect referral code" "Requested service code was incorrect or did not match the clinical request."
+* #service-unavailable "Requested service unavailable" "Requested service was unavailable and an appropriate alternative was delivered."
+* #other "Other" "Other agreed reason."
 
 ValueSet: AccHtiServiceVarianceReasonVS
 Id: acc-hti-service-variance-reason
@@ -107,7 +111,7 @@ Description: "Reasons a radiology report was provided outside the agreed timefra
 * #radiologist-delay "Radiologist delay" "Delay due to radiologist completion/sign-off timing."
 * #administration-delay "Administration delay" "Delay due to administrative processing or sending."
 * #technical-issue "Technical issue" "Delay due to a system, integration or technical issue."
-* #report-correction-required "Report correction required" "Delay due to an amendment or correction requirement."
+* #correction-required "Report correction required" "Delay due to an amendment or correction requirement."
 * #other "Other" "Other reason."
 
 ValueSet: AccHtiReportDelayReasonVS
@@ -133,10 +137,3 @@ Description: "Single-value value set for DiagnosticReport.code."
 * ^url = $hti-report-type-vs
 * insert Hti-Metadata
 * $hti-report-type-cs#hti-report
-ValueSet: AccHtiProcedureVS
-Id: acc-hti-procedure
-Title: "ACC HTI Procedure"
-Description: "DRAFT placeholder for the constrained ACC HTI Procedure value set (SNOMED CT). Until ACC publishes the enumerated set, any SNOMED CT descendant of 363679005 |Imaging (procedure)| is allowed. Concepts carry modality, body site, laterality, multi-region and contrast. ACC service item codes (e.g. R11A, T30) are NOT used here."
-* ^url = $hti-procedure-vs
-* insert Hti-Metadata
-* include codes from system $SCT where concept is-a #363679005 "Imaging (procedure)"
