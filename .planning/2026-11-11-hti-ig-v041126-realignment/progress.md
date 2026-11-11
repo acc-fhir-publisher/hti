@@ -26,7 +26,7 @@ for f in "SC HTI - FHIR Alignment.docx" "SC HTI Data Points DRAFT v041126.xlsx" 
 - Pages: index (0.2.0 change list), mapping, business-rules, terminology, identifiers, open-issues (23 items).
 - Version 0.2.0 / date 2026-11-11 (sushi-config + metadata RuleSet).
 - SUSHI: 0 errors, 0 warnings (42 resources).
-- `author-feedback.md` drafted in this set.
+- `author-feedback.md` drafted in this set (sent to Stephen; local file deleted 2026-11-11, responses recorded as C1–C5 in the doc-v0-2 set findings).
 - Docker build started: log `~/.hermes/cache/scratch/hti-docker-build.log`.
 
 ### Docker build 1 (2026-11-11)

@@ -9,7 +9,7 @@ hti-fhir-ig 0.3.0 matches *SC HTI - FHIR Alignment and Profiling* v0.2 (11 Nov 2
 Wait for the user to ask for commit/push.
 
 ## Current Phase
-Phase 4
+Complete
 
 ## Phases
 
@@ -36,8 +36,8 @@ Phase 4
 - **Status:** complete
 
 ### Phase 4: Delivery
-- [ ] Report to user; commit/push only on request (exclude author-feedback.md)
-- **Status:** pending
+- [x] Committed + pushed to main: f5ebfa3 (0.3.0) + 064f15c (new NamingSystem output pages; output/ is gitignored, new files need `git add -f`)
+- **Status:** complete
 
 ## Decisions Made
 | Decision | Rationale |
