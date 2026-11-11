@@ -1,4 +1,4 @@
-# hl7.org.nz.fhir.ig.hti#0.2.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
+# hl7.org.nz.fhir.ig.hti#0.3.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
 
 ## Pages
 
@@ -55,18 +55,22 @@
 * [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md)
 * [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md)
 * [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md)
-* [Referral Decline Reason - Other](StructureDefinition-acc-hti-referral-decline-reason-other.md)
 * [Referral Decline Reason](StructureDefinition-acc-hti-referral-decline-reason.md)
 * [Referral Received Date](StructureDefinition-acc-hti-referral-received-date.md)
 * [Report Comparison](StructureDefinition-acc-hti-report-comparison.md)
 * [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md)
 * [Report Findings](StructureDefinition-acc-hti-report-findings.md)
-* [Service Not Completed Reason - Other](StructureDefinition-acc-hti-service-not-completed-other-reason.md)
 * [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md)
 
 ### ImplementationGuides
 
 * [New Zealand ACC High Tech Imaging (HTI) Implementation Guide](index.md)
+
+### NamingSystems
+
+* [AccFacilityId](NamingSystem-acc-facility-id.md)
+* [AccProviderId](NamingSystem-acc-provider-id.md)
+* [AccVendorId](NamingSystem-acc-vendor-id.md)
 
 ### Examples
 

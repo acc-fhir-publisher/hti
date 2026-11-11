@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
+    <title>IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>IG Home</h2>
   
 
@@ -142,7 +142,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti<button title="Click to copy URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">0.2.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti|0.2.0"/></span>
+      <span class="copy-text">0.3.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti|0.3.0"/></span>
       </td>
     </tr>
 
@@ -158,7 +158,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
         
           Draft
           
-            as of 2026-11-10
+            as of 2026-11-11
           
         
       </td>
@@ -187,16 +187,17 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <li><a href="#scope" id="markdown-toc-scope">Scope</a></li>
   <li><a href="#out-of-scope" id="markdown-toc-out-of-scope">Out of scope</a></li>
   <li><a href="#core-resources" id="markdown-toc-core-resources">Core resources</a></li>
+  <li><a href="#changes-in-030-fhir-alignment-v02" id="markdown-toc-changes-in-030-fhir-alignment-v02">Changes in 0.3.0 (FHIR Alignment v0.2)</a></li>
   <li><a href="#changes-in-020" id="markdown-toc-changes-in-020">Changes in 0.2.0</a></li>
 </ul>
 
 </div>
 <p>This Implementation Guide defines the HL7 FHIR R4 representation of <strong>High Tech Imaging (HTI)</strong> submissions from contracted suppliers to ACC.</p>
 
-<p>It implements <em>SC HTI - FHIR Alignment</em> (v0.1, draft, revised Nov 2026), the coded sets and validations in <em>SC HTI Data Points DRAFT v041126</em>, and the procedure value set from <em>SC HTI Mapping - HTIS to SNOMED Procedure Code</em> (Final List).</p>
+<p>It implements <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.2 (11 Nov 2026)</strong>, which is the primary source for this guide. Earlier requirements workbooks are background only.</p>
 
 <blockquote>
-  <p><strong>Status: DRAFT (0.2.0).</strong> Several design points are still open - see <a href="open-issues.html">Open Issues</a>.</p>
+  <p><strong>Status: DRAFT (0.3.0).</strong> Several design points are still open - see <a href="open-issues.html">Open Issues</a>.</p>
 </blockquote>
 
 <h3 id="scope">Scope</h3>
@@ -250,10 +251,28 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
+<h3 id="changes-in-030-fhir-alignment-v02">Changes in 0.3.0 (FHIR Alignment v0.2)</h3>
+<ul>
+  <li>
+    <table>
+      <tbody>
+        <tr>
+          <td>ACC HTI Procedure value set is now the doc’s filter: all SNOMED CT descendants of 363679005</td>
+          <td>Imaging (procedure)</td>
+          <td>. The enumerated list generated from the HTIS-to-SNOMED mapping workbook is removed.</td>
+        </tr>
+      </tbody>
+    </table>
+  </li>
+  <li>Removed the free-text extensions <em>Referral Decline Reason - Other</em> and <em>Service Not Completed Reason - Other</em> and their invariants (not in the document).</li>
+  <li>Removed the rule requiring a radiologist unless not-done (not in the document).</li>
+  <li>ACC Vendor/Provider/Facility identifier systems defined as NamingSystem resources (no longer placeholders).</li>
+  <li>ServiceRequest.status is no longer fixed (document: required by FHIR, not used by ACC; typically <code class="language-plaintext highlighter-rouge">active</code> for Exit, <code class="language-plaintext highlighter-rouge">completed</code> for Decline).</li>
+</ul>
+
 <h3 id="changes-in-020">Changes in 0.2.0</h3>
 <ul>
   <li>Status reason, variance reason and report delay reason codes aligned to FHIR Alignment Appendix 2; status reason value set renamed <code class="language-plaintext highlighter-rouge">acc-hti-procedure-status-reason</code>; <code class="language-plaintext highlighter-rouge">infrastructure-issue</code> added (not-done and stopped).</li>
-  <li>ACC HTI Procedure value set enumerated from the HTIS-to-SNOMED mapping (replaces the <code class="language-plaintext highlighter-rouge">is-a 363679005</code> placeholder).</li>
   <li>Procedure accession number (identifier type ACSN), required when completed.</li>
   <li>Imaging technique moved from <code class="language-plaintext highlighter-rouge">Procedure.note</code> to a DiagnosticReport extension (1..1).</li>
   <li>HPI identifiers mandatory for supplier, practitioners and facility; client DOB mandatory.</li>
@@ -279,7 +298,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

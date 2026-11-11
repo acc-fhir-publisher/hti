@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
+    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Open Issues</h2>
   
 
@@ -145,16 +145,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#fhir-alignment-document" id="markdown-toc-fhir-alignment-document">FHIR Alignment document</a></li>
-  <li><a href="#document-vs-data-points-v041126" id="markdown-toc-document-vs-data-points-v041126">Document vs Data Points v041126</a></li>
-  <li><a href="#procedure-value-set-htis-to-snomed-mapping" id="markdown-toc-procedure-value-set-htis-to-snomed-mapping">Procedure value set (HTIS-to-SNOMED mapping)</a></li>
-  <li><a href="#concepts-not-found-in-snomed-ct-international-20250201" id="markdown-toc-concepts-not-found-in-snomed-ct-international-20250201">Concepts not found in SNOMED CT International 20250201</a></li>
+  <li><a href="#fhir-alignment-document-v02" id="markdown-toc-fhir-alignment-document-v02">FHIR Alignment document (v0.2)</a></li>
+  <li><a href="#htis-to-snomed-mapping-workbook" id="markdown-toc-htis-to-snomed-mapping-workbook">HTIS-to-SNOMED mapping workbook</a></li>
+  <li><a href="#mapped-concepts-not-found-in-snomed-ct-international-20250201" id="markdown-toc-mapped-concepts-not-found-in-snomed-ct-international-20250201">Mapped concepts not found in SNOMED CT International 20250201</a></li>
 </ul>
 
 </div>
-<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment v0.1</em> (revised Nov 2026), <em>SC HTI Data Points DRAFT v041126</em> and the HTIS-to-SNOMED mapping. To be resolved with the document owner.</p>
+<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.2 (11 Nov 2026)</strong>, the source for this guide. Earlier requirements workbooks (<em>Detailed Requirements v280926</em>, <em>Data Points v041126</em>) are background only and are not tracked here.</p>
 
-<h3 id="fhir-alignment-document">FHIR Alignment document</h3>
+<h3 id="fhir-alignment-document-v02">FHIR Alignment document (v0.2)</h3>
 
 <table>
   <thead>
@@ -167,7 +166,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <tbody>
     <tr>
       <td>1</td>
-      <td>R5 types/elements: <code class="language-plaintext highlighter-rouge">CodeableReference</code> (ServiceRequest.code, .location), <code class="language-plaintext highlighter-rouge">Procedure.occurrenceDateTime</code>, <code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusion</code> as markdown.</td>
+      <td>R5 types/elements: <code class="language-plaintext highlighter-rouge">CodeableReference</code> (ServiceRequest.code, .location), <code class="language-plaintext highlighter-rouge">Procedure.occurrenceDateTime</code>, <code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusion</code> and <code class="language-plaintext highlighter-rouge">ServiceRequest.note.text</code> as markdown.</td>
       <td>R4: <code class="language-plaintext highlighter-rouge">code</code> CodeableConcept, <code class="language-plaintext highlighter-rouge">locationReference</code> Reference(Location), <code class="language-plaintext highlighter-rouge">performedDateTime</code>, <code class="language-plaintext highlighter-rouge">conclusion</code> string</td>
     </tr>
     <tr>
@@ -177,143 +176,75 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     </tr>
     <tr>
       <td>3</td>
-      <td>Procedure binding: Exit s4.1 says descendant of 363679005, Decline s5.1 says “refer to Appendix 2” (no procedure VS there).</td>
-      <td>Enumerated ACC HTI Procedure VS for both</td>
+      <td>Procedure value set should use “the latest New Zealand Edition of SNOMED CT”, but the IG build validates against the International edition, and the NZ edition URI/version is not stated.</td>
+      <td>Filter on 363679005, edition not pinned</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>Doc references <em>SC HTI Detailed Requirements DRAFT v280926</em>; current workbook is Data Points v041126.</td>
-      <td>Uses v041126</td>
+      <td>HPI identifiers: s3.5 proposes making them mandatory, but the resource tables only require ACC Vendor/Provider/Facility IDs.</td>
+      <td>Both ACC and HPI mandatory (s3.5)</td>
     </tr>
     <tr>
       <td>5</td>
-      <td>Decline section has no Location resource table, although the bundle requires Location 1..1.</td>
-      <td>Same HtiLocation profile as Exit</td>
+      <td>Procedure.performer has no rule, but the bundle diagrams show 3 practitioners (2 when not-done).</td>
+      <td>Not enforced; Practitioner 1..* per bundle table</td>
     </tr>
     <tr>
       <td>6</td>
-      <td>ACC Vendor/Provider/Facility identifier systems undefined; accession number system undefined.</td>
-      <td>Placeholder NamingSystem URIs; accession by type only</td>
+      <td>ServiceRequest.status: “likely” <code class="language-plaintext highlighter-rouge">active</code> (Exit) / <code class="language-plaintext highlighter-rouge">completed</code> (Decline), not used by ACC.</td>
+      <td>Not fixed; any valid status accepted</td>
     </tr>
     <tr>
       <td>7</td>
-      <td>Decline SR.status = completed (arguably revoked).</td>
-      <td>completed per doc</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>Bundle type, submission semantics and the amendment/correction marker (mocks show “Initial Submission or Correction”).</td>
+      <td>Bundle type, submission semantics and the amendment/correction marker (s2.2.1; mocks show “Initial Submission or Correction”).</td>
       <td><code class="language-plaintext highlighter-rouge">collection</code>; API design TBD</td>
     </tr>
     <tr>
-      <td>9</td>
+      <td>8</td>
       <td>Report Findings as an extension vs Observation/presentedForm.</td>
       <td>Extension per doc</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="document-vs-data-points-v041126">Document vs Data Points v041126</h3>
+<h3 id="htis-to-snomed-mapping-workbook">HTIS-to-SNOMED mapping workbook</h3>
+
+<p>The value set is now the document’s filter, so the workbook is no longer its source. It is still the likely basis for supplier mapping from HTIS service items, so these gaps remain relevant.</p>
 
 <table>
   <thead>
     <tr>
       <th>#</th>
       <th>Issue</th>
-      <th>IG interim position</th>
     </tr>
   </thead>
   <tbody>
     <tr>
+      <td>9</td>
+      <td>10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85.</td>
+    </tr>
+    <tr>
       <td>10</td>
-      <td>Workbook allows 1..many requested/delivered service codes with Body Side arrays (SC-012/014/027/030); doc models one procedure per pathway with laterality in the code.</td>
-      <td>One procedure per pathway</td>
+      <td>26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -&gt; spine scanogram; U58 -&gt; generic echocardiography).</td>
     </tr>
     <tr>
       <td>11</td>
-      <td>Free-text “Other” for status reason and decline reason: removed from doc, still required by workbook (EOS API Perspective).</td>
-      <td>Retained, required iff code = other</td>
+      <td>31 mapped concepts (13 service items) are not in SNOMED CT International 20250201: 17 UK, 7 US, 4 NL, 1 other national extension, and 2 newer International concepts. National-extension concepts are not in the NZ Edition either, so they would fail the procedure value set. Listed below.</td>
     </tr>
     <tr>
       <td>12</td>
-      <td>Workbook variance reason “Client reason” not in doc.</td>
-      <td>Not included</td>
+      <td>Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code.</td>
     </tr>
     <tr>
       <td>13</td>
-      <td>Workbook decline reason / referral outcome “Withdrawn” not in doc.</td>
-      <td>Not included</td>
-    </tr>
-    <tr>
-      <td>14</td>
-      <td>Workbook service-not-completed reasons: “Client could not tolerate” (vs Claustrophobia); “Unable to contact client” and “Supplier cancelled” marked n/a?.</td>
-      <td>Follows doc</td>
-    </tr>
-    <tr>
-      <td>15</td>
-      <td>Facility conditional in workbook (SC-007), 1..1 in doc.</td>
-      <td>1..1</td>
-    </tr>
-    <tr>
-      <td>16</td>
-      <td>Report comparison mandatory with a report in workbook (SC-044), 0..1 in doc.</td>
-      <td>0..1</td>
-    </tr>
-    <tr>
-      <td>17</td>
-      <td>Service delivered / report provider: workbook says ACC Provider ID <strong>or</strong> HPI CPN (SC-035/040); doc and SC-009 say both.</td>
-      <td>Both mandatory</td>
-    </tr>
-    <tr>
-      <td>18</td>
-      <td>Adverse event: SC-043 says coded, Coded sets sheet says free text.</td>
-      <td>Free text</td>
-    </tr>
-    <tr>
-      <td>19</td>
-      <td>Non-core description mandatory for service code X26 (SC-029), but X26 has no SNOMED concept and service item codes are not carried.</td>
-      <td>Optional, not conditionally enforced</td>
+      <td>Not verified that every mapped concept is a descendant of 363679005 (e.g. echocardiography rows).</td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="procedure-value-set-htis-to-snomed-mapping">Procedure value set (HTIS-to-SNOMED mapping)</h3>
+<h3 id="mapped-concepts-not-found-in-snomed-ct-international-20250201">Mapped concepts not found in SNOMED CT International 20250201</h3>
 
-<table>
-  <thead>
-    <tr>
-      <th>#</th>
-      <th>Issue</th>
-      <th>IG interim position</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>20</td>
-      <td>10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85.</td>
-      <td>Not representable until mapped</td>
-    </tr>
-    <tr>
-      <td>21</td>
-      <td>26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -&gt; spine scanogram; U58 -&gt; generic echocardiography).</td>
-      <td>Included as provided</td>
-    </tr>
-    <tr>
-      <td>22</td>
-      <td>31 concepts (13 service items) are not in the SNOMED CT International edition used for validation (20250201): 17 UK, 7 US, 4 NL, 1 other national extension, 2 International concepts newer than that release. The IG Publisher reports them as unknown codes. Listed below.</td>
-      <td>Included as provided; NZ edition / terminology-server support to be confirmed or alternative concepts chosen</td>
-    </tr>
-    <tr>
-      <td>23</td>
-      <td>Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code.</td>
-      <td>Service item not carried</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3 id="concepts-not-found-in-snomed-ct-international-20250201">Concepts not found in SNOMED CT International 20250201</h3>
-
-<p>Reported as unknown codes by the IG Publisher terminology check (issue 22).</p>
+<p>Found by the IG Publisher terminology check on build 0.2.0 (issue 11).</p>
 
 <table>
   <thead>
@@ -533,7 +464,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

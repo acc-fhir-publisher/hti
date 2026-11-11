@@ -1,4 +1,4 @@
-# HTI Report Type - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# HTI Report Type - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:AccHtiReportTypeVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -47,7 +47,7 @@ Single-value value set for DiagnosticReport.code.
   "resourceType" : "ValueSet",
   "id" : "acc-hti-report-type",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AccHtiReportTypeVS",
   "title" : "HTI Report Type",
   "status" : "draft",

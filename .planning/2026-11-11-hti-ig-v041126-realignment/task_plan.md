@@ -1,5 +1,7 @@
 # Task Plan: HTI IG realignment to current source docs (Nov 2026)
 
+> **CLOSED 2026-11-11.** Superseded by `.planning/2026-11-11-hti-ig-doc-v0-2-realignment/` (doc-first, FHIR Alignment v0.2). DM1 (xlsx conflicts kept as co-source) and the enumerated procedure VS are superseded there.
+
 > Successor to `.planning/2026-10-16-hti-fhir-ig/` (IG built 16 Oct from the earlier alignment draft + Data points v141026).
 
 ## Goal

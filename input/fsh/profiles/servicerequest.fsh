@@ -44,7 +44,7 @@ Id: acc-hti-servicerequest-exit
 Title: "ACC HTI ServiceRequest - Exit"
 Description: "The accepted HTI referral, as submitted in an HTI Exit bundle."
 * insert Hti-Metadata
-* status = #active (exactly)
+* status ^short = "Required by FHIR; not used by ACC. Typically active."
 
 Profile: HtiServiceRequestDecline
 Parent: HtiServiceRequest
@@ -52,17 +52,11 @@ Id: acc-hti-servicerequest-decline
 Title: "ACC HTI ServiceRequest - Referral Decline"
 Description: "An HTI referral declined by the supplier, with the decline reason."
 * insert Hti-Metadata
-* status = #completed (exactly)
+* status ^short = "Required by FHIR; not used by ACC. Typically completed."
 * extension contains
     $hti-referral-decline-reason named declineReason 1..1 and
-    $hti-referral-decline-reason-other named declineReasonOther 0..1 and
     $hti-first-client-contact-attempt-date named firstClientContactAttemptDate 0..1
-* obeys hti-srd-1 and hti-srd-2
-
-Invariant: hti-srd-1
-Description: "Decline Reason - Other must be supplied if, and only if, the decline reason is 'other'."
-Expression: "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason').value.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other').exists()"
-Severity: #error
+* obeys hti-srd-2
 
 Invariant: hti-srd-2
 Description: "First client contact attempt date is required when the decline reason is 'client-not-contactable'."

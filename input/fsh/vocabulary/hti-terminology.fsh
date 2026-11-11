@@ -1,7 +1,15 @@
+ValueSet: AccHtiProcedureVS
+Id: acc-hti-procedure
+Title: "ACC HTI Procedure"
+Description: "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."
+* ^url = $hti-procedure-vs
+* insert Hti-Metadata
+* include codes from system $SCT where concept is-a #363679005 "Imaging (procedure)"
+
 CodeSystem: AccHtiProcedureStatusReason
 Id: acc-hti-procedure-status-reason
 Title: "HTI Procedure Status Reason"
-Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2."
+Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2."
 * ^url = $hti-procedure-status-reason-cs
 * ^caseSensitive = true
 * insert Hti-Metadata
@@ -13,7 +21,7 @@ Description: "Reasons an HTI imaging procedure was not done or was stopped (Proc
 * #infrastructure-issue "Infrastructure issue" "Infrastructure (e.g. power or machine) issue prevented or interrupted the service. (not-done or stopped)"
 * #contraindication "Contraindication" "Service could not proceed (was stopped) due to a clinical contraindication. (stopped)"
 * #claustrophobia "Claustrophobia" "Service was stopped because the client could not tolerate the procedure (e.g. claustrophobia). (stopped)"
-* #other "Other" "Other reason - free-text description required. (not-done or stopped)"
+* #other "Other" "Other reason. (not-done or stopped)"
 
 ValueSet: AccHtiProcedureStatusReasonVS
 Id: acc-hti-procedure-status-reason
@@ -71,7 +79,7 @@ Description: "Coded reasons an HTI supplier declined a referral."
 * #client-declined "Client declined" "Client declined to proceed with the service (prior to service occurring)."
 * #not-eligible "Not eligible" "Referral does not meet eligibility or contractual entry criteria."
 * #acc-prior-approval-declined "ACC prior approval declined" "ACC prior approval was declined or not available."
-* #other "Other" "Other reason - free-text description required."
+* #other "Other" "Other reason."
 
 ValueSet: AccHtiReferralDeclineReasonVS
 Id: acc-hti-referral-decline-reason

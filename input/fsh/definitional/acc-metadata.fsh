@@ -1,6 +1,6 @@
 RuleSet: Hti-Metadata
 * ^jurisdiction.coding = urn:iso:std:iso:3166-1-2#NZ "New Zealand"
-* ^version = "0.2.0"
+* ^version = "0.3.0"
 * ^status = #draft
 * ^experimental = true
 * ^date = "2026-11-11"

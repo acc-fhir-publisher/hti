@@ -3,10 +3,10 @@
 <ValueSet xmlns="http://hl7.org/fhir">
   <id value="acc-hti-procedure-status-reason"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet acc-hti-procedure-status-reason</b></p><a name="acc-hti-procedure-status-reason"> </a><a name="hcacc-hti-procedure-status-reason"> </a><ul><li>Include all codes defined in <a href="CodeSystem-acc-hti-procedure-status-reason.html"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.2.0</span></li></ul></div>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet acc-hti-procedure-status-reason</b></p><a name="acc-hti-procedure-status-reason"> </a><a name="hcacc-hti-procedure-status-reason"> </a><ul><li>Include all codes defined in <a href="CodeSystem-acc-hti-procedure-status-reason.html"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.3.0</span></li></ul></div>
   </text>
   <url value="http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason"/>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="AccHtiProcedureStatusReasonVS"/>
   <title value="HTI Procedure Status Reason"/>
   <status value="draft"/>

@@ -10,10 +10,10 @@
   fhir:Resource.id [ fhir:value "acc-hti-report-delay-reason"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-report-delay-reason</b></p><a name=\"acc-hti-report-delay-reason\"> </a><a name=\"hcacc-hti-report-delay-reason\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-acc-hti-report-delay-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.2.0</span></li></ul></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-report-delay-reason</b></p><a name=\"acc-hti-report-delay-reason\"> </a><a name=\"hcacc-hti-report-delay-reason\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-acc-hti-report-delay-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version ?0.3.0</span></li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-delay-reason"] ;
-  fhir:ValueSet.version [ fhir:value "0.2.0"] ;
+  fhir:ValueSet.version [ fhir:value "0.3.0"] ;
   fhir:ValueSet.name [ fhir:value "AccHtiReportDelayReasonVS"] ;
   fhir:ValueSet.title [ fhir:value "HTI Report Delay Reason"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;

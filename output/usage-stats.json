@@ -1,6 +1,6 @@
 {
   "package": "hl7.org.nz.fhir.ig.hti",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "fhirVersion": "4.0.1",
   "extensions": [
     {
@@ -50,13 +50,6 @@
       ]
     },
     {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other",
-      "title": "Referral Decline Reason - Other",
-      "types": [
-        "string"
-      ]
-    },
-    {
       "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date",
       "title": "Referral Received Date",
       "types": [
@@ -84,13 +77,6 @@
     {
       "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings",
       "title": "Report Findings",
-      "types": [
-        "string"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason",
-      "title": "Service Not Completed Reason - Other",
       "types": [
         "string"
       ]
@@ -188,9 +174,6 @@
       "Bundle.entry.resource",
       "ServiceRequest"
     ],
-    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other": [
-      "ServiceRequest"
-    ],
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date": [
       "Bundle.entry.resource",
       "ServiceRequest"
@@ -205,9 +188,6 @@
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings": [
       "Bundle.entry.resource",
       "DiagnosticReport"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason": [
-      "Procedure"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason": [
       "Bundle.entry.resource",
@@ -270,6 +250,12 @@
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/sex-at-birth": [
       "Patient"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url": [
+      "NamingSystem"
+    ],
+    "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version": [
+      "NamingSystem"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"

@@ -1,4 +1,4 @@
-# ACC HTI ServiceRequest - Referral Decline - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# ACC HTI ServiceRequest - Referral Decline - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:HtiServiceRequestDecline |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-servicerequest-decline",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "HtiServiceRequestDecline",
   "title" : "ACC HTI ServiceRequest - Referral Decline",
   "status" : "draft",
@@ -94,13 +94,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
       "id" : "ServiceRequest",
       "path" : "ServiceRequest",
       "constraint" : [{
-        "key" : "hti-srd-1",
-        "severity" : "error",
-        "human" : "Decline Reason - Other must be supplied if, and only if, the decline reason is 'other'.",
-        "expression" : "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason').value.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other').exists()",
-        "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline"
-      },
-      {
         "key" : "hti-srd-2",
         "severity" : "error",
         "human" : "First client contact attempt date is required when the decline reason is 'client-not-contactable'.",
@@ -125,17 +118,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
       }]
     },
     {
-      "id" : "ServiceRequest.extension:declineReasonOther",
-      "path" : "ServiceRequest.extension",
-      "sliceName" : "declineReasonOther",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other"]
-      }]
-    },
-    {
       "id" : "ServiceRequest.extension:firstClientContactAttemptDate",
       "path" : "ServiceRequest.extension",
       "sliceName" : "firstClientContactAttemptDate",
@@ -149,7 +131,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
     {
       "id" : "ServiceRequest.status",
       "path" : "ServiceRequest.status",
-      "fixedCode" : "completed"
+      "short" : "Required by FHIR; not used by ACC. Typically completed."
     }]
   }
 }

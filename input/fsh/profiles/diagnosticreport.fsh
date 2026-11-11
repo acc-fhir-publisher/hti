@@ -23,4 +23,4 @@ Description: "Metadata and key content of the radiology report produced for the 
     $hti-report-findings named reportFindings 1..1 and
     $hti-report-comparison named reportComparison 0..1 and
     $hti-report-delay-reason named reportDelayReason 0..1
-* extension[reportDelayReason] ^comment = "Optional. Suppliers should provide it when the report is received by ACC more than 5 business days after the service delivered date; the ACC API does not enforce this (Data Points SC-039)."
+* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.2 s4.3)."

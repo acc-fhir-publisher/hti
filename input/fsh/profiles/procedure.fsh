@@ -27,15 +27,14 @@ Description: "The imaging procedure delivered, attempted (stopped) or planned bu
 * performed[x] only dateTime
 * performed[x] ^short = "Service delivered date (planned date when not-done) (SC-026)"
 * performer.actor only Reference(HtiPractitioner)
-* performer.actor ^short = "Service delivered provider / radiologist (SC-035)"
+* performer.actor ^short = "Radiologist provider (service delivered provider)"
 * note 0..0
 * note ^comment = "Imaging technique is carried on the DiagnosticReport (acc-hti-imaging-technique extension)."
 * extension contains
-    $hti-service-not-completed-other-reason named serviceNotCompletedOtherReason 0..1 and
     $hti-non-core-service-description named nonCoreServiceDescription 0..1 and
     $hti-adverse-event-type named adverseEventType 0..1 and
     $hti-service-variance-reason named serviceVarianceReason 0..1
-* obeys hti-proc-1 and hti-proc-2 and hti-proc-3 and hti-proc-4 and hti-proc-6 and hti-proc-7
+* obeys hti-proc-1 and hti-proc-2 and hti-proc-3 and hti-proc-7
 
 Invariant: hti-proc-1
 Description: "statusReason must be absent when status is 'completed' and present otherwise."
@@ -50,16 +49,6 @@ Severity: #error
 Invariant: hti-proc-3
 Description: "When status is 'stopped', statusReason must be one of: contraindication, claustrophobia, infrastructure-issue, other."
 Expression: "status = 'stopped' implies statusReason.coding.where(system='http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason' and code in ('contraindication' | 'claustrophobia' | 'infrastructure-issue' | 'other')).exists()"
-Severity: #error
-
-Invariant: hti-proc-4
-Description: "Service Not Completed Reason - Other must be supplied if, and only if, statusReason is 'other'."
-Expression: "statusReason.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason').exists()"
-Severity: #error
-
-Invariant: hti-proc-6
-Description: "The radiologist (performer) is required unless status is 'not-done'."
-Expression: "status != 'not-done' implies performer.actor.exists()"
 Severity: #error
 
 Invariant: hti-proc-7

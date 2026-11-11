@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Business Rules &amp; Validation - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
+    <title>Business Rules &amp; Validation - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Business Rules &amp; Validation</h2>
   
 
@@ -153,6 +153,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 </div>
 <h3 id="enforced-in-profiles-fhirpath-invariants">Enforced in profiles (FHIRPath invariants)</h3>
 
+<p>Rules from <em>FHIR Alignment v0.2</em>, except where marked <em>(IG)</em>: those are additional checks carried by this guide (originally from the background requirements workbook) and do not conflict with the document.</p>
+
 <table>
   <thead>
     <tr>
@@ -163,11 +165,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   <tbody>
     <tr>
       <td>hti-sr-1</td>
-      <td>Referral decision date &gt;= referral received date</td>
-    </tr>
-    <tr>
-      <td>hti-srd-1</td>
-      <td>Decline Reason - Other present iff decline reason = other</td>
+      <td>Referral decision date &gt;= referral received date <em>(IG)</em></td>
     </tr>
     <tr>
       <td>hti-srd-2</td>
@@ -186,14 +184,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>stopped reasons: contraindication, claustrophobia, infrastructure-issue, other</td>
     </tr>
     <tr>
-      <td>hti-proc-4</td>
-      <td>Service Not Completed - Other present iff statusReason = other</td>
-    </tr>
-    <tr>
-      <td>hti-proc-6</td>
-      <td>Radiologist (performer) required unless not-done</td>
-    </tr>
-    <tr>
       <td>hti-proc-7</td>
       <td>Accession number (type ACSN) required when status = completed</td>
     </tr>
@@ -204,6 +194,10 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>hti-exit-2</td>
       <td>Variance reason required when Procedure.code differs from ServiceRequest.code</td>
+    </tr>
+    <tr>
+      <td>hti-date-not-in-future / hti-text-max-1000</td>
+      <td>Dates not in the future; non-core description, adverse event and imaging technique max 1000 characters <em>(IG)</em></td>
     </tr>
     <tr>
       <td>(cardinality)</td>
@@ -248,7 +242,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <h3 id="enforced-or-derived-by-the-acc-api-not-expressible-in-profiles">Enforced or derived by the ACC API (not expressible in profiles)</h3>
 <ul>
   <li>Report Received Date is system-derived on receipt.</li>
-  <li>Report Delay Reason is <strong>optional and not enforced</strong>; suppliers should supply it when the report reaches ACC more than 5 business days after the service delivered date (SC-039).</li>
+  <li>Report Delay Reason is optional, with no conditional rule in the document.</li>
   <li>Amendment/correction of a previously accepted HTI Exit (matching key and correction marker TBC).</li>
   <li>Derivation of ACC service item code from SNOMED CT is not possible (mapping is many-to-many); see Open Issues.</li>
 </ul>
@@ -272,7 +266,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

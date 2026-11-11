@@ -25,23 +25,6 @@ Description: "Date the supplier first attempted to contact the client (SC-015). 
 * insert Hti-Simple-Extension(date)
 * valueDate obeys hti-date-not-in-future
 
-Extension: HtiReferralDeclineReasonOther
-Id: acc-hti-referral-decline-reason-other
-Title: "Referral Decline Reason - Other"
-Description: "Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
-* insert Hti-Metadata
-* insert Hti-Extension-Context(ServiceRequest)
-* insert Hti-Simple-Extension(string)
-* valueString obeys hti-text-max-1000
-
-Extension: HtiServiceNotCompletedOtherReason
-Id: acc-hti-service-not-completed-other-reason
-Title: "Service Not Completed Reason - Other"
-Description: "Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues."
-* insert Hti-Metadata
-* insert Hti-Extension-Context(Procedure)
-* insert Hti-Simple-Extension(string)
-* valueString obeys hti-text-max-1000
 
 Extension: HtiNonCoreServiceDescription
 Id: acc-hti-non-core-service-description
@@ -55,7 +38,7 @@ Description: "Description of a delivered non-core service (SC-029)."
 Extension: HtiAdverseEventType
 Id: acc-hti-adverse-event-type
 Title: "Adverse Event Type"
-Description: "Free-text description of a self-identified adverse event (SC-043)."
+Description: "Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2)."
 * insert Hti-Metadata
 * insert Hti-Extension-Context(Procedure)
 * insert Hti-Simple-Extension(string)

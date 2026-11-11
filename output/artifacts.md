@@ -1,4 +1,4 @@
-# Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**
@@ -31,18 +31,16 @@ These define constraints on FHIR data types for systems conforming to this imple
 
 | | |
 | :--- | :--- |
-| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (SC-043). |
+| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2). |
 | [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md) | Description of a delivered non-core service (SC-029). |
 | [First Client Contact Attempt Date](StructureDefinition-acc-hti-first-client-contact-attempt-date.md) | Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable. |
 | [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md) | The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport. |
 | [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md) | Date the supplier made a decision on the referral (SC-016). |
 | [Referral Decline Reason](StructureDefinition-acc-hti-referral-decline-reason.md) | Coded reason the supplier declined the referral (SC-018). |
-| [Referral Decline Reason - Other](StructureDefinition-acc-hti-referral-decline-reason-other.md) | Free-text decline reason when the coded reason is other (SC-019). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues. |
 | [Referral Received Date](StructureDefinition-acc-hti-referral-received-date.md) | Date the HTI supplier received the referral (SC-008). |
 | [Report Comparison](StructureDefinition-acc-hti-report-comparison.md) | Comparison with previous imaging (SC-044). |
 | [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md) | Coded reason the report was provided outside the agreed timeframe (SC-039). |
 | [Report Findings](StructureDefinition-acc-hti-report-findings.md) | Body of the report describing what the radiologist observed (SC-045). |
-| [Service Not Completed Reason - Other](StructureDefinition-acc-hti-service-not-completed-other-reason.md) | Free-text reason when Procedure.statusReason is other (SC-025). Not in FHIR Alignment v0.1; retained because Data Points v041126 (EOS API Perspective) still requires it - see Open Issues. |
 | [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md) | Coded reason the delivered procedure differs from the requested procedure (SC-031). |
 
 ### Terminology: Value Sets 
@@ -51,7 +49,11 @@ These define sets of codes used by systems conforming to this implementation gui
 
 | | |
 | :--- | :--- |
-| [ACC HTI Procedure](ValueSet-acc-hti-procedure.md) | Constrained set of SNOMED CT imaging procedure concepts for ACC High Tech Imaging, derived from the HTIS service schedule to SNOMED CT mapping (Final List). Concepts carry modality, body site, laterality and contrast. ACC service item codes are NOT used for the clinical procedure; the comment against each concept lists the service item(s) it maps from (informative only). |
+| [ACC HTI Procedure](ValueSet-acc-hti-procedure.md) | 
+| | | |
+| :--- | :--- | :--- |
+| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
+ |
 | [HTI Not-Done Reason](ValueSet-acc-hti-not-done-reason.md) | Reasons allowed when Procedure.status = not-done. |
 | [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md) | Procedure.status values allowed for HTI (Service Completion Code). |
 | [HTI Procedure Status Reason](ValueSet-acc-hti-procedure-status-reason.md) | All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3. |
@@ -67,11 +69,21 @@ These define new code systems used by systems conforming to this implementation 
 
 | | |
 | :--- | :--- |
-| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2. |
+| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2. |
 | [HTI Referral Decline Reason](CodeSystem-acc-hti-referral-decline-reason.md) | Coded reasons an HTI supplier declined a referral. |
 | [HTI Report Delay Reason](CodeSystem-acc-hti-report-delay-reason.md) | Reasons a radiology report was provided outside the agreed timeframe. |
 | [HTI Report Type](CodeSystem-acc-hti-report-type.md) | DiagnosticReport.code for HTI. |
 | [HTI Service Variance Reason](CodeSystem-acc-hti-service-variance-reason.md) | Reasons the delivered procedure differs from the requested procedure. |
+
+### Terminology: Naming Systems 
+
+These define identifier and/or code system identities used by systems conforming to this implementation guide.
+
+| | |
+| :--- | :--- |
+| [ACC Facility ID](NamingSystem-acc-facility-id.md) | ACC-assigned identifier for a supplier facility (location). |
+| [ACC Provider ID](NamingSystem-acc-provider-id.md) | ACC-assigned identifier for a registered provider (practitioner). |
+| [ACC Vendor ID](NamingSystem-acc-vendor-id.md) | ACC-assigned identifier for a contracted vendor (HTI supplier organisation). |
 
 ### Example: Example Instances 
 

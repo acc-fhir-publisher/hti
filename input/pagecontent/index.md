@@ -1,8 +1,8 @@
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
-It implements *SC HTI - FHIR Alignment* (v0.1, draft, revised Nov 2026), the coded sets and validations in *SC HTI Data Points DRAFT v041126*, and the procedure value set from *SC HTI Mapping - HTIS to SNOMED Procedure Code* (Final List).
+It implements *SC HTI - FHIR Alignment and Profiling* **v0.2 (11 Nov 2026)**, which is the primary source for this guide. Earlier requirements workbooks are background only.
 
-> **Status: DRAFT (0.2.0).** Several design points are still open - see [Open Issues](open-issues.html).
+> **Status: DRAFT (0.3.0).** Several design points are still open - see [Open Issues](open-issues.html).
 
 ### Scope
 - HTI Exit and HTI Referral Decline submission bundles
@@ -24,9 +24,15 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 | [Practitioner](StructureDefinition-acc-hti-practitioner.html) | Referrer, radiologist, report provider |
 | [Location](StructureDefinition-acc-hti-location.html) | Facility |
 
+### Changes in 0.3.0 (FHIR Alignment v0.2)
+- ACC HTI Procedure value set is now the doc's filter: all SNOMED CT descendants of 363679005 |Imaging (procedure)|. The enumerated list generated from the HTIS-to-SNOMED mapping workbook is removed.
+- Removed the free-text extensions *Referral Decline Reason - Other* and *Service Not Completed Reason - Other* and their invariants (not in the document).
+- Removed the rule requiring a radiologist unless not-done (not in the document).
+- ACC Vendor/Provider/Facility identifier systems defined as NamingSystem resources (no longer placeholders).
+- ServiceRequest.status is no longer fixed (document: required by FHIR, not used by ACC; typically `active` for Exit, `completed` for Decline).
+
 ### Changes in 0.2.0
 - Status reason, variance reason and report delay reason codes aligned to FHIR Alignment Appendix 2; status reason value set renamed `acc-hti-procedure-status-reason`; `infrastructure-issue` added (not-done and stopped).
-- ACC HTI Procedure value set enumerated from the HTIS-to-SNOMED mapping (replaces the `is-a 363679005` placeholder).
 - Procedure accession number (identifier type ACSN), required when completed.
 - Imaging technique moved from `Procedure.note` to a DiagnosticReport extension (1..1).
 - HPI identifiers mandatory for supplier, practitioners and facility; client DOB mandatory.

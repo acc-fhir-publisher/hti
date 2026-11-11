@@ -1,4 +1,4 @@
-# ACC HTI Referral Decline Bundle - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# ACC HTI Referral Decline Bundle - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:HtiReferralDeclineBundle |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-dec
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-referral-decline-bundle",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "HtiReferralDeclineBundle",
   "title" : "ACC HTI Referral Decline Bundle",
   "status" : "draft",

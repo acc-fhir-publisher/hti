@@ -1,4 +1,4 @@
-# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:HtiProcedure |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -38,7 +38,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-procedure",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "HtiProcedure",
   "title" : "ACC HTI Procedure",
   "status" : "draft",
@@ -110,20 +110,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
         "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
       },
       {
-        "key" : "hti-proc-4",
-        "severity" : "error",
-        "human" : "Service Not Completed Reason - Other must be supplied if, and only if, statusReason is 'other'.",
-        "expression" : "statusReason.coding.where(code='other').exists() = extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason').exists()",
-        "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
-      },
-      {
-        "key" : "hti-proc-6",
-        "severity" : "error",
-        "human" : "The radiologist (performer) is required unless status is 'not-done'.",
-        "expression" : "status != 'not-done' implies performer.actor.exists()",
-        "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure"
-      },
-      {
         "key" : "hti-proc-7",
         "severity" : "error",
         "human" : "An accession number (identifier type ACSN) is required when status is 'completed'.",
@@ -142,17 +128,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
         "ordered" : false,
         "rules" : "open"
       }
-    },
-    {
-      "id" : "Procedure.extension:serviceNotCompletedOtherReason",
-      "path" : "Procedure.extension",
-      "sliceName" : "serviceNotCompletedOtherReason",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason"]
-      }]
     },
     {
       "id" : "Procedure.extension:nonCoreServiceDescription",
@@ -287,7 +262,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-procedure.cs
     {
       "id" : "Procedure.performer.actor",
       "path" : "Procedure.performer.actor",
-      "short" : "Service delivered provider / radiologist (SC-035)",
+      "short" : "Radiologist provider (service delivered provider)",
       "type" : [{
         "code" : "Reference",
         "targetProfile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-practitioner"]

@@ -1,4 +1,4 @@
-# ACC HTI ServiceRequest - Exit - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# ACC HTI ServiceRequest - Exit - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:HtiServiceRequestExit |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -39,7 +39,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-servicerequest-exit",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "HtiServiceRequestExit",
   "title" : "ACC HTI ServiceRequest - Exit",
   "status" : "draft",
@@ -94,7 +94,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
     "element" : [{
       "id" : "ServiceRequest.status",
       "path" : "ServiceRequest.status",
-      "fixedCode" : "active"
+      "short" : "Required by FHIR; not used by ACC. Typically active."
     }]
   }
 }

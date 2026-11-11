@@ -1,4 +1,4 @@
-# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,12 +8,12 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:AccHtiProcedureStatusReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2. 
+Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2. 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
@@ -30,7 +30,7 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
   "resourceType" : "CodeSystem",
   "id" : "acc-hti-procedure-status-reason",
   "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "AccHtiProcedureStatusReason",
   "title" : "HTI Procedure Status Reason",
   "status" : "draft",
@@ -48,7 +48,7 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.1 Appendix 2.",
+  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "caseSensitive" : true,
   "content" : "complete",
@@ -96,7 +96,7 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
   {
     "code" : "other",
     "display" : "Other",
-    "definition" : "Other reason - free-text description required. (not-done or stopped)"
+    "definition" : "Other reason. (not-done or stopped)"
   }]
 }
 

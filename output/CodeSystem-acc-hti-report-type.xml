@@ -6,7 +6,7 @@
     <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem acc-hti-report-type</b></p><a name="acc-hti-report-type"> </a><a name="hcacc-hti-report-type"> </a><p>This case-sensitive code system <code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type</code> defines the following code:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td></tr><tr><td style="white-space:nowrap">hti-report<a name="acc-hti-report-type-hti-report"> </a></td><td>ACC HTI Diagnostic Report</td><td>Radiology report produced for an ACC High Tech Imaging service.</td></tr></table></div>
   </text>
   <url value="http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type"/>
-  <version value="0.2.0"/>
+  <version value="0.3.0"/>
   <name value="AccHtiReportType"/>
   <title value="HTI Report Type"/>
   <status value="draft"/>

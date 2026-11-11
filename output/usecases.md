@@ -1,4 +1,4 @@
-# Submission Types - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# Submission Types - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * **Submission Types**

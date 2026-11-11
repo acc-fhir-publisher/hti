@@ -1,20 +1,23 @@
 HTI : Validation Results
 =========================================
 
-err = 31, warn = 59, info = 54, broken links = 0
+err = 0, warn = 41, info = 53, broken links = 0
 $--
 Generated $--. FHIR version $-- for hl7.org.nz.fhir.ig.hti#$-- (canonical = http://hl7.org.nz/fhir)
  Build Errors : 0 / 12 / 0
- /ig/fsh-generated/resources/Bundle-hti-exit-completed : 0 / 6 / 31
- /ig/fsh-generated/resources/Bundle-hti-exit-not-done : 0 / 4 / 20
- /ig/fsh-generated/resources/Bundle-hti-exit-stopped : 0 / 6 / 31
- /ig/fsh-generated/resources/Bundle-hti-referral-decline : 0 / 4 / 17
+ /ig/fsh-generated/resources/Bundle-hti-exit-completed : 0 / 1 / 31
+ /ig/fsh-generated/resources/Bundle-hti-exit-not-done : 0 / 1 / 20
+ /ig/fsh-generated/resources/Bundle-hti-exit-stopped : 0 / 1 / 31
+ /ig/fsh-generated/resources/Bundle-hti-referral-decline : 0 / 1 / 17
  /ig/fsh-generated/resources/CodeSystem-acc-hti-procedure-status-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-referral-decline-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-report-delay-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-report-type : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-service-variance-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/ImplementationGuide-hl7.org.nz.fhir.ig.hti : 0 / 1 / 2
+ /ig/fsh-generated/resources/NamingSystem-acc-facility-id : 0 / 0 / 2
+ /ig/fsh-generated/resources/NamingSystem-acc-provider-id : 0 / 0 / 2
+ /ig/fsh-generated/resources/NamingSystem-acc-vendor-id : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-adverse-event-type : 0 / 1 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-diagnosticreport : 0 / 0 / 6
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-exit-bundle : 0 / 0 / 2
@@ -29,18 +32,16 @@ Generated $--. FHIR version $-- for hl7.org.nz.fhir.ig.hti#$-- (canonical = http
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decision-date : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-bundle : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason : 0 / 0 / 2
- /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason-other : 0 / 1 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-referral-received-date : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-comparison : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-delay-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-findings : 0 / 0 / 2
- /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-not-completed-other-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest : 0 / 4 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline : 0 / 1 / 3
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-exit : 0 / 1 / 3
  /ig/fsh-generated/resources/ValueSet-acc-hti-not-done-reason : 0 / 1 / 1
- /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 31 / 1 / 3
+ /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status-reason : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-referral-decline-reason : 0 / 1 / 1
@@ -67,42 +68,26 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 
 == fsh-generated/resources/Bundle-hti-exit-completed.json ==
 WARNING: Bundle/hti-exit-completed: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
-INFORMATION: Bundle/hti-exit-completed: Bundle.entry[1].resource.extension[0].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason|0.2.0
-INFORMATION: Bundle/hti-exit-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.2.0
+INFORMATION: Bundle/hti-exit-completed: Bundle.entry[1].resource.extension[0].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason|0.3.0
+INFORMATION: Bundle/hti-exit-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.3.0
 INFORMATION: Bundle/hti-exit-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
-WARNING: Bundle/hti-exit-completed: Bundle.entry[4].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
-WARNING: Bundle/hti-exit-completed: Bundle.entry[5].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
-WARNING: Bundle/hti-exit-completed: Bundle.entry[6].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
-WARNING: Bundle/hti-exit-completed: Bundle.entry[7].resource/*Practitioner/hti-radiologist-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
-WARNING: Bundle/hti-exit-completed: Bundle.entry[8].resource/*Practitioner/hti-report-provider-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
 
 
 == fsh-generated/resources/Bundle-hti-exit-not-done.json ==
 WARNING: Bundle/hti-exit-not-done: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
-INFORMATION: Bundle/hti-exit-not-done: Bundle.entry[1].resource/*Procedure/hti-proc-not-done-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.2.0
-WARNING: Bundle/hti-exit-not-done: Bundle.entry[3].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
-WARNING: Bundle/hti-exit-not-done: Bundle.entry[4].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
-WARNING: Bundle/hti-exit-not-done: Bundle.entry[5].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
+INFORMATION: Bundle/hti-exit-not-done: Bundle.entry[1].resource/*Procedure/hti-proc-not-done-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.3.0
 
 
 == fsh-generated/resources/Bundle-hti-exit-stopped.json ==
 WARNING: Bundle/hti-exit-stopped: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
-INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[1].resource/*Procedure/hti-proc-stopped-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.2.0
-INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-stopped-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.2.0
+INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[1].resource/*Procedure/hti-proc-stopped-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.3.0
+INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-stopped-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.3.0
 INFORMATION: Bundle/hti-exit-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-stopped-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
-WARNING: Bundle/hti-exit-stopped: Bundle.entry[4].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
-WARNING: Bundle/hti-exit-stopped: Bundle.entry[5].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
-WARNING: Bundle/hti-exit-stopped: Bundle.entry[6].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
-WARNING: Bundle/hti-exit-stopped: Bundle.entry[7].resource/*Practitioner/hti-radiologist-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
-WARNING: Bundle/hti-exit-stopped: Bundle.entry[8].resource/*Practitioner/hti-report-provider-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
 
 
 == fsh-generated/resources/Bundle-hti-referral-decline.json ==
-INFORMATION: Bundle/hti-referral-decline: Bundle.entry[0].resource.extension[2].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason|0.2.0
+INFORMATION: Bundle/hti-referral-decline: Bundle.entry[0].resource.extension[2].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason|0.3.0
 WARNING: Bundle/hti-referral-decline: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
-WARNING: Bundle/hti-referral-decline: Bundle.entry[2].resource/*Organization/hti-supplier-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id'
-WARNING: Bundle/hti-referral-decline: Bundle.entry[3].resource/*Location/hti-facility-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-facility-id'
-WARNING: Bundle/hti-referral-decline: Bundle.entry[4].resource/*Practitioner/hti-referrer-1*/.identifier[0].system: No definition could be found for URL value 'http://hl7.org.nz/fhir/NamingSystem/acc-provider-id'
 
 
 == fsh-generated/resources/CodeSystem-acc-hti-procedure-status-reason.json ==
@@ -135,6 +120,18 @@ WARNING: ImplementationGuide/hl7.org.nz.fhir.ig.hti: ImplementationGuide.depends
 INFORMATION: Resource: The resource ImplementationGuide/hl7.org.nz.fhir.ig.hti could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
+== fsh-generated/resources/NamingSystem-acc-facility-id.json ==
+INFORMATION: Resource: The resource NamingSystem/acc-facility-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/NamingSystem-acc-provider-id.json ==
+INFORMATION: Resource: The resource NamingSystem/acc-provider-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
+== fsh-generated/resources/NamingSystem-acc-vendor-id.json ==
+INFORMATION: Resource: The resource NamingSystem/acc-vendor-id could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+
+
 == fsh-generated/resources/StructureDefinition-acc-hti-adverse-event-type.json ==
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-adverse-event-type could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type'): The Implementation Guide contains no examples for this extension
@@ -142,8 +139,8 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 
 == fsh-generated/resources/StructureDefinition-acc-hti-diagnosticreport.json ==
 INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
-INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.snapshot.element[20].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.2.0
-INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.differential.element[8].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.2.0
+INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.snapshot.element[20].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.3.0
+INFORMATION: StructureDefinition/acc-hti-diagnosticreport: StructureDefinition.differential.element[8].pattern.ofType(Coding): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.3.0
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-diagnosticreport could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -188,8 +185,8 @@ INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDe
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-procedure.json ==
-INFORMATION: StructureDefinition/acc-hti-procedure: StructureDefinition.differential.element[6].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
-INFORMATION: StructureDefinition/acc-hti-procedure: StructureDefinition.snapshot.element[13].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/acc-hti-procedure: StructureDefinition.differential.element[5].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
+INFORMATION: StructureDefinition/acc-hti-procedure: StructureDefinition.snapshot.element[12].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-procedure could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -204,11 +201,6 @@ INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline
 
 == fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason.json ==
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-
-
-== fsh-generated/resources/StructureDefinition-acc-hti-referral-decline-reason-other.json ==
-INFORMATION: Resource: The resource StructureDefinition/acc-hti-referral-decline-reason-other could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other'): The Implementation Guide contains no examples for this extension
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-referral-received-date.json ==
@@ -228,11 +220,6 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-report-findings could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
-== fsh-generated/resources/StructureDefinition-acc-hti-service-not-completed-other-reason.json ==
-INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-not-completed-other-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason'): The Implementation Guide contains no examples for this extension
-
-
 == fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason.json ==
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-variance-reason could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
@@ -246,7 +233,7 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline.json ==
-WARNING: StructureDefinition/acc-hti-servicerequest-decline: StructureDefinition.snapshot.element[45].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
+WARNING: StructureDefinition/acc-hti-servicerequest-decline: StructureDefinition.snapshot.element[44].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest-decline could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -262,39 +249,6 @@ WARNING: Resource: The resource ValueSet/acc-hti-not-done-reason should have an 
 
 
 == fsh-generated/resources/ValueSet-acc-hti-procedure.json ==
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[3]: The code '1404668006' is not valid in the system http://snomed.info/sct (Unknown code '1404668006' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[4]: The code '1404669003' is not valid in the system http://snomed.info/sct (Unknown code '1404669003' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[54]: The code '123791000146104' is not valid in the system http://snomed.info/sct (Unknown code '123791000146104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[55]: The code '124671000146108' is not valid in the system http://snomed.info/sct (Unknown code '124671000146108' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[56]: The code '123801000146100' is not valid in the system http://snomed.info/sct (Unknown code '123801000146100' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[57]: The code '124681000146105' is not valid in the system http://snomed.info/sct (Unknown code '124681000146105' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[93]: The code '157321000000109' is not valid in the system http://snomed.info/sct (Unknown code '157321000000109' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[96]: The code '11321000202102' is not valid in the system http://snomed.info/sct (Unknown code '11321000202102' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[102]: The code '1893381000000103' is not valid in the system http://snomed.info/sct (Unknown code '1893381000000103' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[103]: The code '1137351000000100' is not valid in the system http://snomed.info/sct (Unknown code '1137351000000100' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[125]: The code '1137721000000106' is not valid in the system http://snomed.info/sct (Unknown code '1137721000000106' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[126]: The code '1137751000000101' is not valid in the system http://snomed.info/sct (Unknown code '1137751000000101' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[127]: The code '1137731000000108' is not valid in the system http://snomed.info/sct (Unknown code '1137731000000108' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[128]: The code '1137761000000103' is not valid in the system http://snomed.info/sct (Unknown code '1137761000000103' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[147]: The code '1137481000000101' is not valid in the system http://snomed.info/sct (Unknown code '1137481000000101' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[148]: The code '1137661000000108' is not valid in the system http://snomed.info/sct (Unknown code '1137661000000108' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[149]: The code '1137491000000104' is not valid in the system http://snomed.info/sct (Unknown code '1137491000000104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[150]: The code '1137671000000101' is not valid in the system http://snomed.info/sct (Unknown code '1137671000000101' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[151]: The code '384471000119103' is not valid in the system http://snomed.info/sct (Unknown code '384471000119103' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[153]: The code '410241000119109' is not valid in the system http://snomed.info/sct (Unknown code '410241000119109' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[155]: The code '410251000119106' is not valid in the system http://snomed.info/sct (Unknown code '410251000119106' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[158]: The code '1137301000000101' is not valid in the system http://snomed.info/sct (Unknown code '1137301000000101' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[159]: The code '1137311000000104' is not valid in the system http://snomed.info/sct (Unknown code '1137311000000104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[160]: The code '386231000119109' is not valid in the system http://snomed.info/sct (Unknown code '386231000119109' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[162]: The code '386221000119106' is not valid in the system http://snomed.info/sct (Unknown code '386221000119106' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[164]: The code '409681000119106' is not valid in the system http://snomed.info/sct (Unknown code '409681000119106' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[166]: The code '409691000119109' is not valid in the system http://snomed.info/sct (Unknown code '409691000119109' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[200]: The code '1892891000000100' is not valid in the system http://snomed.info/sct (Unknown code '1892891000000100' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[201]: The code '1892901000000104' is not valid in the system http://snomed.info/sct (Unknown code '1892901000000104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[202]: The code '1892861000000106' is not valid in the system http://snomed.info/sct (Unknown code '1892861000000106' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-ERROR: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[203]: The code '1892871000000104' is not valid in the system http://snomed.info/sct (Unknown code '1892871000000104' in the CodeSystem 'http://snomed.info/sct' version 'http://snomed.info/sct/900000000000207008/version/20250201' (International Edition))
-INFORMATION: ValueSet/acc-hti-procedure: ValueSet.compose.include[0].concept[227]: Wrong Display Name 'Fluoroscopic micturating cystourethrography with contrast' for http://snomed.info/sct#419245009. Valid display is one of 4 choices: 'Fluoroscopic micturating cystourethrography' (en), 'Fluoroscopic micturating cystourethrography (procedure)' (en), 'Micturating cystourethrogram' (en) or 'Fluoroscopic voiding urethrocystography' (en) (for the language(s) 'en-NZ'). Note that the display in the ValueSet does not have to match; this check exists to help check that it's not accidentally the wrong code
-INFORMATION: ValueSet/acc-hti-procedure: ValueSet.compose.include[0]: This SNOMED-CT based include has some concepts with semantic tags (FSN terms) and some without (preferred terms) - check that this is what is intended (examples for FSN: [Positron emission tomography with computed tomography of whole body using sodium fluoride (18-F)] and examples for no FSN: [MRI of brain without contrast, MRI of brain with contrast, MRI of internal auditory meatus without contrast, MRI of left internal auditory meatus with contrast, MRI of right internal auditory meatus with contrast])
 WARNING: Resource: The resource ValueSet/acc-hti-procedure should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 

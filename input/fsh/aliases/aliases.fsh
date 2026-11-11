@@ -13,7 +13,7 @@ Alias: $hpi-person-id = https://standards.digital.health.nz/ns/hpi-person-id
 Alias: $hpi-organisation-id = https://standards.digital.health.nz/ns/hpi-organisation-id
 Alias: $hpi-facility-id = https://standards.digital.health.nz/ns/hpi-facility-id
 Alias: $acc-claim-number = https://standards.digital.health.nz/ns/acc-45-number
-// ACC operational identifiers - PLACEHOLDER systems, to be confirmed (see Open Issues)
+// ACC operational identifiers - systems defined by this IG (see definitional/acc-naming-systems.fsh)
 Alias: $acc-vendor-id = http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id
 Alias: $acc-provider-id = http://hl7.org.nz/fhir/NamingSystem/acc-provider-id
 Alias: $acc-facility-id = http://hl7.org.nz/fhir/NamingSystem/acc-facility-id
@@ -35,9 +35,7 @@ Alias: $hti-referral-decline-bundle = http://hl7.org.nz/fhir/StructureDefinition
 Alias: $hti-referral-received-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date
 Alias: $hti-referral-decision-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date
 Alias: $hti-referral-decline-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason
-Alias: $hti-referral-decline-reason-other = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason-other
 Alias: $hti-first-client-contact-attempt-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date
-Alias: $hti-service-not-completed-other-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-not-completed-other-reason
 Alias: $hti-non-core-service-description = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description
 Alias: $hti-adverse-event-type = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type
 Alias: $hti-service-variance-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason

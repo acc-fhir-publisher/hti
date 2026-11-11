@@ -1,4 +1,4 @@
-# ACC HTI Supplier Organization - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# ACC HTI Supplier Organization - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,7 +8,7 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization | *Version*:0.2.0 |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization | *Version*:0.3.0 |
 | Draft as of 2026-11-11 | *Computable Name*:HtiOrganization |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
@@ -39,7 +39,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-organization",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization",
-  "version" : "0.2.0",
+  "version" : "0.3.0",
   "name" : "HtiOrganization",
   "title" : "ACC HTI Supplier Organization",
   "status" : "draft",

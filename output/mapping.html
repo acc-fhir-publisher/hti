@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Business-to-FHIR Mapping - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0</title>
+    <title>Business-to-FHIR Mapping - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.2.0 - ci-build
+            <span style="display:inline-block;">0.3.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.2.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Business-to-FHIR Mapping</h2>
   
 
@@ -146,7 +146,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Mapping of source data points (<em>SC HTI Data Points DRAFT v041126</em>, “Data requirements &amp; validations”) to FHIR elements.</p>
+<p>Mapping of HTI fields to FHIR elements, following <em>FHIR Alignment v0.2</em> Appendix 1. SC IDs from the background requirements workbook are shown for traceability only.</p>
 
 <table>
   <thead>
@@ -220,7 +220,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Requested Procedure</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.code (ACC HTI Procedure, SNOMED CT)</td>
+      <td>ServiceRequest.code (ACC HTI Procedure: SNOMED CT descendants of 363679005)</td>
     </tr>
     <tr>
       <td>SC-013</td>
@@ -268,8 +268,8 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>SC-019</td>
       <td>Decline Reason - Other</td>
       <td>-</td>
-      <td>Y</td>
-      <td>ServiceRequest.extension[declineReasonOther] (see Open Issues)</td>
+      <td>-</td>
+      <td>Not carried (not in FHIR Alignment v0.2; see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-024</td>
@@ -281,9 +281,9 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>SC-025</td>
       <td>Service Not Completed - Other</td>
-      <td>Y</td>
       <td>-</td>
-      <td>Procedure.extension[serviceNotCompletedOtherReason] (see Open Issues)</td>
+      <td>-</td>
+      <td>Not carried (not in FHIR Alignment v0.2; see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-026</td>
@@ -297,7 +297,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Delivered Procedure</td>
       <td>Y</td>
       <td>-</td>
-      <td>Procedure.code (ACC HTI Procedure, SNOMED CT)</td>
+      <td>Procedure.code (ACC HTI Procedure: SNOMED CT descendants of 363679005)</td>
     </tr>
     <tr>
       <td>SC-029</td>
@@ -400,7 +400,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
   </tbody>
 </table>
 
-<p>SC IDs are taken from the workbook; several IDs are reused for different fields there (e.g. SC-026), so the field name is the reliable key.</p>
+<p>Several SC IDs are reused for different fields in the workbook (e.g. SC-026), so the field name is the reliable key.</p>
 
 
 
@@ -421,7 +421,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.2.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Nov 10, 2026 22:33+0000">2026-11-10</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -1,53 +1,40 @@
-# Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.2.0
+# Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
 
 * [**Table of Contents**](toc.md)
 * **Open Issues**
 
 ## Open Issues
 
-Issues identified while aligning the guide with **SC HTI - FHIR Alignment v0.1** (revised Nov 2026), **SC HTI Data Points DRAFT v041126** and the HTIS-to-SNOMED mapping. To be resolved with the document owner.
+Issues identified while aligning the guide with **SC HTI - FHIR Alignment and Profiling** **v0.2 (11 Nov 2026)**, the source for this guide. Earlier requirements workbooks (**Detailed Requirements v280926**, **Data Points v041126**) are background only and are not tracked here.
 
-### FHIR Alignment document
+### FHIR Alignment document (v0.2)
 
 | | | |
 | :--- | :--- | :--- |
-| 1 | R5 types/elements:`CodeableReference`(ServiceRequest.code, .location),`Procedure.occurrenceDateTime`,`DiagnosticReport.conclusion`as markdown. | R4:`code`CodeableConcept,`locationReference`Reference(Location),`performedDateTime`,`conclusion`string |
+| 1 | R5 types/elements:`CodeableReference`(ServiceRequest.code, .location),`Procedure.occurrenceDateTime`,`DiagnosticReport.conclusion`and`ServiceRequest.note.text`as markdown. | R4:`code`CodeableConcept,`locationReference`Reference(Location),`performedDateTime`,`conclusion`string |
 | 2 | NhiPatient/HpiPractitioner/HpiOrganization/HpiLocation are not published on packages.fhir.org. | fhir.org.nz.ig.base 3.0.0 Nz* profiles with NHI/HPI identifier slices |
-| 3 | Procedure binding: Exit s4.1 says descendant of 363679005, Decline s5.1 says “refer to Appendix 2” (no procedure VS there). | Enumerated ACC HTI Procedure VS for both |
-| 4 | Doc references**SC HTI Detailed Requirements DRAFT v280926**; current workbook is Data Points v041126. | Uses v041126 |
-| 5 | Decline section has no Location resource table, although the bundle requires Location 1..1. | Same HtiLocation profile as Exit |
-| 6 | ACC Vendor/Provider/Facility identifier systems undefined; accession number system undefined. | Placeholder NamingSystem URIs; accession by type only |
-| 7 | Decline SR.status = completed (arguably revoked). | completed per doc |
-| 8 | Bundle type, submission semantics and the amendment/correction marker (mocks show “Initial Submission or Correction”). | `collection`; API design TBD |
-| 9 | Report Findings as an extension vs Observation/presentedForm. | Extension per doc |
+| 3 | Procedure value set should use “the latest New Zealand Edition of SNOMED CT”, but the IG build validates against the International edition, and the NZ edition URI/version is not stated. | Filter on 363679005, edition not pinned |
+| 4 | HPI identifiers: s3.5 proposes making them mandatory, but the resource tables only require ACC Vendor/Provider/Facility IDs. | Both ACC and HPI mandatory (s3.5) |
+| 5 | Procedure.performer has no rule, but the bundle diagrams show 3 practitioners (2 when not-done). | Not enforced; Practitioner 1..* per bundle table |
+| 6 | ServiceRequest.status: “likely”`active`(Exit) /`completed`(Decline), not used by ACC. | Not fixed; any valid status accepted |
+| 7 | Bundle type, submission semantics and the amendment/correction marker (s2.2.1; mocks show “Initial Submission or Correction”). | `collection`; API design TBD |
+| 8 | Report Findings as an extension vs Observation/presentedForm. | Extension per doc |
 
-### Document vs Data Points v041126
+### HTIS-to-SNOMED mapping workbook
 
-| | | |
-| :--- | :--- | :--- |
-| 10 | Workbook allows 1..many requested/delivered service codes with Body Side arrays (SC-012/014/027/030); doc models one procedure per pathway with laterality in the code. | One procedure per pathway |
-| 11 | Free-text “Other” for status reason and decline reason: removed from doc, still required by workbook (EOS API Perspective). | Retained, required iff code = other |
-| 12 | Workbook variance reason “Client reason” not in doc. | Not included |
-| 13 | Workbook decline reason / referral outcome “Withdrawn” not in doc. | Not included |
-| 14 | Workbook service-not-completed reasons: “Client could not tolerate” (vs Claustrophobia); “Unable to contact client” and “Supplier cancelled” marked n/a?. | Follows doc |
-| 15 | Facility conditional in workbook (SC-007), 1..1 in doc. | 1..1 |
-| 16 | Report comparison mandatory with a report in workbook (SC-044), 0..1 in doc. | 0..1 |
-| 17 | Service delivered / report provider: workbook says ACC Provider ID**or**HPI CPN (SC-035/040); doc and SC-009 say both. | Both mandatory |
-| 18 | Adverse event: SC-043 says coded, Coded sets sheet says free text. | Free text |
-| 19 | Non-core description mandatory for service code X26 (SC-029), but X26 has no SNOMED concept and service item codes are not carried. | Optional, not conditionally enforced |
+The value set is now the document’s filter, so the workbook is no longer its source. It is still the likely basis for supplier mapping from HTIS service items, so these gaps remain relevant.
 
-### Procedure value set (HTIS-to-SNOMED mapping)
+| | |
+| :--- | :--- |
+| 9 | 10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85. |
+| 10 | 26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -> spine scanogram; U58 -> generic echocardiography). |
+| 11 | 31 mapped concepts (13 service items) are not in SNOMED CT International 20250201: 17 UK, 7 US, 4 NL, 1 other national extension, and 2 newer International concepts. National-extension concepts are not in the NZ Edition either, so they would fail the procedure value set. Listed below. |
+| 12 | Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code. |
+| 13 | Not verified that every mapped concept is a descendant of 363679005 (e.g. echocardiography rows). |
 
-| | | |
-| :--- | :--- | :--- |
-| 20 | 10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85. | Not representable until mapped |
-| 21 | 26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -> spine scanogram; U58 -> generic echocardiography). | Included as provided |
-| 22 | 31 concepts (13 service items) are not in the SNOMED CT International edition used for validation (20250201): 17 UK, 7 US, 4 NL, 1 other national extension, 2 International concepts newer than that release. The IG Publisher reports them as unknown codes. Listed below. | Included as provided; NZ edition / terminology-server support to be confirmed or alternative concepts chosen |
-| 23 | Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code. | Service item not carried |
+### Mapped concepts not found in SNOMED CT International 20250201
 
-### Concepts not found in SNOMED CT International 20250201
-
-Reported as unknown codes by the IG Publisher terminology check (issue 22).
+Found by the IG Publisher terminology check on build 0.2.0 (issue 11).
 
 | | | | |
 | :--- | :--- | :--- | :--- |
