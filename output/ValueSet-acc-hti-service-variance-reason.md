@@ -1,4 +1,4 @@
-# HTI Service Variance Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# HTI Service Variance Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiServiceVarianceReasonVS |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiServiceVarianceReasonVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -47,12 +47,12 @@ HTI service variance reasons.
   "resourceType" : "ValueSet",
   "id" : "acc-hti-service-variance-reason",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiServiceVarianceReasonVS",
   "title" : "HTI Service Variance Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

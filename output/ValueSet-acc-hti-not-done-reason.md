@@ -1,4 +1,4 @@
-# HTI Not-Done Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# HTI Not-Done Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiNotDoneReasonVS |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiNotDoneReasonVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -47,12 +47,12 @@ This value set is not used here; it may be used elsewhere (e.g. specifications a
   "resourceType" : "ValueSet",
   "id" : "acc-hti-not-done-reason",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiNotDoneReasonVS",
   "title" : "HTI Not-Done Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

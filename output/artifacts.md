@@ -1,4 +1,4 @@
-# Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * **Artifacts Summary**
@@ -14,15 +14,15 @@ These define constraints on FHIR resources for systems conforming to this implem
 | | |
 | :--- | :--- |
 | [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md) | Metadata and key content of the radiology report produced for the HTI procedure. The PDF report itself is out of scope. |
-| [ACC HTI Exit Bundle](StructureDefinition-acc-hti-exit-bundle.md) | Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle. |
 | [ACC HTI Facility](StructureDefinition-acc-hti-location.md) | The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory. |
 | [ACC HTI Patient](StructureDefinition-acc-hti-patient.md) | The client receiving, or intended to receive, the HTI service. Provides NHI and/or date of birth for client and claim matching. |
 | [ACC HTI Practitioner](StructureDefinition-acc-hti-practitioner.md) | A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID and HPI CPN are both mandatory. |
 | [ACC HTI Procedure](StructureDefinition-acc-hti-procedure.md) | The imaging procedure delivered, attempted (stopped) or planned but not done, as part of the HTI pathway. |
 | [ACC HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.md) | Submitted when the supplier declines an HTI referral; no service or report information is present. |
-| [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md) | Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Exit and Referral Decline profiles. |
-| [ACC HTI ServiceRequest - Exit](StructureDefinition-acc-hti-servicerequest-exit.md) | The accepted HTI referral, as submitted in an HTI Exit bundle. |
+| [ACC HTI Report Bundle](StructureDefinition-acc-hti-report-bundle.md) | Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle. |
+| [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md) | Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Report and Referral Decline profiles. |
 | [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md) | An HTI referral declined by the supplier, with the decline reason. |
+| [ACC HTI ServiceRequest - Report](StructureDefinition-acc-hti-servicerequest-report.md) | The accepted HTI referral, as submitted in an HTI Report bundle. |
 | [ACC HTI Supplier Organization](StructureDefinition-acc-hti-organization.md) | The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory. |
 
 ### Structures: Extension Definitions 
@@ -31,7 +31,7 @@ These define constraints on FHIR data types for systems conforming to this imple
 
 | | |
 | :--- | :--- |
-| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2). |
+| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2). |
 | [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md) | Description of a delivered non-core service (SC-029). |
 | [First Client Contact Attempt Date](StructureDefinition-acc-hti-first-client-contact-attempt-date.md) | Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable. |
 | [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md) | The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport. |
@@ -52,7 +52,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ACC HTI Procedure](ValueSet-acc-hti-procedure.md) | 
 | | | |
 | :--- | :--- | :--- |
-| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
+| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
  |
 | [HTI Not-Done Reason](ValueSet-acc-hti-not-done-reason.md) | Reasons allowed when Procedure.status = not-done. |
 | [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md) | Procedure.status values allowed for HTI (Service Completion Code). |
@@ -69,7 +69,7 @@ These define new code systems used by systems conforming to this implementation 
 
 | | |
 | :--- | :--- |
-| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2. |
+| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2. |
 | [HTI Referral Decline Reason](CodeSystem-acc-hti-referral-decline-reason.md) | Coded reasons an HTI supplier declined a referral. |
 | [HTI Report Delay Reason](CodeSystem-acc-hti-report-delay-reason.md) | Reasons a radiology report was provided outside the agreed timeframe. |
 | [HTI Report Type](CodeSystem-acc-hti-report-type.md) | DiagnosticReport.code for HTI. |
@@ -91,8 +91,8 @@ These are example instances that show what data produced and consumed by systems
 
 | | |
 | :--- | :--- |
-| [hti-exit-completed](Bundle-hti-exit-completed.md) | HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present. |
-| [hti-exit-not-done](Bundle-hti-exit-not-done.md) | HTI Exit - client did not attend; no DiagnosticReport. |
-| [hti-exit-stopped](Bundle-hti-exit-stopped.md) | HTI Exit - procedure stopped (claustrophobia); a report is still produced. |
 | [hti-referral-decline](Bundle-hti-referral-decline.md) | HTI Referral Decline - client could not be contacted. |
+| [hti-report-completed](Bundle-hti-report-completed.md) | HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present. |
+| [hti-report-not-done](Bundle-hti-report-not-done.md) | HTI Report - client did not attend; no DiagnosticReport. |
+| [hti-report-stopped](Bundle-hti-report-stopped.md) | HTI Report - procedure stopped (claustrophobia); a report is still produced. |
 

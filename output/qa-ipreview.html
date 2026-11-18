@@ -32,7 +32,7 @@ ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.      
                 <span id="ips_1">
 ... <button onClick="var s = document.getElementById('ips_1'); s.innerHTML = document.getElementById('ips2_1').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 4 more</button>                </span>
                 <span style="display: none" id="ips2_1">
-, <a href="ValueSet-acc-hti-stopped-reason.html">AccHtiStoppedReasonVS</a>, <a href="Bundle-hti-exit-not-done.html">Bundle/hti-exit-not-done</a>, <a href="Bundle-hti-exit-stopped.html">Bundle/hti-exit-stopped</a> and <a href="StructureDefinition-acc-hti-procedure.html">HtiProcedure</a>                </span>
+, <a href="ValueSet-acc-hti-stopped-reason.html">AccHtiStoppedReasonVS</a>, <a href="Bundle-hti-report-not-done.html">Bundle/hti-report-not-done</a>, <a href="Bundle-hti-report-stopped.html">Bundle/hti-report-stopped</a> and <a href="StructureDefinition-acc-hti-procedure.html">HtiProcedure</a>                </span>
               </li>
 
               <li>
@@ -51,15 +51,15 @@ ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.      
               <li>
                 <a href="CodeSystem-acc-hti-report-type.html">HTI Report Type</a>
 :                 <a href="ValueSet-acc-hti-report-type.html">AccHtiReportTypeVS</a>
-,                 <a href="Bundle-hti-exit-completed.html">Bundle/hti-exit-completed</a>
-,                 <a href="Bundle-hti-exit-stopped.html">Bundle/hti-exit-stopped</a>
+,                 <a href="Bundle-hti-report-completed.html">Bundle/hti-report-completed</a>
+,                 <a href="Bundle-hti-report-stopped.html">Bundle/hti-report-stopped</a>
  and                 <a href="StructureDefinition-acc-hti-diagnosticreport.html">HtiDiagnosticReport</a>
               </li>
 
               <li>
                 <a href="CodeSystem-acc-hti-service-variance-reason.html">HTI Service Variance Reason</a>
 :                 <a href="ValueSet-acc-hti-service-variance-reason.html">AccHtiServiceVarianceReasonVS</a>
-,                 <a href="Bundle-hti-exit-completed.html">Bundle/hti-exit-completed</a>
+,                 <a href="Bundle-hti-report-completed.html">Bundle/hti-report-completed</a>
  and                 <a href="StructureDefinition-acc-hti-service-variance-reason.html">HtiServiceVarianceReason</a>
               </li>
 
@@ -83,11 +83,11 @@ This material contains content that is copyright of SNOMED International. Implem
               <li>
                 <a href="http://hl7.org/fhir/R4/codesystem-snomedct.html">SNOMED Clinical Terms&amp;reg; (SNOMED CT&amp;reg;)</a>
 :                 <a href="ValueSet-acc-hti-procedure.html">AccHtiProcedureVS</a>
-,                 <a href="Bundle-hti-exit-completed.html">Bundle/hti-exit-completed</a>
+,                 <a href="Bundle-hti-referral-decline.html">Bundle/hti-referral-decline</a>
                 <span id="ips_6">
 ... <button onClick="var s = document.getElementById('ips_6'); s.innerHTML = document.getElementById('ips2_6').innerHTML; var a = s.querySelector('a'); if (a) a.focus();" style="cursor: pointer; border: 1px grey solid; background-color: #fcdcb3; padding: 0 3px; margin: 0; color: black; font: inherit" type="button">Show 5 more</button>                </span>
                 <span style="display: none" id="ips2_6">
-, <a href="Bundle-hti-exit-not-done.html">Bundle/hti-exit-not-done</a>, <a href="Bundle-hti-exit-stopped.html">Bundle/hti-exit-stopped</a>, <a href="Bundle-hti-referral-decline.html">Bundle/hti-referral-decline</a>, <a href="StructureDefinition-acc-hti-procedure.html">HtiProcedure</a> and <a href="StructureDefinition-acc-hti-servicerequest.html">HtiServiceRequest</a>                </span>
+, <a href="Bundle-hti-report-completed.html">Bundle/hti-report-completed</a>, <a href="Bundle-hti-report-not-done.html">Bundle/hti-report-not-done</a>, <a href="Bundle-hti-report-stopped.html">Bundle/hti-report-stopped</a>, <a href="StructureDefinition-acc-hti-procedure.html">HtiProcedure</a> and <a href="StructureDefinition-acc-hti-servicerequest.html">HtiServiceRequest</a>                </span>
               </li>
 
 
@@ -108,7 +108,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
 
               <li>
                 <a href="http://terminology.hl7.org/5.5.0/CodeSystem-v2-0203.html">identifierType</a>
-:                 <a href="Bundle-hti-exit-completed.html">Bundle/hti-exit-completed</a>
+:                 <a href="Bundle-hti-report-completed.html">Bundle/hti-report-completed</a>
  and                 <a href="StructureDefinition-acc-hti-procedure.html">HtiProcedure</a>
               </li>
 
@@ -128,7 +128,7 @@ This material derives from the HL7 Terminology (THO). THO is copyright &copy;198
     <ul>
       <li>
 
-          IG &copy; 2026+ Accident Compensation Corporation.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on FHIR 4.0.1. Generated 2026-11-11
+          IG &copy; 2026+ Accident Compensation Corporation.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on FHIR 4.0.1. Generated 2026-11-18
           
           
                       Links: Table of Contents |
@@ -152,7 +152,7 @@ HL7&reg; FHIR&reg; New Zealand Base Implementation Guide v3.0 (        <a href="
 )
       </li>
       <li>
-New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="usecases.html">src</a>
+New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.4.0) built by the FHIR (HL7&reg; FHIR&reg; Standard) Build Tools. See the Directory of published versions (        <a href="usecases.html">src</a>
 )
       </li>
     </ul>
@@ -171,7 +171,7 @@ New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development
       </tr>
       <tr>
         <td>
-          <a href="Bundle-hti-exit-completed.change.history.html">web</a>
+          <a href="Bundle-hti-referral-decline.change.history.html">web</a>
         </td>
         <td>
           <a href="https://www.acc.co.nz">www.acc.co.nz</a>
@@ -179,8 +179,8 @@ New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development
         <td>
 
           IG &copy; 2026+           <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>
-.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
-. Generated           <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
+.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on           <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>
+. Generated           <span title="Wed, Nov 18, 2026 01:01+0000">2026-11-18</span>
 
                     <br/>
 
@@ -194,18 +194,6 @@ New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development
           </span>
 
         
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="StructureDefinition-acc-hti-exit-bundle-definitions.html">web</a>
-        </td>
-        <td>
-          <a href="http://en.wikipedia.org/wiki/HATEOAS">en.wikipedia.org</a>
-        </td>
-        <td>
-Both Bundle.link and Bundle.entry.link are defined to support providing additional context when Bundles are used (e.g.           <a href="http://en.wikipedia.org/wiki/HATEOAS">HATEOAS</a>
-).
         </td>
       </tr>
       <tr>
@@ -229,6 +217,18 @@ Both Bundle.link and Bundle.entry.link are defined to support providing addition
         <td>
 The Stats New Zealand standard can be found           <a href="http://aria.stats.govt.nz/aria/#ClassificationView:uri=http://stats.govt.nz/cms/ClassificationVersion/YVqOcFHSlguKkT17">here</a>
 .
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="StructureDefinition-acc-hti-referral-decline-bundle-definitions.html">web</a>
+        </td>
+        <td>
+          <a href="http://en.wikipedia.org/wiki/HATEOAS">en.wikipedia.org</a>
+        </td>
+        <td>
+Both Bundle.link and Bundle.entry.link are defined to support providing additional context when Bundles are used (e.g.           <a href="http://en.wikipedia.org/wiki/HATEOAS">HATEOAS</a>
+).
         </td>
       </tr>
       <tr>
@@ -1580,17 +1580,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/25760001">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/25760001">25760001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/25850001">snomed.info</a>
         </td>
         <td>
@@ -1694,17 +1683,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/28686001">28686001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/28687005">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/28687005">28687005</a>
         </td>
       </tr>
       <tr>
@@ -2086,6 +2064,17 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
+          <a href="http://snomed.info/id/35757004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/35757004">35757004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
           <a href="http://snomed.info/id/36624001">snomed.info</a>
         </td>
         <td>
@@ -2211,28 +2200,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/39500001">39500001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/39856007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/39856007">39856007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/40008005">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/40008005">40008005</a>
         </td>
       </tr>
       <tr>
@@ -2387,17 +2354,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/41496004">41496004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/41500002">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/41500002">41500002</a>
         </td>
       </tr>
       <tr>
@@ -3175,17 +3131,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/56801004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/56801004">56801004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/57093001">snomed.info</a>
         </td>
         <td>
@@ -3637,17 +3582,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/67357007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/67357007">67357007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/67361001">snomed.info</a>
         </td>
         <td>
@@ -3784,28 +3718,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/70435002">70435002</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/71040008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/71040008">71040008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/71093009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/71093009">71093009</a>
         </td>
       </tr>
       <tr>
@@ -4528,6 +4440,17 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
+          <a href="http://snomed.info/id/83788002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/83788002">83788002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
           <a href="http://snomed.info/id/83949009">snomed.info</a>
         </td>
         <td>
@@ -4638,17 +4561,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/86543007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/86543007">86543007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/86599005">snomed.info</a>
         </td>
         <td>
@@ -4708,17 +4620,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/87751001">87751001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/87785000">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/87785000">87785000</a>
         </td>
       </tr>
       <tr>
@@ -4972,6 +4873,17 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/105371005">105371005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/105372003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/105372003">105372003</a>
         </td>
       </tr>
       <tr>
@@ -5507,98 +5419,10 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/168843004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168843004">168843004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168844005">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168844005">168844005</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168846007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168846007">168846007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168847003">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168847003">168847003</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/168854009">snomed.info</a>
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/168854009">168854009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168858007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168858007">168858007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168859004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168859004">168859004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168860009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168860009">168860009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/168861008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/168861008">168861008</a>
         </td>
       </tr>
       <tr>
@@ -6288,17 +6112,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/169143009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/169143009">169143009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/169146001">snomed.info</a>
         </td>
         <td>
@@ -6673,28 +6486,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/174027003">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/174027003">174027003</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/174303008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/174303008">174303008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/174651007">snomed.info</a>
         </td>
         <td>
@@ -6710,17 +6501,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/174653005">174653005</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/174654004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/174654004">174654004</a>
         </td>
       </tr>
       <tr>
@@ -6926,28 +6706,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/175988004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/175988004">175988004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/176086008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/176086008">176086008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/177042008">snomed.info</a>
         </td>
         <td>
@@ -7051,28 +6809,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/228667007">228667007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/228709004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/228709004">228709004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/228710009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/228710009">228710009</a>
         </td>
       </tr>
       <tr>
@@ -7520,39 +7256,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/236196009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/236196009">236196009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/236197000">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/236197000">236197000</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/240959006">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/240959006">240959006</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/240968008">snomed.info</a>
         </td>
         <td>
@@ -7784,17 +7487,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/241124002">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241124002">241124002</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/241127009">snomed.info</a>
         </td>
         <td>
@@ -7817,98 +7509,10 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/241141000">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241141000">241141000</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241142007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241142007">241142007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241143002">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241143002">241143002</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241144008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241144008">241144008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241145009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241145009">241145009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241147001">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241147001">241147001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/241149003">snomed.info</a>
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241149003">241149003</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241150003">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241150003">241150003</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241151004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241151004">241151004</a>
         </td>
       </tr>
       <tr>
@@ -7938,65 +7542,10 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/241155008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241155008">241155008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241156009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241156009">241156009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241157000">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241157000">241157000</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/241158005">snomed.info</a>
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241158005">241158005</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241160007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241160007">241160007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241161006">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241161006">241161006</a>
         </td>
       </tr>
       <tr>
@@ -8015,109 +7564,10 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
           <a href="ValueSet-acc-hti-procedure.html">web</a>
         </td>
         <td>
-          <a href="http://snomed.info/id/241163009">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241163009">241163009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241164003">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241164003">241164003</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241165002">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241165002">241165002</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241166001">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241166001">241166001</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241167005">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241167005">241167005</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241168000">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241168000">241168000</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241169008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241169008">241169008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
           <a href="http://snomed.info/id/241170009">snomed.info</a>
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241170009">241170009</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241171008">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241171008">241171008</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241181007">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241181007">241181007</a>
         </td>
       </tr>
       <tr>
@@ -8140,28 +7590,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241183005">241183005</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241184004">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241184004">241184004</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241185003">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241185003">241185003</a>
         </td>
       </tr>
       <tr>
@@ -8283,17 +7711,6 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241206007">241206007</a>
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <a href="ValueSet-acc-hti-procedure.html">web</a>
-        </td>
-        <td>
-          <a href="http://snomed.info/id/241210005">snomed.info</a>
-        </td>
-        <td>
-&nbsp;&nbsp;          <a href="http://snomed.info/id/241210005">241210005</a>
         </td>
       </tr>
       <tr>
@@ -11242,6 +10659,589 @@ The Stats New Zealand standard can be found           <a href="http://aria.stats
         </td>
         <td>
 &nbsp;&nbsp;          <a href="http://snomed.info/id/241612008">241612008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241613003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241613003">241613003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241614009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241614009">241614009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241615005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241615005">241615005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241616006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241616006">241616006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241617002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241617002">241617002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241618007">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241618007">241618007</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241619004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241619004">241619004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241620005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241620005">241620005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241621009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241621009">241621009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241622002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241622002">241622002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241623007">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241623007">241623007</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241624001">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241624001">241624001</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241625000">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241625000">241625000</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241626004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241626004">241626004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241627008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241627008">241627008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241628003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241628003">241628003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241629006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241629006">241629006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241630001">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241630001">241630001</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241631002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241631002">241631002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241632009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241632009">241632009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241633004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241633004">241633004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241634005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241634005">241634005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241635006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241635006">241635006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241636007">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241636007">241636007</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241637003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241637003">241637003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241638008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241638008">241638008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241639000">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241639000">241639000</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241640003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241640003">241640003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241641004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241641004">241641004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241642006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241642006">241642006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241643001">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241643001">241643001</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241644007">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241644007">241644007</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241645008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241645008">241645008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241646009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241646009">241646009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241647000">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241647000">241647000</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241648005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241648005">241648005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241649002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241649002">241649002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241650002">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241650002">241650002</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241651003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241651003">241651003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241652005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241652005">241652005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241653000">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241653000">241653000</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241654006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241654006">241654006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241655007">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241655007">241655007</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241656008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241656008">241656008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241657004">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241657004">241657004</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241658009">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241658009">241658009</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241659001">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241659001">241659001</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241660006">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241660006">241660006</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241661005">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241661005">241661005</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241662003">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241662003">241662003</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241663008">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241663008">241663008</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241665001">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241665001">241665001</a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="ValueSet-acc-hti-procedure.html">web</a>
+        </td>
+        <td>
+          <a href="http://snomed.info/id/241666000">snomed.info</a>
+        </td>
+        <td>
+&nbsp;&nbsp;          <a href="http://snomed.info/id/241666000">241666000</a>
         </td>
       </tr>
     </table>

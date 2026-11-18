@@ -1,4 +1,4 @@
-# Imaging Technique - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# Imaging Technique - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HtiImagingTechnique |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HtiImagingTechnique |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.
@@ -25,7 +25,7 @@ This extension may be used on the following element(s):
 **Usages:**
 
 * Use this Extension: [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md)
-* Examples for this Extension: [Bundle/hti-exit-completed](Bundle-hti-exit-completed.md) and [Bundle/hti-exit-stopped](Bundle-hti-exit-stopped.md)
+* Examples for this Extension: [Bundle/hti-report-completed](Bundle-hti-report-completed.md) and [Bundle/hti-report-stopped](Bundle-hti-report-stopped.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/hl7.org.nz.fhir.ig.hti|current/StructureDefinition/StructureDefinition-acc-hti-imaging-technique.json)
 
@@ -48,12 +48,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-imaging-tech
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-imaging-technique",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HtiImagingTechnique",
   "title" : "Imaging Technique",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

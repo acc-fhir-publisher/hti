@@ -1,4 +1,4 @@
-# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,12 +8,12 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiProcedureStatusReason |
+| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiProcedureStatusReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2. 
+Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2. 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
@@ -30,12 +30,12 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
   "resourceType" : "CodeSystem",
   "id" : "acc-hti-procedure-status-reason",
   "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiProcedureStatusReason",
   "title" : "HTI Procedure Status Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -48,7 +48,7 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2.",
+  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "caseSensitive" : true,
   "content" : "complete",

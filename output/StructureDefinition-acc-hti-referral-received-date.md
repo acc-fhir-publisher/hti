@@ -1,4 +1,4 @@
-# Referral Received Date - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# Referral Received Date - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HtiReferralReceivedDate |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HtiReferralReceivedDate |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
 Date the HTI supplier received the referral (SC-008).
@@ -25,7 +25,7 @@ This extension may be used on the following element(s):
 **Usages:**
 
 * Use this Extension: [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md)
-* Examples for this Extension: [Bundle/hti-exit-completed](Bundle-hti-exit-completed.md), [Bundle/hti-exit-not-done](Bundle-hti-exit-not-done.md), [Bundle/hti-exit-stopped](Bundle-hti-exit-stopped.md) and [Bundle/hti-referral-decline](Bundle-hti-referral-decline.md)
+* Examples for this Extension: [Bundle/hti-referral-decline](Bundle-hti-referral-decline.md), [Bundle/hti-report-completed](Bundle-hti-report-completed.md), [Bundle/hti-report-not-done](Bundle-hti-report-not-done.md) and [Bundle/hti-report-stopped](Bundle-hti-report-stopped.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/hl7.org.nz.fhir.ig.hti|current/StructureDefinition/StructureDefinition-acc-hti-referral-received-date.json)
 
@@ -48,12 +48,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-rec
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-referral-received-date",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HtiReferralReceivedDate",
   "title" : "Referral Received Date",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

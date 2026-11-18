@@ -1,11 +1,11 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiProcedureStatusReason",
     "title" : "HTI Procedure Status Reason",
-    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2.",
+    "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.",
     "uses" : {
     },
     "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
@@ -14,7 +14,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReferralDeclineReason",
     "title" : "HTI Referral Decline Reason",
@@ -25,7 +25,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReportDelayReason",
     "title" : "HTI Report Delay Reason",
@@ -36,7 +36,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReportType",
     "title" : "HTI Report Type",
@@ -47,7 +47,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiServiceVarianceReason",
     "title" : "HTI Service Variance Reason",

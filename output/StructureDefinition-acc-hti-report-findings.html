@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Report Findings - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
+    <title>Report Findings - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - ci-build
 
 
             </span>
@@ -120,7 +120,7 @@
           <div class="inner-wrapper">
 
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.4.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   
 
 
@@ -181,7 +181,7 @@
       <td colspan="4"><i>Official URL</i>: <span class="copy-text">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings<button title="Click to copy URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings"/></span>
       </td>
       <td><i>Version</i>:
-      <span class="copy-text">0.3.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings|0.3.0"/></span>
+      <span class="copy-text">0.4.0<button title="Click to copy versioned URL" class="btn-copy" data-clipboard-text="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-findings|0.4.0"/></span>
       </td>
     </tr>
 
@@ -197,7 +197,7 @@
         
           Draft
           
-            as of 2026-11-11
+            as of 2026-11-18
           
         
       </td>
@@ -238,7 +238,7 @@
   <p><b>Usages:</b></p>
 <ul>
  <li>Use this Extension: <a href="StructureDefinition-acc-hti-diagnosticreport.html">ACC HTI DiagnosticReport</a></li>
- <li>Examples for this Extension: <a href="Bundle-hti-exit-completed.html">Bundle/hti-exit-completed</a> and <a href="Bundle-hti-exit-stopped.html">Bundle/hti-exit-stopped</a></li>
+ <li>Examples for this Extension: <a href="Bundle-hti-report-completed.html">Bundle/hti-report-completed</a> and <a href="Bundle-hti-report-stopped.html">Bundle/hti-report-stopped</a></li>
 </ul>
 <p>You can also check for <a href="https://packages2.fhir.org/xig/resource/hl7.org.nz.fhir.ig.hti|current/StructureDefinition/StructureDefinition-acc-hti-report-findings.json">usages in the FHIR IG Statistics</a></p>
 
@@ -312,7 +312,7 @@ Summary
 <td style="" class="hierarchy xhtCellBorder0">1..</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 001db355-0776-411d-aedc-739601aa731c
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
 document.getElementById('cbacc-hti-report-findingsD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-report-findingsD'), 'binding', document.getElementById('cbacc-hti-report-findingsD-binding').checked, document.getElementById('ppacc-hti-report-findingsD'));
 document.getElementById('cbacc-hti-report-findingsD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -353,7 +353,7 @@ filterDesc(document.getElementById('acc-hti-report-findingsD'), 'obligation', do
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Value of extension</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 001db355-0776-411d-aedc-739601aa731c
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
 document.getElementById('cbacc-hti-report-findingsS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-report-findingsS'), 'binding', document.getElementById('cbacc-hti-report-findingsS-binding').checked, document.getElementById('ppacc-hti-report-findingsS'));
 document.getElementById('cbacc-hti-report-findingsS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -423,7 +423,7 @@ Summary
 <td style="" class="hierarchy xhtCellBorder0">1..</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 001db355-0776-411d-aedc-739601aa731c
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
 document.getElementById('cbacc-hti-report-findingsDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-report-findingsDA'), 'binding', document.getElementById('cbacc-hti-report-findingsDA-binding').checked, document.getElementById('ppacc-hti-report-findingsDA'));
 document.getElementById('cbacc-hti-report-findingsDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -464,7 +464,7 @@ filterDesc(document.getElementById('acc-hti-report-findingsDA'), 'obligation', d
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Value of extension</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 001db355-0776-411d-aedc-739601aa731c
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
 document.getElementById('cbacc-hti-report-findingsSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-report-findingsSA'), 'binding', document.getElementById('cbacc-hti-report-findingsSA-binding').checked, document.getElementById('ppacc-hti-report-findingsSA'));
 document.getElementById('cbacc-hti-report-findingsSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -562,7 +562,7 @@ filterDesc(document.getElementById('acc-hti-report-findingsSA'), 'obligation', d
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 18, 2026 01:01+0000">2026-11-18</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

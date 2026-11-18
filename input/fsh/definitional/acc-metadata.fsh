@@ -1,9 +1,9 @@
 RuleSet: Hti-Metadata
 * ^jurisdiction.coding = urn:iso:std:iso:3166-1-2#NZ "New Zealand"
-* ^version = "0.3.0"
+* ^version = "0.4.0"
 * ^status = #draft
 * ^experimental = true
-* ^date = "2026-11-11"
+* ^date = "2026-11-18"
 * ^publisher = "ACC New Zealand"
 * ^contact[0].telecom[0].system = #email
 * ^contact[0].telecom[0].value = "integrationsupport@acc.co.nz"

@@ -1,4 +1,4 @@
-# ACC HTI Patient - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# ACC HTI Patient - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HtiPatient |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HtiPatient |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -17,7 +17,7 @@ The client receiving, or intended to receive, the HTI service. Provides NHI and/
 
 **Usages:**
 
-* Use this Profile: [ACC HTI Exit Bundle](StructureDefinition-acc-hti-exit-bundle.md) and [ACC HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.md)
+* Use this Profile: [ACC HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.md) and [ACC HTI Report Bundle](StructureDefinition-acc-hti-report-bundle.md)
 * Refer to this Profile: [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md), [ACC HTI Procedure](StructureDefinition-acc-hti-procedure.md) and [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/hl7.org.nz.fhir.ig.hti|current/StructureDefinition/StructureDefinition-acc-hti-patient.json)
@@ -39,12 +39,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-patient",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HtiPatient",
   "title" : "ACC HTI Patient",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -92,11 +92,36 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
+      "id" : "Patient",
+      "path" : "Patient"
+    },
+    {
       "id" : "Patient.identifier:NHI",
       "path" : "Patient.identifier",
       "sliceName" : "NHI",
       "short" : "Client NHI (SC-004)",
       "max" : "1"
+    },
+    {
+      "id" : "Patient.name",
+      "path" : "Patient.name",
+      "min" : 1,
+      "max" : "1"
+    },
+    {
+      "id" : "Patient.name.use",
+      "path" : "Patient.name.use",
+      "patternCode" : "official"
+    },
+    {
+      "id" : "Patient.name.family",
+      "path" : "Patient.name.family",
+      "min" : 1
+    },
+    {
+      "id" : "Patient.name.given",
+      "path" : "Patient.name.given",
+      "min" : 1
     },
     {
       "id" : "Patient.birthDate",

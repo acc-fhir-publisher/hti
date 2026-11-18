@@ -1,4 +1,4 @@
-# ACC HTI ServiceRequest - Referral Decline - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# ACC HTI ServiceRequest - Referral Decline - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HtiServiceRequestDecline |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HtiServiceRequestDecline |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -38,12 +38,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-servicerequest-decline",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HtiServiceRequestDecline",
   "title" : "ACC HTI ServiceRequest - Referral Decline",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

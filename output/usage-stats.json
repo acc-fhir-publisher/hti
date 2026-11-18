@@ -1,6 +1,6 @@
 {
   "package": "hl7.org.nz.fhir.ig.hti",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "fhirVersion": "4.0.1",
   "extensions": [
     {
@@ -100,12 +100,6 @@
         "title": "ACC HTI DiagnosticReport"
       }
     ],
-    "Bundle": [
-      {
-        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle",
-        "title": "ACC HTI Referral Decline Bundle"
-      }
-    ],
     "Location": [
       {
         "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location",
@@ -136,6 +130,16 @@
         "title": "ACC HTI Procedure"
       }
     ],
+    "Bundle": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle",
+        "title": "ACC HTI Referral Decline Bundle"
+      },
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle",
+        "title": "ACC HTI Report Bundle"
+      }
+    ],
     "ServiceRequest": [
       {
         "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest",
@@ -146,8 +150,8 @@
         "title": "ACC HTI ServiceRequest - Referral Decline"
       },
       {
-        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit",
-        "title": "ACC HTI ServiceRequest - Exit"
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-report",
+        "title": "ACC HTI ServiceRequest - Report"
       }
     ]
   },

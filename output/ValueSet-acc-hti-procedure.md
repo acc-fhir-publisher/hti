@@ -1,4 +1,4 @@
-# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# ACC HTI Procedure - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,15 +8,15 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiProcedureVS |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiProcedureVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
 
 | | | |
 | :--- | :--- | :--- |
-| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
+| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
 
  
 
@@ -53,12 +53,12 @@
   "resourceType" : "ValueSet",
   "id" : "acc-hti-procedure",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiProcedureVS",
   "title" : "ACC HTI Procedure",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -71,7 +71,7 @@
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
+  "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "compose" : {
     "include" : [{

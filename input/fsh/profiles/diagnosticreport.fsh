@@ -5,7 +5,7 @@ Title: "ACC HTI DiagnosticReport"
 Description: "Metadata and key content of the radiology report produced for the HTI procedure. The PDF report itself is out of scope."
 * insert Hti-Metadata
 * basedOn 1..1
-* basedOn only Reference(HtiServiceRequestExit)
+* basedOn only Reference(HtiServiceRequestReport)
 * code from $hti-report-type-vs (required)
 * code.coding 1..1
 * code.coding = $hti-report-type-cs#hti-report
@@ -23,4 +23,4 @@ Description: "Metadata and key content of the radiology report produced for the 
     $hti-report-findings named reportFindings 1..1 and
     $hti-report-comparison named reportComparison 0..1 and
     $hti-report-delay-reason named reportDelayReason 0..1
-* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.2 s4.3)."
+* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.3 s4.3)."

@@ -1,7 +1,7 @@
 ValueSet: AccHtiProcedureVS
 Id: acc-hti-procedure
 Title: "ACC HTI Procedure"
-Description: "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."
+Description: "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."
 * ^url = $hti-procedure-vs
 * insert Hti-Metadata
 * include codes from system $SCT where concept is-a #363679005 "Imaging (procedure)"
@@ -9,7 +9,7 @@ Description: "SNOMED CT procedure concepts allowed for HTI requested and deliver
 CodeSystem: AccHtiProcedureStatusReason
 Id: acc-hti-procedure-status-reason
 Title: "HTI Procedure Status Reason"
-Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2."
+Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2."
 * ^url = $hti-procedure-status-reason-cs
 * ^caseSensitive = true
 * insert Hti-Metadata

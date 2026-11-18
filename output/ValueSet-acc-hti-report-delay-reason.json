@@ -3,15 +3,15 @@
   "id" : "acc-hti-report-delay-reason",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-report-delay-reason</b></p><a name=\"acc-hti-report-delay-reason\"> </a><a name=\"hcacc-hti-report-delay-reason\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-acc-hti-report-delay-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.3.0</span></li></ul></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-report-delay-reason</b></p><a name=\"acc-hti-report-delay-reason\"> </a><a name=\"hcacc-hti-report-delay-reason\"> </a><ul><li>Include all codes defined in <a href=\"CodeSystem-acc-hti-report-delay-reason.html\"><code>http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-delay-reason</code></a><span title=\"Version is not explicitly stated, which means it is fixed to the version provided in this specification\"> version &#x1F4E6;0.4.0</span></li></ul></div>"
   },
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-delay-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiReportDelayReasonVS",
   "title" : "HTI Report Delay Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

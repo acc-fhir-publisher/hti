@@ -1,16 +1,16 @@
-# hl7.org.nz.fhir.ig.hti#0.3.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
+# hl7.org.nz.fhir.ig.hti#0.4.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
 
 ## Pages
 
 * [IG Home](index.md)
-* [Open Issues](open-issues.md)
-* [Profiles](profiles.md)
-* [Submission Types](usecases.md)
-* [Artifacts Summary](artifacts.md)
-* [Business Rules & Validation](business-rules.md)
-* [Terminology](terminology.md)
-* [Business-to-FHIR Mapping](mapping.md)
 * [Identifiers](identifiers.md)
+* [Open Issues](open-issues.md)
+* [Business Rules & Validation](business-rules.md)
+* [Business-to-FHIR Mapping](mapping.md)
+* [Profiles](profiles.md)
+* [Terminology](terminology.md)
+* [Artifacts Summary](artifacts.md)
+* [Submission Types](usecases.md)
 
 ## Resources
 
@@ -37,15 +37,15 @@
 ### Resource Profiles
 
 * [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md)
-* [ACC HTI Exit Bundle](StructureDefinition-acc-hti-exit-bundle.md)
 * [ACC HTI Facility](StructureDefinition-acc-hti-location.md)
 * [ACC HTI Supplier Organization](StructureDefinition-acc-hti-organization.md)
 * [ACC HTI Patient](StructureDefinition-acc-hti-patient.md)
 * [ACC HTI Practitioner](StructureDefinition-acc-hti-practitioner.md)
 * [ACC HTI Procedure](StructureDefinition-acc-hti-procedure.md)
 * [ACC HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.md)
+* [ACC HTI Report Bundle](StructureDefinition-acc-hti-report-bundle.md)
 * [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md)
-* [ACC HTI ServiceRequest - Exit](StructureDefinition-acc-hti-servicerequest-exit.md)
+* [ACC HTI ServiceRequest - Report](StructureDefinition-acc-hti-servicerequest-report.md)
 * [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md)
 
 ### Extensions
@@ -74,7 +74,7 @@
 
 ### Examples
 
-* [hti-exit-completed (Bundle)](Bundle-hti-exit-completed.md)
-* [hti-exit-not-done (Bundle)](Bundle-hti-exit-not-done.md)
-* [hti-exit-stopped (Bundle)](Bundle-hti-exit-stopped.md)
 * [hti-referral-decline (Bundle)](Bundle-hti-referral-decline.md)
+* [hti-report-completed (Bundle)](Bundle-hti-report-completed.md)
+* [hti-report-not-done (Bundle)](Bundle-hti-report-not-done.md)
+* [hti-report-stopped (Bundle)](Bundle-hti-report-stopped.md)

@@ -2,7 +2,7 @@ Profile: HtiServiceRequest
 Parent: ServiceRequest
 Id: acc-hti-servicerequest
 Title: "ACC HTI ServiceRequest (base)"
-Description: "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Exit and Referral Decline profiles."
+Description: "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Report and Referral Decline profiles."
 * insert Hti-Metadata
 * identifier 1..*
 * identifier ^slicing.discriminator.type = #value
@@ -38,11 +38,11 @@ Description: "Referral decision date must not be before referral received date."
 Expression: "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date').value >= extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date').value"
 Severity: #error
 
-Profile: HtiServiceRequestExit
+Profile: HtiServiceRequestReport
 Parent: HtiServiceRequest
-Id: acc-hti-servicerequest-exit
-Title: "ACC HTI ServiceRequest - Exit"
-Description: "The accepted HTI referral, as submitted in an HTI Exit bundle."
+Id: acc-hti-servicerequest-report
+Title: "ACC HTI ServiceRequest - Report"
+Description: "The accepted HTI referral, as submitted in an HTI Report bundle."
 * insert Hti-Metadata
 * status ^short = "Required by FHIR; not used by ACC. Typically active."
 
