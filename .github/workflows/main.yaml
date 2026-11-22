@@ -37,7 +37,7 @@ jobs:
           echo '{
             "name": "hti",
             "version": "0.1.0",
-            "repository":"https://github.com/integration-services-accnz/hti",
+            "repository":"https://github.com/integration-services-accnz/hti-fhir-ig",
             "canonical": "http://hl7.org.nz/fhir/hti",
             "url": "http://hl7.org.nz/fhir/hti",
             "title": "New Zealand ACC HTI Implementation Guide",
