@@ -19,24 +19,24 @@ jobs:
           creds: ${{secrets['AZURE_CREDENTIALS_NONPROD']}}
 
       - name: Fetch SSH key from Key Vault
-        shell: bash          # explicit shell turns on -e and pipefail
+        shell: bash
         run: |
-          set -euxo pipefail
           install -m 600 -D /dev/null ~/.ssh/hti_ssh_private_key
           az keyvault secret show \
             --vault-name "SYD-PDD-KVT-INT-NONPROD" \
             --name "hti-fhir-ig-ssh-private-key-base64" \
             --query value -o tsv | base64 -d > ~/.ssh/hti_ssh_private_key
           ssh-keygen -y -f ~/.ssh/hti_ssh_private_key > /dev/null && echo "key OK"
-          ssh-keyscan -v -T 10 github.com >> ~/.ssh/known_hosts
 
       - name: Push to acc-fhir-publisher
+        shell: bash
         env:
-          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new
         run: |
           git remote set-url origin git@github.com:acc-fhir-publisher/hti.git
-          git push -u origin "HEAD:refs/heads/${{ github.ref_name }}"
+          git push -u origin "${{ github.ref_name }}"
 
       - name: Remove key
         if: always()
+        shell: bash
         run: rm -f ~/.ssh/hti_ssh_private_key
