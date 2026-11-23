@@ -31,9 +31,9 @@ jobs:
       - name: Push to acc-fhir-publisher
         shell: bash
         env:
-          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20
         run: |
-          git remote set-url origin git@github.com:acc-fhir-publisher/hti.git
+          git remote set-url origin ssh://git@ssh.github.com:443/acc-fhir-publisher/hti.git
           git push -u origin "${{ github.ref_name }}"
 
       - name: Remove key
