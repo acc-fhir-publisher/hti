@@ -19,13 +19,16 @@ jobs:
           creds: ${{secrets['AZURE_CREDENTIALS_NONPROD']}}
 
       - name: Fetch SSH key from Key Vault
+        shell: bash          # explicit shell turns on -e and pipefail
         run: |
+          set -euxo pipefail
           install -m 600 -D /dev/null ~/.ssh/hti_ssh_private_key
           az keyvault secret show \
             --vault-name "SYD-PDD-KVT-INT-NONPROD" \
             --name "hti-fhir-ig-ssh-private-key-base64" \
             --query value -o tsv | base64 -d > ~/.ssh/hti_ssh_private_key
-          ssh-keyscan github.com >> ~/.ssh/known_hosts
+          ssh-keygen -y -f ~/.ssh/hti_ssh_private_key > /dev/null && echo "key OK"
+          ssh-keyscan -v -T 10 github.com >> ~/.ssh/known_hosts
 
       - name: Push to acc-fhir-publisher
         env:
