@@ -24,11 +24,11 @@ Alias: $hti-practitioner = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-pr
 Alias: $hti-organization = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization
 Alias: $hti-location = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location
 Alias: $hti-servicerequest = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest
-Alias: $hti-servicerequest-exit = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit
+Alias: $hti-servicerequest-report = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-report
 Alias: $hti-servicerequest-decline = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline
 Alias: $hti-procedure = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-procedure
 Alias: $hti-diagnosticreport = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport
-Alias: $hti-exit-bundle = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle
+Alias: $hti-report-bundle = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle
 Alias: $hti-referral-decline-bundle = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle
 
 // extensions

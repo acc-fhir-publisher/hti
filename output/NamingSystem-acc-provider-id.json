@@ -3,7 +3,7 @@
   "id" : "acc-provider-id",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: NamingSystem acc-provider-id</b></p><a name=\"acc-provider-id\"> </a><a name=\"hcacc-provider-id\"> </a><h3>Summary</h3><table class=\"grid\"><tr><td>Defining URL</td><td>http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</td></tr><tr><td>Version</td><td>0.3.0</td></tr><tr><td>Name</td><td>AccProviderId</td></tr><tr><td>Status</td><td>draft</td></tr><tr><td>Definition</td><td><div><p>ACC-assigned identifier for a registered provider (practitioner).</p>\n</div></td></tr><tr><td>Publisher</td><td>Accident Compensation Corporation</td></tr></table><h3>Identifiers</h3><table class=\"grid\"><tr><td><b>Type</b></td><td><b>Value</b></td><td><b>Preferred</b></td></tr><tr><td>URI</td><td>http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</td><td>true</td></tr></table></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: NamingSystem acc-provider-id</b></p><a name=\"acc-provider-id\"> </a><a name=\"hcacc-provider-id\"> </a><h3>Summary</h3><table class=\"grid\"><tr><td>Defining URL</td><td>http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</td></tr><tr><td>Version</td><td>0.4.0</td></tr><tr><td>Name</td><td>AccProviderId</td></tr><tr><td>Status</td><td>draft</td></tr><tr><td>Definition</td><td><div><p>ACC-assigned identifier for a registered provider (practitioner).</p>\n</div></td></tr><tr><td>Publisher</td><td>Accident Compensation Corporation</td></tr></table><h3>Identifiers</h3><table class=\"grid\"><tr><td><b>Type</b></td><td><b>Value</b></td><td><b>Preferred</b></td></tr><tr><td>URI</td><td>http://hl7.org.nz/fhir/NamingSystem/acc-provider-id</td><td>true</td></tr></table></div>"
   },
   "extension" : [{
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url",
@@ -11,12 +11,12 @@
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-    "valueString" : "0.3.0"
+    "valueString" : "0.4.0"
   }],
   "name" : "AccProviderId",
   "status" : "draft",
   "kind" : "identifier",
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -31,7 +31,7 @@
   }],
   "responsible" : "ACC New Zealand",
   "description" : "ACC-assigned identifier for a registered provider (practitioner).",
-  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.2 leaves identifier systems to the IG).",
+  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG).",
   "uniqueId" : [{
     "type" : "uri",
     "value" : "http://hl7.org.nz/fhir/NamingSystem/acc-provider-id",

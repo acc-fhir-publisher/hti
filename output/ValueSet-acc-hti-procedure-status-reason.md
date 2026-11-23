@@ -1,4 +1,4 @@
-# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# HTI Procedure Status Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiProcedureStatusReasonVS |
+| *Official URL*:http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiProcedureStatusReasonVS |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -47,12 +47,12 @@ All HTI procedure status reasons. Allowed codes per Procedure.status are constra
   "resourceType" : "ValueSet",
   "id" : "acc-hti-procedure-status-reason",
   "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiProcedureStatusReasonVS",
   "title" : "HTI Procedure Status Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

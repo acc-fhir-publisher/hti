@@ -1,6 +1,6 @@
-Issues identified while aligning the guide with *SC HTI - FHIR Alignment and Profiling* **v0.2 (11 Nov 2026)**, the source for this guide. Earlier requirements workbooks (*Detailed Requirements v280926*, *Data Points v041126*) are background only and are not tracked here.
+Issues identified while aligning the guide with *SC HTI - FHIR Alignment and Profiling* **v0.3 (18 Nov 2026)**, the source for this guide. Earlier requirements workbooks (*Detailed Requirements v280926*, *Data Points v041126*) are background only and are not tracked here.
 
-### FHIR Alignment document (v0.2)
+### FHIR Alignment document (v0.3)
 
 | # | Issue | IG interim position |
 |---|---|---|
@@ -9,7 +9,7 @@ Issues identified while aligning the guide with *SC HTI - FHIR Alignment and Pro
 | 3 | Procedure value set should use "the latest New Zealand Edition of SNOMED CT", but the IG build validates against the International edition, and the NZ edition URI/version is not stated. | Filter on 363679005, edition not pinned |
 | 4 | HPI identifiers: s3.5 proposes making them mandatory, but the resource tables only require ACC Vendor/Provider/Facility IDs. | Both ACC and HPI mandatory (s3.5) |
 | 5 | Procedure.performer has no rule, but the bundle diagrams show 3 practitioners (2 when not-done). | Not enforced; Practitioner 1..* per bundle table |
-| 6 | ServiceRequest.status: "likely" `active` (Exit) / `completed` (Decline), not used by ACC. | Not fixed; any valid status accepted |
+| 6 | ServiceRequest.status: "likely" `active` (Report) / `completed` (Decline), not used by ACC. | Not fixed; any valid status accepted |
 | 7 | Bundle type, submission semantics and the amendment/correction marker (s2.2.1; mocks show "Initial Submission or Correction"). | `collection`; API design TBD |
 | 8 | Report Findings as an extension vs Observation/presentedForm. | Extension per doc |
 

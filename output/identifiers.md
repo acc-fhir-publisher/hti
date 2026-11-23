@@ -1,11 +1,11 @@
-# Identifiers - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# Identifiers - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * **Identifiers**
 
 ## Identifiers
 
-Identifier systems used in this guide. FHIR Alignment v0.2 leaves identifier systems to this IG; the ACC operational identifier systems are defined here as NamingSystem resources.
+Identifier systems used in this guide. FHIR Alignment v0.3 leaves identifier systems to this IG; the ACC operational identifier systems are defined here as NamingSystem resources.
 
 | | | | |
 | :--- | :--- | :--- | :--- |

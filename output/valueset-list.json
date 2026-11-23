@@ -1,7 +1,7 @@
 {
   "codeSystems" : [{
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-not-done-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiNotDoneReasonVS",
     "title" : "HTI Not-Done Reason",
@@ -10,16 +10,16 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiProcedureVS",
     "title" : "ACC HTI Procedure",
-    "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
+    "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
     "systems" : ["http://snomed.info/sct"]
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiProcedureStatusVS",
     "title" : "HTI Procedure Status",
@@ -28,7 +28,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiProcedureStatusReasonVS",
     "title" : "HTI Procedure Status Reason",
@@ -37,7 +37,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-referral-decline-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReferralDeclineReasonVS",
     "title" : "HTI Referral Decline Reason",
@@ -46,7 +46,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-delay-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReportDelayReasonVS",
     "title" : "HTI Report Delay Reason",
@@ -55,7 +55,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-report-type",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiReportTypeVS",
     "title" : "HTI Report Type",
@@ -64,7 +64,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-service-variance-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiServiceVarianceReasonVS",
     "title" : "HTI Service Variance Reason",
@@ -73,7 +73,7 @@
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-stopped-reason",
-    "version" : "0.3.0",
+    "version" : "0.4.0",
     "status" : "draft",
     "name" : "AccHtiStoppedReasonVS",
     "title" : "HTI Stopped Reason",

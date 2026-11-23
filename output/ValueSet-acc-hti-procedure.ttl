@@ -13,12 +13,12 @@
      fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ValueSet acc-hti-procedure</b></p><a name=\"acc-hti-procedure\"> </a><a name=\"hcacc-hti-procedure\"> </a><ul><li>Include codes from<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Version is not explicitly stated. No matching Code System found\"> version Not Stated (use latest from terminology server)</span> where concept  is-a 363679005 (Imaging)</li></ul></div>"
   ] ;
   fhir:ValueSet.url [ fhir:value "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure"] ;
-  fhir:ValueSet.version [ fhir:value "0.3.0"] ;
+  fhir:ValueSet.version [ fhir:value "0.4.0"] ;
   fhir:ValueSet.name [ fhir:value "AccHtiProcedureVS"] ;
   fhir:ValueSet.title [ fhir:value "ACC HTI Procedure"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-11-11"^^xsd:date] ;
+  fhir:ValueSet.date [ fhir:value "2026-11-18"^^xsd:date] ;
   fhir:ValueSet.publisher [ fhir:value "Accident Compensation Corporation"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;
@@ -33,7 +33,7 @@
        fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
      ]
   ] ;
-  fhir:ValueSet.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."] ;
+  fhir:ValueSet.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."] ;
   fhir:ValueSet.copyright [ fhir:value "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."] ;
   fhir:ValueSet.compose [
      fhir:ValueSet.compose.include [

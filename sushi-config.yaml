@@ -2,9 +2,9 @@ id: hl7.org.nz.fhir.ig.hti
 canonical: http://hl7.org.nz/fhir
 name: HTI
 title: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
-description: FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline).
+description: FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).
 status: draft # draft | active | retired | unknown
-version: 0.3.0
+version: 0.4.0
 fhirVersion: 4.0.1
 copyrightYear: 2026+
 license: CC0-1.0

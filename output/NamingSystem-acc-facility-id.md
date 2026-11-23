@@ -1,4 +1,4 @@
-# ACC Facility ID - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# ACC Facility ID - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/NamingSystem/acc-facility-id | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccFacilityId |
+| *Official URL*:http://hl7.org.nz/fhir/NamingSystem/acc-facility-id | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccFacilityId |
 
  
 ACC-assigned identifier for a supplier facility (location). 
@@ -28,12 +28,12 @@ ACC-assigned identifier for a supplier facility (location).
   },
   {
     "url" : "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.version",
-    "valueString" : "0.3.0"
+    "valueString" : "0.4.0"
   }],
   "name" : "AccFacilityId",
   "status" : "draft",
   "kind" : "identifier",
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -48,7 +48,7 @@ ACC-assigned identifier for a supplier facility (location).
   }],
   "responsible" : "ACC New Zealand",
   "description" : "ACC-assigned identifier for a supplier facility (location).",
-  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.2 leaves identifier systems to the IG).",
+  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG).",
   "uniqueId" : [{
     "type" : "uri",
     "value" : "http://hl7.org.nz/fhir/NamingSystem/acc-facility-id",

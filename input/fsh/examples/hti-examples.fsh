@@ -6,6 +6,9 @@ Usage: #inline
 * identifier[NHI].value = "ZZZ0016"
 * identifier[NHI].use = #official
 * birthDate = "1980-05-12"
+* name.use = #official
+* name.family = "Example"
+* name.given = "Alex"
 
 Instance: hti-supplier-1
 InstanceOf: HtiOrganization
@@ -62,16 +65,16 @@ RuleSet: HtiCommonEntries
 * insert HtiEntry(location, Location, hti-facility-1)
 * insert HtiEntry(practitioner, Practitioner, hti-referrer-1)
 
-// ---------- Exit: completed, with variance ----------
-Instance: hti-sr-exit-1
-InstanceOf: HtiServiceRequestExit
+// ---------- Report: completed, with variance ----------
+Instance: hti-sr-report-1
+InstanceOf: HtiServiceRequestReport
 Usage: #inline
 * insert HtiSR(#active, 2026-09-02)
 
 Instance: hti-proc-completed-1
 InstanceOf: HtiProcedure
 Usage: #inline
-* basedOn = Reference(ServiceRequest/hti-sr-exit-1)
+* basedOn = Reference(ServiceRequest/hti-sr-report-1)
 * identifier[accessionNumber].value = "ACC-EXIM-20260910-0042"
 * status = #completed
 * code = $SCT#90523008 "CT of lumbar spine with contrast"
@@ -83,7 +86,7 @@ Usage: #inline
 Instance: hti-report-1
 InstanceOf: HtiDiagnosticReport
 Usage: #inline
-* basedOn = Reference(ServiceRequest/hti-sr-exit-1)
+* basedOn = Reference(ServiceRequest/hti-sr-report-1)
 * status = #final
 * code = $hti-report-type-cs#hti-report
 * subject = Reference(Patient/hti-patient-1)
@@ -94,23 +97,23 @@ Usage: #inline
 * extension[reportFindings].valueString = "Posterior disc protrusion at L4/5 contacting the descending left L5 nerve root. No fracture. Vertebral body heights maintained."
 * extension[reportComparison].valueString = "No prior imaging available for comparison."
 
-Instance: hti-exit-completed
-InstanceOf: HtiExitBundle
+Instance: hti-report-completed
+InstanceOf: HtiReportBundle
 Usage: #example
-Description: "HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present."
+Description: "HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present."
 * type = #collection
-* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-exit-1)
+* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-report-1)
 * insert HtiEntry(procedure, Procedure, hti-proc-completed-1)
 * insert HtiEntry(diagnosticReport, DiagnosticReport, hti-report-1)
 * insert HtiCommonEntries
 * insert HtiEntry(practitioner, Practitioner, hti-radiologist-1)
 * insert HtiEntry(practitioner, Practitioner, hti-report-provider-1)
 
-// ---------- Exit: stopped (claustrophobia), report still produced ----------
+// ---------- Report: stopped (claustrophobia), report still produced ----------
 Instance: hti-proc-stopped-1
 InstanceOf: HtiProcedure
 Usage: #inline
-* basedOn = Reference(ServiceRequest/hti-sr-exit-1)
+* basedOn = Reference(ServiceRequest/hti-sr-report-1)
 * status = #stopped
 * statusReason = $hti-procedure-status-reason-cs#claustrophobia
 * code = $SCT#41333006 "MRI of lumbar spine with contrast"
@@ -121,7 +124,7 @@ Usage: #inline
 Instance: hti-report-stopped-1
 InstanceOf: HtiDiagnosticReport
 Usage: #inline
-* basedOn = Reference(ServiceRequest/hti-sr-exit-1)
+* basedOn = Reference(ServiceRequest/hti-sr-report-1)
 * status = #final
 * code = $hti-report-type-cs#hti-report
 * subject = Reference(Patient/hti-patient-1)
@@ -131,35 +134,35 @@ Usage: #inline
 * extension[imagingTechnique].valueString = "MRI lumbar spine commenced; stopped after localiser sequences (client claustrophobic)."
 * extension[reportFindings].valueString = "Localiser images only. No diagnostic assessment possible."
 
-Instance: hti-exit-stopped
-InstanceOf: HtiExitBundle
+Instance: hti-report-stopped
+InstanceOf: HtiReportBundle
 Usage: #example
-Description: "HTI Exit - procedure stopped (claustrophobia); a report is still produced."
+Description: "HTI Report - procedure stopped (claustrophobia); a report is still produced."
 * type = #collection
-* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-exit-1)
+* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-report-1)
 * insert HtiEntry(procedure, Procedure, hti-proc-stopped-1)
 * insert HtiEntry(diagnosticReport, DiagnosticReport, hti-report-stopped-1)
 * insert HtiCommonEntries
 * insert HtiEntry(practitioner, Practitioner, hti-radiologist-1)
 * insert HtiEntry(practitioner, Practitioner, hti-report-provider-1)
 
-// ---------- Exit: not done (did not attend), no report ----------
+// ---------- Report: not done (did not attend), no report ----------
 Instance: hti-proc-not-done-1
 InstanceOf: HtiProcedure
 Usage: #inline
-* basedOn = Reference(ServiceRequest/hti-sr-exit-1)
+* basedOn = Reference(ServiceRequest/hti-sr-report-1)
 * status = #not-done
 * statusReason = $hti-procedure-status-reason-cs#client-did-not-attend
 * code = $SCT#41333006 "MRI of lumbar spine with contrast"
 * subject = Reference(Patient/hti-patient-1)
 * performedDateTime = "2026-09-10"
 
-Instance: hti-exit-not-done
-InstanceOf: HtiExitBundle
+Instance: hti-report-not-done
+InstanceOf: HtiReportBundle
 Usage: #example
-Description: "HTI Exit - client did not attend; no DiagnosticReport."
+Description: "HTI Report - client did not attend; no DiagnosticReport."
 * type = #collection
-* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-exit-1)
+* insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-report-1)
 * insert HtiEntry(procedure, Procedure, hti-proc-not-done-1)
 * insert HtiCommonEntries
 

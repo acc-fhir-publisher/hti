@@ -18,6 +18,8 @@ package-lock.json
 .vscode/settings.json
 /htiTemplate/**/*.index.db
 /htiTemplate/**/*.index.json
+/acc-fhir-ig-authoring
+*.docx
 
 # local corporate CAs for docker builds
 certs/*.crt

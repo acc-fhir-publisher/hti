@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
+    <title>Artifacts Summary - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.4.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Artifacts Summary</h2>
   
   
@@ -179,15 +179,6 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-acc-hti-exit-bundle.html"
-                  title="StructureDefinition/acc-hti-exit-bundle">ACC HTI Exit Bundle</a>
-            </td>
-            <td>
-<p>Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="StructureDefinition-acc-hti-location.html"
                   title="StructureDefinition/acc-hti-location">ACC HTI Facility</a>
             </td>
@@ -233,20 +224,20 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-acc-hti-servicerequest.html"
-                  title="StructureDefinition/acc-hti-servicerequest">ACC HTI ServiceRequest (base)</a>
+               <a href="StructureDefinition-acc-hti-report-bundle.html"
+                  title="StructureDefinition/acc-hti-report-bundle">ACC HTI Report Bundle</a>
             </td>
             <td>
-<p>Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Exit and Referral Decline profiles.</p>
+<p>Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-acc-hti-servicerequest-exit.html"
-                  title="StructureDefinition/acc-hti-servicerequest-exit">ACC HTI ServiceRequest - Exit</a>
+               <a href="StructureDefinition-acc-hti-servicerequest.html"
+                  title="StructureDefinition/acc-hti-servicerequest">ACC HTI ServiceRequest (base)</a>
             </td>
             <td>
-<p>The accepted HTI referral, as submitted in an HTI Exit bundle.</p>
+<p>Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Report and Referral Decline profiles.</p>
 </td>
          </tr>
          <tr>
@@ -256,6 +247,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>An HTI referral declined by the supplier, with the decline reason.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-acc-hti-servicerequest-report.html"
+                  title="StructureDefinition/acc-hti-servicerequest-report">ACC HTI ServiceRequest - Report</a>
+            </td>
+            <td>
+<p>The accepted HTI referral, as submitted in an HTI Report bundle.</p>
 </td>
          </tr>
          <tr>
@@ -281,7 +281,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-adverse-event-type">Adverse Event Type</a>
             </td>
             <td>
-<p>Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2).</p>
+<p>Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).</p>
 </td>
          </tr>
          <tr>
@@ -393,7 +393,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005</td>
       <td>Imaging (procedure)</td>
-      <td>(FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).</td>
+      <td>(FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).</td>
     </tr>
   </tbody>
 </table>
@@ -485,7 +485,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="CodeSystem/acc-hti-procedure-status-reason">HTI Procedure Status Reason</a>
             </td>
             <td>
-<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2.</p>
+<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.</p>
 </td>
          </tr>
          <tr>
@@ -569,35 +569,37 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="Bundle-hti-exit-completed.html" title="Bundle/hti-exit-completed">hti-exit-completed</a>
-            </td>
-            <td>
-<p>HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Bundle-hti-exit-not-done.html" title="Bundle/hti-exit-not-done">hti-exit-not-done</a>
-            </td>
-            <td>
-<p>HTI Exit - client did not attend; no DiagnosticReport.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
-               <a href="Bundle-hti-exit-stopped.html" title="Bundle/hti-exit-stopped">hti-exit-stopped</a>
-            </td>
-            <td>
-<p>HTI Exit - procedure stopped (claustrophobia); a report is still produced.</p>
-</td>
-         </tr>
-         <tr>
-            <td style="column-width:30%">
                <a href="Bundle-hti-referral-decline.html"
                   title="Bundle/hti-referral-decline">hti-referral-decline</a>
             </td>
             <td>
 <p>HTI Referral Decline - client could not be contacted.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-report-completed.html"
+                  title="Bundle/hti-report-completed">hti-report-completed</a>
+            </td>
+            <td>
+<p>HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-report-not-done.html"
+                  title="Bundle/hti-report-not-done">hti-report-not-done</a>
+            </td>
+            <td>
+<p>HTI Report - client did not attend; no DiagnosticReport.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-hti-report-stopped.html" title="Bundle/hti-report-stopped">hti-report-stopped</a>
+            </td>
+            <td>
+<p>HTI Report - procedure stopped (claustrophobia); a report is still produced.</p>
 </td>
          </tr>
       </tbody>
@@ -620,7 +622,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 18, 2026 01:01+0000">2026-11-18</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

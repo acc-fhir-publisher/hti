@@ -1,4 +1,4 @@
-# HTI Referral Decline Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# HTI Referral Decline Reason - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,8 +8,8 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:AccHtiReferralDeclineReason |
+| *Official URL*:http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:AccHtiReferralDeclineReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
@@ -28,12 +28,12 @@ Coded reasons an HTI supplier declined a referral.
   "resourceType" : "CodeSystem",
   "id" : "acc-hti-referral-decline-reason",
   "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "AccHtiReferralDeclineReason",
   "title" : "HTI Referral Decline Reason",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",

@@ -5,7 +5,7 @@ Title: "ACC HTI Procedure"
 Description: "The imaging procedure delivered, attempted (stopped) or planned but not done, as part of the HTI pathway."
 * insert Hti-Metadata
 * basedOn 1..1
-* basedOn only Reference(HtiServiceRequestExit)
+* basedOn only Reference(HtiServiceRequestReport)
 * identifier ^slicing.discriminator.type = #pattern
 * identifier ^slicing.discriminator.path = "type"
 * identifier ^slicing.rules = #open

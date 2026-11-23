@@ -1,4 +1,4 @@
-# ACC HTI ServiceRequest (base) - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# ACC HTI ServiceRequest (base) - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * [**Artifacts Summary**](artifacts.md)
@@ -8,16 +8,16 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HtiServiceRequest |
+| *Official URL*:http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HtiServiceRequest |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Exit and Referral Decline profiles. 
+Common constraints for the HTI referral received by the supplier and the supplier’s interpretation of it. Specialised by the Report and Referral Decline profiles. 
 
 **Usages:**
 
-* Derived from this Profile: [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md) and [ACC HTI ServiceRequest - Exit](StructureDefinition-acc-hti-servicerequest-exit.md)
+* Derived from this Profile: [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md) and [ACC HTI ServiceRequest - Report](StructureDefinition-acc-hti-servicerequest-report.md)
 
 You can also check for [usages in the FHIR IG Statistics](https://packages2.fhir.org/xig/resource/hl7.org.nz.fhir.ig.hti|current/StructureDefinition/StructureDefinition-acc-hti-servicerequest.json)
 
@@ -38,12 +38,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
   "resourceType" : "StructureDefinition",
   "id" : "acc-hti-servicerequest",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HtiServiceRequest",
   "title" : "ACC HTI ServiceRequest (base)",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-11-11",
+  "date" : "2026-11-18",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -56,7 +56,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Exit and Referral Decline profiles.",
+  "description" : "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Report and Referral Decline profiles.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{

@@ -3,7 +3,7 @@
 <html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
   <head>
     <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
-    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0</title>
+    <title>Open Issues - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
     <meta name="author" content="http://hl7.org/fhir"/>
@@ -59,7 +59,7 @@
         <div id="ig-status">
           <p><span style="font-size:12pt;font-weight:bold">New Zealand ACC High Tech Imaging (HTI) Implementation Guide</span>
             <br/>
-            <span style="display:inline-block;">0.3.0 - ci-build
+            <span style="display:inline-block;">0.4.0 - ci-build
 
 
             </span>
@@ -127,7 +127,7 @@ h5:before{color:silver;counter-increment:detail;content:var(--heading-prefix) ".
 h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefix) "." counter(sub-section) "." counter(composite) "." counter(detail) "." counter(more-detail)" ";}
 </style>
 <div class="col-12">
-  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.3.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+  <!--ReleaseHeader--><p id="publish-box">New Zealand ACC High Tech Imaging (HTI) Implementation Guide - Local Development build (v0.4.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://hl7.org.nz/fhir/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
   <h2>Open Issues</h2>
   
 
@@ -145,15 +145,15 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#fhir-alignment-document-v02" id="markdown-toc-fhir-alignment-document-v02">FHIR Alignment document (v0.2)</a></li>
+  <li><a href="#fhir-alignment-document-v03" id="markdown-toc-fhir-alignment-document-v03">FHIR Alignment document (v0.3)</a></li>
   <li><a href="#htis-to-snomed-mapping-workbook" id="markdown-toc-htis-to-snomed-mapping-workbook">HTIS-to-SNOMED mapping workbook</a></li>
   <li><a href="#mapped-concepts-not-found-in-snomed-ct-international-20250201" id="markdown-toc-mapped-concepts-not-found-in-snomed-ct-international-20250201">Mapped concepts not found in SNOMED CT International 20250201</a></li>
 </ul>
 
 </div>
-<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.2 (11 Nov 2026)</strong>, the source for this guide. Earlier requirements workbooks (<em>Detailed Requirements v280926</em>, <em>Data Points v041126</em>) are background only and are not tracked here.</p>
+<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.3 (18 Nov 2026)</strong>, the source for this guide. Earlier requirements workbooks (<em>Detailed Requirements v280926</em>, <em>Data Points v041126</em>) are background only and are not tracked here.</p>
 
-<h3 id="fhir-alignment-document-v02">FHIR Alignment document (v0.2)</h3>
+<h3 id="fhir-alignment-document-v03">FHIR Alignment document (v0.3)</h3>
 
 <table>
   <thead>
@@ -191,7 +191,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     </tr>
     <tr>
       <td>6</td>
-      <td>ServiceRequest.status: “likely” <code class="language-plaintext highlighter-rouge">active</code> (Exit) / <code class="language-plaintext highlighter-rouge">completed</code> (Decline), not used by ACC.</td>
+      <td>ServiceRequest.status: “likely” <code class="language-plaintext highlighter-rouge">active</code> (Report) / <code class="language-plaintext highlighter-rouge">completed</code> (Decline), not used by ACC.</td>
       <td>Not fixed; any valid status accepted</td>
     </tr>
     <tr>
@@ -464,7 +464,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.3.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 11, 2026 02:05+0000">2026-11-11</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 18, 2026 01:01+0000">2026-11-18</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -1,4 +1,4 @@
-# IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.3.0
+# IG Home - New Zealand ACC High Tech Imaging (HTI) Implementation Guide v0.4.0
 
 * [**Table of Contents**](toc.md)
 * **IG Home**
@@ -7,20 +7,21 @@
 
 | | |
 | :--- | :--- |
-| *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.3.0 |
-| Draft as of 2026-11-11 | *Computable Name*:HTI |
+| *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.4.0 |
+| Draft as of 2026-11-18 | *Computable Name*:HTI |
 
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
-It implements **SC HTI - FHIR Alignment and Profiling** **v0.2 (11 Nov 2026)**, which is the primary source for this guide. Earlier requirements workbooks are background only.
+It implements **SC HTI - FHIR Alignment and Profiling** **v0.3 (18 Nov 2026)**, which is the primary source for this guide. Earlier requirements workbooks are background only.
 
-> **Status: DRAFT (0.3.0).** Several design points are still open - see [Open Issues](open-issues.md).
+> **Status: DRAFT (0.4.0).** Several design points are still open - see [Open Issues](open-issues.md).
 
 ### Scope
 
-* HTI Exit and HTI Referral Decline submission bundles
+* HTI Report and HTI Referral Decline submission bundles
 * Resource profiles, extensions, value sets and validation rules
 * NZ base (NzPatient/NzPractitioner/NzOrganization/NzLocation) with NHI/HPI identifiers, plus mandatory ACC identifiers
+* Patient first name and last name for Inbound Docs API mapping
 
 ### Out of scope
 
@@ -33,10 +34,15 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 | [ServiceRequest](StructureDefinition-acc-hti-servicerequest.md) | Referral received and requested imaging procedure |
 | [Procedure](StructureDefinition-acc-hti-procedure.md) | Imaging procedure delivered, stopped or not done |
 | [DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md) | Radiology report metadata/content |
-| [Patient](StructureDefinition-acc-hti-patient.md) | Client (DOB mandatory, NHI optional) |
+| [Patient](StructureDefinition-acc-hti-patient.md) | Client (first name, last name and DOB mandatory; NHI optional) |
 | [Organization](StructureDefinition-acc-hti-organization.md) | HTI supplier |
 | [Practitioner](StructureDefinition-acc-hti-practitioner.md) | Referrer, radiologist, report provider |
 | [Location](StructureDefinition-acc-hti-location.md) | Facility |
+
+### Changes in 0.4.0 (FHIR Alignment v0.3)
+
+* Renamed the HTI Exit submission/profile to HTI Report.
+* Patient now requires an official name with given and family names for Inbound Docs API mapping.
 
 ### Changes in 0.3.0 (FHIR Alignment v0.2)
 
@@ -50,7 +56,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 * Removed the free-text extensions **Referral Decline Reason - Other** and **Service Not Completed Reason - Other** and their invariants (not in the document).
 * Removed the rule requiring a radiologist unless not-done (not in the document).
 * ACC Vendor/Provider/Facility identifier systems defined as NamingSystem resources (no longer placeholders).
-* ServiceRequest.status is no longer fixed (document: required by FHIR, not used by ACC; typically `active` for Exit, `completed` for Decline).
+* ServiceRequest.status is no longer fixed (document: required by FHIR, not used by ACC; typically `active` for Report, `completed` for Decline).
 
 ### Changes in 0.2.0
 
@@ -69,11 +75,11 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
   "resourceType" : "ImplementationGuide",
   "id" : "hl7.org.nz.fhir.ig.hti",
   "url" : "http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti",
-  "version" : "0.3.0",
+  "version" : "0.4.0",
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-11T02:05:52+00:00",
+  "date" : "2026-11-18T01:01:03+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -86,7 +92,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline).",
+  "description" : "FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).",
   "packageId" : "hl7.org.nz.fhir.ig.hti",
   "license" : "CC0-1.0",
   "fhirVersion" : ["4.0.1"],
@@ -508,22 +514,6 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-acc-hti-exit-bundle.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/acc-hti-exit-bundle"
-      },
-      "name" : "ACC HTI Exit Bundle",
-      "description" : "Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "StructureDefinition-acc-hti-location.html"
       }],
       "reference" : {
@@ -594,7 +584,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "ValueSet/acc-hti-procedure"
       },
       "name" : "ACC HTI Procedure",
-      "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
+      "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
       "exampleBoolean" : false
     },
     {
@@ -620,13 +610,13 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-acc-hti-servicerequest.html"
+        "valueUri" : "StructureDefinition-acc-hti-report-bundle.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/acc-hti-servicerequest"
+        "reference" : "StructureDefinition/acc-hti-report-bundle"
       },
-      "name" : "ACC HTI ServiceRequest (base)",
-      "description" : "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Exit and Referral Decline profiles.",
+      "name" : "ACC HTI Report Bundle",
+      "description" : "Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle.",
       "exampleBoolean" : false
     },
     {
@@ -636,13 +626,13 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-acc-hti-servicerequest-exit.html"
+        "valueUri" : "StructureDefinition-acc-hti-servicerequest.html"
       }],
       "reference" : {
-        "reference" : "StructureDefinition/acc-hti-servicerequest-exit"
+        "reference" : "StructureDefinition/acc-hti-servicerequest"
       },
-      "name" : "ACC HTI ServiceRequest - Exit",
-      "description" : "The accepted HTI referral, as submitted in an HTI Exit bundle.",
+      "name" : "ACC HTI ServiceRequest (base)",
+      "description" : "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Report and Referral Decline profiles.",
       "exampleBoolean" : false
     },
     {
@@ -659,6 +649,22 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       "name" : "ACC HTI ServiceRequest - Referral Decline",
       "description" : "An HTI referral declined by the supplier, with the decline reason.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-acc-hti-servicerequest-report.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/acc-hti-servicerequest-report"
+      },
+      "name" : "ACC HTI ServiceRequest - Report",
+      "description" : "The accepted HTI referral, as submitted in an HTI Report bundle.",
       "exampleBoolean" : false
     },
     {
@@ -722,7 +728,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-adverse-event-type"
       },
       "name" : "Adverse Event Type",
-      "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2).",
+      "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).",
       "exampleBoolean" : false
     },
     {
@@ -818,7 +824,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "CodeSystem/acc-hti-procedure-status-reason"
       },
       "name" : "HTI Procedure Status Reason",
-      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2.",
+      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.",
       "exampleBoolean" : false
     },
     {
@@ -972,54 +978,6 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       {
         "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-hti-exit-completed.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/hti-exit-completed"
-      },
-      "name" : "hti-exit-completed",
-      "description" : "HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.",
-      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-hti-exit-not-done.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/hti-exit-not-done"
-      },
-      "name" : "hti-exit-not-done",
-      "description" : "HTI Exit - client did not attend; no DiagnosticReport.",
-      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Bundle-hti-exit-stopped.html"
-      }],
-      "reference" : {
-        "reference" : "Bundle/hti-exit-stopped"
-      },
-      "name" : "hti-exit-stopped",
-      "description" : "HTI Exit - procedure stopped (claustrophobia); a report is still produced.",
-      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Bundle"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
         "valueUri" : "Bundle-hti-referral-decline.html"
       }],
       "reference" : {
@@ -1028,6 +986,54 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       "name" : "hti-referral-decline",
       "description" : "HTI Referral Decline - client could not be contacted.",
       "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-hti-report-completed.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/hti-report-completed"
+      },
+      "name" : "hti-report-completed",
+      "description" : "HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present.",
+      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-hti-report-not-done.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/hti-report-not-done"
+      },
+      "name" : "hti-report-not-done",
+      "description" : "HTI Report - client did not attend; no DiagnosticReport.",
+      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "Bundle"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "Bundle-hti-report-stopped.html"
+      }],
+      "reference" : {
+        "reference" : "Bundle/hti-report-stopped"
+      },
+      "name" : "hti-report-stopped",
+      "description" : "HTI Report - procedure stopped (claustrophobia); a report is still produced.",
+      "exampleCanonical" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"
     },
     {
       "extension" : [{

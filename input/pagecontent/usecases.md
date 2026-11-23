@@ -1,11 +1,11 @@
 An HTI pathway instance = one requested procedure, one delivered procedure outcome and (where applicable) one report.
 
-### HTI Exit - [profile](StructureDefinition-acc-hti-exit-bundle.html)
+### HTI Report - [profile](StructureDefinition-acc-hti-report-bundle.html)
 Submitted when supplier involvement has concluded. Amendments/corrections reuse the same bundle.
 
 | Resource | Card. |
 |---|---|
-| ServiceRequest (Exit) | 1..1 |
+| ServiceRequest (Report) | 1..1 |
 | Procedure | 1..1 |
 | DiagnosticReport | 0..1 (absent iff Procedure.status = not-done) |
 | Patient | 1..1 |
@@ -13,7 +13,7 @@ Submitted when supplier involvement has concluded. Amendments/corrections reuse 
 | Practitioner | 1..* |
 | Location | 1..1 |
 
-Examples: [completed](Bundle-hti-exit-completed.html), [stopped](Bundle-hti-exit-stopped.html), [not done](Bundle-hti-exit-not-done.html).
+Examples: [completed](Bundle-hti-report-completed.html), [stopped](Bundle-hti-report-stopped.html), [not done](Bundle-hti-report-not-done.html).
 
 ### HTI Referral Decline - [profile](StructureDefinition-acc-hti-referral-decline-bundle.html)
 Submitted when the supplier declines the referral; no Procedure or DiagnosticReport.

@@ -3,15 +3,15 @@
 <ImplementationGuide xmlns="http://hl7.org/fhir">
   <id value="hl7.org.nz.fhir.ig.hti"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name="hl7.org.nz.fhir.ig.hti"> </a><a name="hchl7.org.nz.fhir.ig.hti"> </a><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline).</p>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name="hl7.org.nz.fhir.ig.hti"> </a><a name="hchl7.org.nz.fhir.ig.hti"> </a><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).</p>
 </div></div>
   </text>
   <url value="http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti"/>
-  <version value="0.3.0"/>
+  <version value="0.4.0"/>
   <name value="HTI"/>
   <title value="New Zealand ACC High Tech Imaging (HTI) Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-11-11T02:05:52+00:00"/>
+  <date value="2026-11-18T01:01:03+00:00"/>
   <publisher value="Accident Compensation Corporation"/>
   <contact>
     <name value="Accident Compensation Corporation"/>
@@ -24,7 +24,7 @@
       <value value="integrationsupport@acc.co.nz"/>
     </telecom>
   </contact>
-  <description value="FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline)."/>
+  <description value="FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline)."/>
   <packageId value="hl7.org.nz.fhir.ig.hti"/>
   <license value="CC0-1.0"/>
   <fhirVersion value="4.0.1"/>
@@ -333,17 +333,6 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/acc-hti-exit-bundle"/>
-      </reference>
-      <name value="ACC HTI Exit Bundle"/>
-      <description value="Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:resource"/>
-      </extension>
-      <reference>
         <reference value="StructureDefinition/acc-hti-location"/>
       </reference>
       <name value="ACC HTI Facility"/>
@@ -391,7 +380,7 @@
         <reference value="ValueSet/acc-hti-procedure"/>
       </reference>
       <name value="ACC HTI Procedure"/>
-      <description value="SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."/>
+      <description value="SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -410,10 +399,10 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/acc-hti-servicerequest"/>
+        <reference value="StructureDefinition/acc-hti-report-bundle"/>
       </reference>
-      <name value="ACC HTI ServiceRequest (base)"/>
-      <description value="Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Exit and Referral Decline profiles."/>
+      <name value="ACC HTI Report Bundle"/>
+      <description value="Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -421,10 +410,10 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/acc-hti-servicerequest-exit"/>
+        <reference value="StructureDefinition/acc-hti-servicerequest"/>
       </reference>
-      <name value="ACC HTI ServiceRequest - Exit"/>
-      <description value="The accepted HTI referral, as submitted in an HTI Exit bundle."/>
+      <name value="ACC HTI ServiceRequest (base)"/>
+      <description value="Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Report and Referral Decline profiles."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -436,6 +425,17 @@
       </reference>
       <name value="ACC HTI ServiceRequest - Referral Decline"/>
       <description value="An HTI referral declined by the supplier, with the decline reason."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/acc-hti-servicerequest-report"/>
+      </reference>
+      <name value="ACC HTI ServiceRequest - Report"/>
+      <description value="The accepted HTI referral, as submitted in an HTI Report bundle."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -479,7 +479,7 @@
         <reference value="StructureDefinition/acc-hti-adverse-event-type"/>
       </reference>
       <name value="Adverse Event Type"/>
-      <description value="Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2)."/>
+      <description value="Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -545,7 +545,7 @@
         <reference value="CodeSystem/acc-hti-procedure-status-reason"/>
       </reference>
       <name value="HTI Procedure Status Reason"/>
-      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2."/>
+      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -652,44 +652,44 @@
         <valueString value="Bundle"/>
       </extension>
       <reference>
-        <reference value="Bundle/hti-exit-completed"/>
-      </reference>
-      <name value="hti-exit-completed"/>
-      <description value="HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present."/>
-      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Bundle"/>
-      </extension>
-      <reference>
-        <reference value="Bundle/hti-exit-not-done"/>
-      </reference>
-      <name value="hti-exit-not-done"/>
-      <description value="HTI Exit - client did not attend; no DiagnosticReport."/>
-      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Bundle"/>
-      </extension>
-      <reference>
-        <reference value="Bundle/hti-exit-stopped"/>
-      </reference>
-      <name value="hti-exit-stopped"/>
-      <description value="HTI Exit - procedure stopped (claustrophobia); a report is still produced."/>
-      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="Bundle"/>
-      </extension>
-      <reference>
         <reference value="Bundle/hti-referral-decline"/>
       </reference>
       <name value="hti-referral-decline"/>
       <description value="HTI Referral Decline - client could not be contacted."/>
       <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/hti-report-completed"/>
+      </reference>
+      <name value="hti-report-completed"/>
+      <description value="HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present."/>
+      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/hti-report-not-done"/>
+      </reference>
+      <name value="hti-report-not-done"/>
+      <description value="HTI Report - client did not attend; no DiagnosticReport."/>
+      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/hti-report-stopped"/>
+      </reference>
+      <name value="hti-report-stopped"/>
+      <description value="HTI Report - procedure stopped (claustrophobia); a report is still produced."/>
+      <exampleCanonical value="http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">

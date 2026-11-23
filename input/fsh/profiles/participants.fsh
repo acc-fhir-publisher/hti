@@ -9,6 +9,10 @@ Description: "The client receiving, or intended to receive, the HTI service. Pro
 * birthDate 1..1
 * birthDate ^short = "Client date of birth (SC-003)"
 * birthDate obeys hti-date-not-in-future
+* name 1..1
+* name.use = #official
+* name.family 1..1
+* name.given 1..*
 
 
 Profile: HtiOrganization

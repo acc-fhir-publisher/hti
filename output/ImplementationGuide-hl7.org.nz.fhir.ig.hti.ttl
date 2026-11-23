@@ -10,14 +10,14 @@
   fhir:Resource.id [ fhir:value "hl7.org.nz.fhir.ig.hti"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name=\"hl7.org.nz.fhir.ig.hti\"> </a><a name=\"hchl7.org.nz.fhir.ig.hti\"> </a><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline).</p>\n</div></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name=\"hl7.org.nz.fhir.ig.hti\"> </a><a name=\"hchl7.org.nz.fhir.ig.hti\"> </a><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).</p>\n</div></div>"
   ] ;
   fhir:ImplementationGuide.url [ fhir:value "http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti"] ;
-  fhir:ImplementationGuide.version [ fhir:value "0.3.0"] ;
+  fhir:ImplementationGuide.version [ fhir:value "0.4.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "HTI"] ;
   fhir:ImplementationGuide.title [ fhir:value "New Zealand ACC High Tech Imaging (HTI) Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-11-11T02:05:52+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-11-18T01:01:03+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Accident Compensation Corporation"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -32,7 +32,7 @@
        fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
      ]
   ] ;
-  fhir:ImplementationGuide.description [ fhir:value "FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Exit and HTI Referral Decline)."] ;
+  fhir:ImplementationGuide.description [ fhir:value "FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline)."] ;
   fhir:ImplementationGuide.packageId [ fhir:value "hl7.org.nz.fhir.ig.hti"] ;
   fhir:ImplementationGuide.license [ fhir:value "CC0-1.0"] ;
   fhir:ImplementationGuide.fhirVersion [
@@ -498,20 +498,6 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle> ;
-         fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-exit-bundle" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI Exit Bundle" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle." ] ;
-       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
-     ], [
-       fhir:index 3 ;
-       fhir:Element.extension [
-         fhir:index 0 ;
-         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
-         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.reference [
          fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-location" ]
        ] ;
@@ -519,7 +505,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "The facility where the HTI procedure took place (or was to take place). ACC Facility ID and HPI Facility ID are both mandatory." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 4 ;
+       fhir:index 3 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -533,7 +519,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "The client receiving, or intended to receive, the HTI service. Provides NHI and/or date of birth for client and claim matching." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 5 ;
+       fhir:index 4 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -547,7 +533,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "A practitioner participating in the HTI pathway: referring provider, radiologist (service delivered provider) or report provider. ACC Provider ID and HPI CPN are both mandatory." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 6 ;
+       fhir:index 5 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -561,7 +547,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "The imaging procedure delivered, attempted (stopped) or planned but not done, as part of the HTI pathway." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 7 ;
+       fhir:index 6 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -572,10 +558,10 @@
          fhir:Reference.reference [ fhir:value "ValueSet/acc-hti-procedure" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI Procedure" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.2 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 8 ;
+       fhir:index 7 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -589,6 +575,20 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Submitted when the supplier declines an HTI referral; no service or report information is present." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-report-bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI Report Bundle" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Submitted when the supplier involvement in an HTI pathway has concluded: completed, stopped or not-done imaging services. Amendments and corrections re-use this bundle." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
        fhir:index 9 ;
        fhir:Element.extension [
          fhir:index 0 ;
@@ -600,24 +600,10 @@
          fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-servicerequest" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI ServiceRequest (base)" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Exit and Referral Decline profiles." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Common constraints for the HTI referral received by the supplier and the supplier's interpretation of it. Specialised by the Report and Referral Decline profiles." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 10 ;
-       fhir:Element.extension [
-         fhir:index 0 ;
-         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
-         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-exit> ;
-         fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-servicerequest-exit" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI ServiceRequest - Exit" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The accepted HTI referral, as submitted in an HTI Exit bundle." ] ;
-       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
-     ], [
-       fhir:index 11 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -629,6 +615,20 @@
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI ServiceRequest - Referral Decline" ] ;
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "An HTI referral declined by the supplier, with the decline reason." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-report> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-servicerequest-report" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI ServiceRequest - Report" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The accepted HTI referral, as submitted in an HTI Report bundle." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 12 ;
@@ -684,7 +684,7 @@
          fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-adverse-event-type" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "Adverse Event Type" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.2 s4.2)." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 16 ;
@@ -768,7 +768,7 @@
          fhir:Reference.reference [ fhir:value "CodeSystem/acc-hti-procedure-status-reason" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "HTI Procedure Status Reason" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.2 Appendix 2." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 22 ;
@@ -904,14 +904,14 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-exit-completed> ;
-         fhir:Reference.reference [ fhir:value "Bundle/hti-exit-completed" ]
+         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-referral-decline> ;
+         fhir:Reference.reference [ fhir:value "Bundle/hti-referral-decline" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-exit-completed" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Exit - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present." ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-referral-decline" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Referral Decline - client could not be contacted." ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle" ;
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle>
+         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle" ;
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle>
        ]
      ], [
        fhir:index 32 ;
@@ -921,14 +921,14 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-exit-not-done> ;
-         fhir:Reference.reference [ fhir:value "Bundle/hti-exit-not-done" ]
+         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-report-completed> ;
+         fhir:Reference.reference [ fhir:value "Bundle/hti-report-completed" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-exit-not-done" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Exit - client did not attend; no DiagnosticReport." ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-report-completed" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Report - procedure completed and reported; MRI requested, CT delivered (variance reason supplied); accession number present." ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle" ;
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle>
+         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle" ;
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
        fhir:index 33 ;
@@ -938,14 +938,14 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-exit-stopped> ;
-         fhir:Reference.reference [ fhir:value "Bundle/hti-exit-stopped" ]
+         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-report-not-done> ;
+         fhir:Reference.reference [ fhir:value "Bundle/hti-report-not-done" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-exit-stopped" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Exit - procedure stopped (claustrophobia); a report is still produced." ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-report-not-done" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Report - client did not attend; no DiagnosticReport." ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle" ;
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-exit-bundle>
+         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle" ;
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
        fhir:index 34 ;
@@ -955,14 +955,14 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-referral-decline> ;
-         fhir:Reference.reference [ fhir:value "Bundle/hti-referral-decline" ]
+         fhir:link <http://hl7.org.nz/fhir/Bundle/hti-report-stopped> ;
+         fhir:Reference.reference [ fhir:value "Bundle/hti-report-stopped" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-referral-decline" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Referral Decline - client could not be contacted." ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "hti-report-stopped" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI Report - procedure stopped (claustrophobia); a report is still produced." ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle" ;
-         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle>
+         fhir:value "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle" ;
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
        fhir:index 35 ;

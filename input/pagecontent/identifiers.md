@@ -1,4 +1,4 @@
-Identifier systems used in this guide. FHIR Alignment v0.2 leaves identifier systems to this IG; the ACC operational identifier systems are defined here as NamingSystem resources.
+Identifier systems used in this guide. FHIR Alignment v0.3 leaves identifier systems to this IG; the ACC operational identifier systems are defined here as NamingSystem resources.
 
 | Identifier | System | Element | Card. |
 |---|---|---|---|
