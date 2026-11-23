@@ -1,26 +1,17 @@
-# this mirrors all changes from the hti to the hti-mirror repository
-
 name: Publish to acc-fhir-publisher (build.fhir.org)
 
-# sdfsdf
 on:
   workflow_dispatch:
-#     branches:  [ trunk ]
-    
+
 jobs:
-  # This workflow contains a single job called "build"
   build:
-    # The type of runner that the job will run on
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    runs-on:
+      group: general-linux
      
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false # otherwise, the token used is the GITHUB_TOKEN, instead of your personal access token.
+          persist-credentials: false
           fetch-depth: 0 # otherwise, there would be errors pushing refs to the destination repository.
       
       - uses: azure/login@v2
@@ -28,21 +19,24 @@ jobs:
           creds: ${{secrets['AZURE_CREDENTIALS_NONPROD']}}
 
       - name: Fetch SSH key from Key Vault
+        shell: bash
         run: |
           install -m 600 -D /dev/null ~/.ssh/hti_ssh_private_key
           az keyvault secret show \
             --vault-name "SYD-PDD-KVT-INT-NONPROD" \
             --name "hti-fhir-ig-ssh-private-key-base64" \
             --query value -o tsv | base64 -d > ~/.ssh/hti_ssh_private_key
-          ssh-keyscan github.com >> ~/.ssh/known_hosts
+          ssh-keygen -y -f ~/.ssh/hti_ssh_private_key > /dev/null && echo "key OK"
 
       - name: Push to acc-fhir-publisher
+        shell: bash
         env:
-          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20
         run: |
-          git remote set-url origin git@github.com:acc-fhir-publisher/hti.git
-          git push -u origin "HEAD:refs/heads/${{ github.ref_name }}"
+          git remote set-url origin ssh://git@ssh.github.com:443/acc-fhir-publisher/hti.git
+          git push -u origin "${{ github.ref_name }}"
 
       - name: Remove key
         if: always()
+        shell: bash
         run: rm -f ~/.ssh/hti_ssh_private_key
