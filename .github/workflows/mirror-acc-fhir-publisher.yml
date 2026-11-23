@@ -18,23 +18,31 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@v4
         with:
           persist-credentials: false # otherwise, the token used is the GITHUB_TOKEN, instead of your personal access token.
           fetch-depth: 0 # otherwise, there would be errors pushing refs to the destination repository.
+      
+      - uses: azure/login@v2
+        with:
+          creds: ${{secrets['AZURE_CREDENTIALS_NONPROD']}}
 
-      - name: cleanup
-        run: rm -rf ~/.ssh
-
-      - name: Set branch name
-        id: extract_branch
-        run: echo "::set-output name=branch::${GITHUB_REF#refs/heads/}"
-
-      - name: Configure SSH and push
+      - name: Fetch SSH key from Key Vault
         run: |
-          install -m 600 -D /dev/null ~/.ssh/id_ed25519
-          echo "${{ secrets.ID_ED25519 }}" > ~/.ssh/id_ed25519
-          eval "$(ssh-agent -s)"
-          ssh-add ~/.ssh/id_ed25519
+          install -m 600 -D /dev/null ~/.ssh/hti_ssh_private_key
+          az keyvault secret show \
+            --vault-name "SYD-PDD-KVT-INT-NONPROD" \
+            --name "hti-fhir-ig-ssh-private-key-base64" \
+            --query value -o tsv | base64 -d > ~/.ssh/hti_ssh_private_key
+          ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+      - name: Push to acc-fhir-publisher
+        env:
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes
+        run: |
           git remote set-url origin git@github.com:acc-fhir-publisher/hti.git
-          git push -u origin ${{ steps.extract_branch.outputs.branch }}
+          git push -u origin "HEAD:refs/heads/${{ github.ref_name }}"
+
+      - name: Remove key
+        if: always()
+        run: rm -f ~/.ssh/hti_ssh_private_key
