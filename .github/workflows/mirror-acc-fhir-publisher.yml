@@ -29,20 +29,20 @@ jobs:
 
       - name: Fetch SSH key from Key Vault
         run: |
-          install -m 600 -D /dev/null ~/.ssh/id_ed25519
+          install -m 600 -D /dev/null ~/.ssh/hti_ssh_private_key
           az keyvault secret show \
             --vault-name "SYD-PDD-KVT-INT-NONPROD" \
             --name "hti-fhir-ig-ssh-private-key-base64" \
-            --query value -o tsv | base64 -d > ~/.ssh/id_ed25519
+            --query value -o tsv | base64 -d > ~/.ssh/hti_ssh_private_key
           ssh-keyscan github.com >> ~/.ssh/known_hosts
 
       - name: Push to acc-fhir-publisher
         env:
-          GIT_SSH_COMMAND: ssh -i ~/.ssh/id_ed25519 -o IdentitiesOnly=yes
+          GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes
         run: |
           git remote set-url origin git@github.com:acc-fhir-publisher/hti.git
           git push -u origin "HEAD:refs/heads/${{ github.ref_name }}"
 
       - name: Remove key
         if: always()
-        run: rm -f ~/.ssh/id_ed25519
+        run: rm -f ~/.ssh/hti_ssh_private_key
