@@ -1,26 +1,17 @@
-# this mirrors all changes from the hti to the hti-mirror repository
-
 name: Publish to acc-fhir-publisher (build.fhir.org)
 
-# sdfsdf
 on:
   workflow_dispatch:
-#     branches:  [ trunk ]
-    
+
 jobs:
-  # This workflow contains a single job called "build"
   build:
-    # The type of runner that the job will run on
-    runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    runs-on:
+      group: general-linux
      
-    # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
-      # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
       - uses: actions/checkout@v4
         with:
-          persist-credentials: false # otherwise, the token used is the GITHUB_TOKEN, instead of your personal access token.
+          persist-credentials: false
           fetch-depth: 0 # otherwise, there would be errors pushing refs to the destination repository.
       
       - uses: azure/login@v2
