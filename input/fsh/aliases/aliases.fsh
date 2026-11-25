@@ -35,7 +35,6 @@ Alias: $hti-referral-decline-bundle = http://hl7.org.nz/fhir/StructureDefinition
 Alias: $hti-referral-received-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date
 Alias: $hti-referral-decision-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date
 Alias: $hti-referral-decline-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason
-Alias: $hti-first-client-contact-attempt-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date
 Alias: $hti-non-core-service-description = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description
 Alias: $hti-adverse-event-type = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type
 Alias: $hti-service-variance-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason

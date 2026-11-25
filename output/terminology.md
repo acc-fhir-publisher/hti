@@ -13,7 +13,7 @@ Code systems and value sets used in this guide.
 | [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md) | Procedure.status | required |
 | [HTI Procedure Status Reason](ValueSet-acc-hti-procedure-status-reason.md) | Procedure.statusReason | required; per-status subsets[not-done](ValueSet-acc-hti-not-done-reason.md)and[stopped](ValueSet-acc-hti-stopped-reason.md)enforced by invariants |
 | [HTI Referral Decline Reason](ValueSet-acc-hti-referral-decline-reason.md) | decline reason extension | required |
-| [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.md) | variance reason extension | required |
+| [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.md) | variance reason extension | required when Procedure.code differs from ServiceRequest.code |
 | [HTI Report Delay Reason](ValueSet-acc-hti-report-delay-reason.md) | report delay extension | required |
 | [HTI Report Type](ValueSet-acc-hti-report-type.md) | DiagnosticReport.code | required (single value) |
 

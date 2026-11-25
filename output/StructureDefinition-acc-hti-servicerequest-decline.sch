@@ -18,7 +18,6 @@
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason']) &gt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason': minimum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason': maximum cardinality of 'extension' is 1</sch:assert>
-      <sch:assert test="count(f:extension[@url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date']) &lt;= 1">extension with URL = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date': maximum cardinality of 'extension' is 1</sch:assert>
     </sch:rule>
   </sch:pattern>
 </sch:schema>

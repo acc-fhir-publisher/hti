@@ -468,7 +468,7 @@
       <path value="Procedure.extension"/>
       <sliceName value="serviceVarianceReason"/>
       <short value="Service Variance Reason"/>
-      <definition value="Coded reason the delivered procedure differs from the requested procedure (SC-031)."/>
+      <definition value="Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure."/>
       <min value="0"/>
       <max value="1"/>
       <base>

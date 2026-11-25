@@ -51,7 +51,6 @@
 ### Extensions
 
 * [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md)
-* [First Client Contact Attempt Date](StructureDefinition-acc-hti-first-client-contact-attempt-date.md)
 * [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md)
 * [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md)
 * [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md)

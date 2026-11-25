@@ -363,8 +363,8 @@ Experimental
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestD-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestD'), 'binding', document.getElementById('cbacc-hti-servicerequestD-binding').checked, document.getElementById('ppacc-hti-servicerequestD'));
 document.getElementById('cbacc-hti-servicerequestD-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -466,104 +466,114 @@ filterDesc(document.getElementById('acc-hti-servicerequestD'), 'obligation', doc
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#uri">uri</a></td>
 <td style="" class="hierarchy xhtCellBorder0">A set of rules under which this content was created</td></tr>
-<tr fhir="generated-heirarchy" id="k-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension" title="May be used to represent additional information that is not part of the basic definition of the resource. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." data-no-external="true">Slices for extension</a><a name="k-ServiceRequest.extension"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.text" title="A human-readable narrative that contains a summary of the resource and can be used to represent the content of the resource to a human. The narrative need not encode all the structured data, but is required to contain sufficient detail to make it &quot;clinically safe&quot; for a human to just read the narrative. Resource definitions may define what content should be represented in the narrative to ensure clinical safety." data-no-external="true">text</a><a name="k-ServiceRequest.text"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Narrative">Narrative</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Text summary of the resource, for human interpretation<br/><span class="xhtPieceBold">This profile does not constrain the narrative in regard to content, language, or traceability to data elements</span></td></tr>
+<tr fhir="generated-heirarchy" id="k-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension" title="May be used to represent additional information that is not part of the basic definition of the resource. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." data-no-external="true">Slices for extension</a><a name="k-ServiceRequest.extension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">2..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/extensibility.html#Extension">Extension</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">Slice: </span>Unordered, Open by value:url<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-aba" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralReceivedDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date" data-no-external="true">extension:referralReceivedDate</a><a name="k-ServiceRequest.extension:referralReceivedDate"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aca" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralReceivedDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date" data-no-external="true">extension:referralReceivedDate</a><a name="k-ServiceRequest.extension:referralReceivedDate"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">URL: </span><a href="StructureDefinition-acc-hti-referral-received-date.html">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date</a><br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-abb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralDecisionDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date" data-no-external="true">extension:referralDecisionDate</a><a name="k-ServiceRequest.extension:referralDecisionDate"> </a></td>
+<tr fhir="generated-heirarchy" id="k-acb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralDecisionDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date" data-no-external="true">extension:referralDecisionDate</a><a name="k-ServiceRequest.extension:referralDecisionDate"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">URL: </span><a href="StructureDefinition-acc-hti-referral-decision-date.html">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date</a><br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.modifierExtension" title="May be used to represent additional information that is not part of the basic definition of the resource and that modifies the understanding of the element that contains it and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer is allowed to define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.
+<tr fhir="generated-heirarchy" id="k-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.modifierExtension" title="May be used to represent additional information that is not part of the basic definition of the resource and that modifies the understanding of the element that contains it and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer is allowed to define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.
 
 Modifier extensions SHALL NOT change the meaning of any elements on Resource or DomainResource (including cannot change the meaning of modifierExtension itself)." data-no-external="true">modifierExtension</a><a name="k-ServiceRequest.modifierExtension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/extensibility.html#Extension">Extension</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Extensions that cannot be ignored<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: white; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier" title="Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." class="xhtPieceItalic" data-no-external="true">Slices for identifier</a><a name="k-ServiceRequest.identifier"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier" title="Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." class="xhtPieceItalic" data-no-external="true">Slices for identifier</a><a name="k-ServiceRequest.identifier"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceItalic">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic"></span><span class="xhtPieceItalic">1</span><span class="xhtPieceItalic">..</span><span class="xhtPieceItalic">*</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier" class="xhtPieceItalic">Identifier</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic">Identifiers assigned to this order</span><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Slice: </span><span class="xhtPieceItalic">Unordered, Open by value:system</span><br class="xhtPieceItalic"/></td></tr>
-<tr fhir="generated-heirarchy" id="k-ada" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber" title="Slice claimNumber: Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." data-no-external="true">identifier:claimNumber</a><a name="k-ServiceRequest.identifier:claimNumber"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aea" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber" title="Slice claimNumber: Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." data-no-external="true">identifier:claimNumber</a><a name="k-ServiceRequest.identifier:claimNumber"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
 <td style="" class="hierarchy xhtCellBorder0">ACC45 claim number (SC-002)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-adaa" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.use" title="The purpose of this identifier." data-no-external="true">use</a><a name="k-ServiceRequest.identifier:claimNumber.use"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aeaa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.use" title="The purpose of this identifier." data-no-external="true">use</a><a name="k-ServiceRequest.identifier:claimNumber.use"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">usual | official | temp | secondary | old (If known)<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-identifier-use.html" title="http://hl7.org/fhir/ValueSet/identifier-use" class="binding">IdentifierUse</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">Identifies the purpose for this identifier, if known .</span></td></tr>
-<tr fhir="generated-heirarchy" id="k-adab" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.system" title="Establishes the namespace for the value - that is, a URL that describes a set values that are unique." data-no-external="true">system</a><a name="k-ServiceRequest.identifier:claimNumber.system"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aeab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.type" title="A coded type for the identifier that can be used to determine which identifier to use for a specific purpose." data-no-external="true">type</a><a name="k-ServiceRequest.identifier:claimNumber.type"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Description of identifier<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-identifier-type.html" title="http://hl7.org/fhir/ValueSet/identifier-type" class="binding">Identifier Type Codes</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#extensible" title="To be conformant, the concept in this element SHALL be from the specified value set if any of the codes within the value set can apply to the concept being communicated.  If the value set does not cover the concept (based on human review), alternate codings (or, data type allowing, text) may be included instead." class="binding">extensible</a><span class="binding">)</span><span class="binding">: </span><span class="binding">A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</span></td></tr>
+<tr fhir="generated-heirarchy" id="k-aeac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.system" title="Establishes the namespace for the value - that is, a URL that describes a set values that are unique." data-no-external="true">system</a><a name="k-ServiceRequest.identifier:claimNumber.system"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#uri">uri</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The namespace for the identifier value<br/><span class="xhtPieceBold">Fixed Value: </span><span class="xhtPieceDarkGreen">https://standards.digital.health.nz/ns/acc-45-number</span> (no extensions allowed)</td></tr>
-<tr fhir="generated-heirarchy" id="k-adac" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.value" title="The portion of the identifier typically relevant to the user and which is unique within the context of the system." data-no-external="true">value</a><a name="k-ServiceRequest.identifier:claimNumber.value"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aead" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.value" title="The portion of the identifier typically relevant to the user and which is unique within the context of the system." data-no-external="true">value</a><a name="k-ServiceRequest.identifier:claimNumber.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The value that is unique<br/><span class="xhtPieceBold">Example General: </span><span class="xhtPieceDarkGreen">123456</span></td></tr>
-<tr fhir="generated-heirarchy" id="k-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.status" title="The status of the order." data-no-external="true">status</a><a name="k-ServiceRequest.status"> </a></td>
+<tr fhir="generated-heirarchy" id="k-af" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.status" title="The status of the order." data-no-external="true">status</a><a name="k-ServiceRequest.status"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">draft | active | on-hold | revoked | completed | entered-in-error | unknown<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-request-status.html" title="http://hl7.org/fhir/ValueSet/request-status" class="binding">RequestStatus</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">The status of a service order.</span></td></tr>
-<tr fhir="generated-heirarchy" id="k-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.intent" title="Whether the request is a proposal, plan, an original order or a reflex order." data-no-external="true">intent</a><a name="k-ServiceRequest.intent"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ag" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.intent" title="Whether the request is a proposal, plan, an original order or a reflex order." data-no-external="true">intent</a><a name="k-ServiceRequest.intent"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">proposal | plan | directive | order | original-order | reflex-order | filler-order | instance-order | option<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-request-intent.html" title="http://hl7.org/fhir/ValueSet/request-intent" class="binding">RequestIntent</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">The kind of service request.</span><br/><span class="xhtPieceBold">Fixed Value: </span><span class="xhtPieceDarkGreen">order</span> (no extensions allowed)</td></tr>
-<tr fhir="generated-heirarchy" id="k-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.doNotPerform" title="Set this to true if the record is saying that the service/procedure should NOT be performed." data-no-external="true">doNotPerform</a><a name="k-ServiceRequest.doNotPerform"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ah" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.doNotPerform" title="Set this to true if the record is saying that the service/procedure should NOT be performed." data-no-external="true">doNotPerform</a><a name="k-ServiceRequest.doNotPerform"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#boolean">boolean</a></td>
 <td style="" class="hierarchy xhtCellBorder0">True if service/procedure should not be performed</td></tr>
-<tr fhir="generated-heirarchy" id="k-ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.code" title="A code that identifies a particular service (i.e., procedure, diagnostic investigation, or panel of investigations) that have been requested." data-no-external="true">code</a><a name="k-ServiceRequest.code"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ai" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.code" title="A code that identifies a particular service (i.e., procedure, diagnostic investigation, or panel of investigations) that have been requested." data-no-external="true">code</a><a name="k-ServiceRequest.code"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Requested procedure (SNOMED CT) (SC-012)<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="ValueSet-acc-hti-procedure.html" title="http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure" class="binding">ACC HTI Procedure</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span></td></tr>
-<tr fhir="generated-heirarchy" id="k-ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.subject" title="On whom or what the service is to be performed. This is usually a human patient, but can also be requested on animals, groups of humans or animals, devices such as dialysis machines, or even locations (typically for environmental scans)." data-no-external="true">subject</a><a name="k-ServiceRequest.subject"> </a></td>
+<tr fhir="generated-heirarchy" id="k-aj" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.subject" title="On whom or what the service is to be performed. This is usually a human patient, but can also be requested on animals, groups of humans or animals, devices such as dialysis machines, or even locations (typically for environmental scans)." data-no-external="true">subject</a><a name="k-ServiceRequest.subject"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-patient.html">ACC HTI Patient</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Individual or Entity the service is ordered for</td></tr>
-<tr fhir="generated-heirarchy" id="k-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.requester" title="The individual who initiated the request and has responsibility for its activation." data-no-external="true">requester</a><a name="k-ServiceRequest.requester"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ak" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.requester" title="The individual who initiated the request and has responsibility for its activation." data-no-external="true">requester</a><a name="k-ServiceRequest.requester"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-practitioner.html">ACC HTI Practitioner</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Referring provider (SC-009)</td></tr>
-<tr fhir="generated-heirarchy" id="k-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.performer" title="The desired performer for doing the requested service.  For example, the surgeon, dermatopathologist, endoscopist, etc." data-no-external="true">performer</a><a name="k-ServiceRequest.performer"> </a></td>
+<tr fhir="generated-heirarchy" id="k-al" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.performer" title="The desired performer for doing the requested service.  For example, the surgeon, dermatopathologist, endoscopist, etc." data-no-external="true">performer</a><a name="k-ServiceRequest.performer"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-organization.html">ACC HTI Supplier Organization</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">HTI supplier (SC-005)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.locationReference" title="A reference to the the preferred location(s) where the procedure should actually happen. E.g. at home or nursing day care center." data-no-external="true">locationReference</a><a name="k-ServiceRequest.locationReference"> </a></td>
+<tr fhir="generated-heirarchy" id="k-am" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.locationReference" title="A reference to the the preferred location(s) where the procedure should actually happen. E.g. at home or nursing day care center." data-no-external="true">locationReference</a><a name="k-ServiceRequest.locationReference"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-location.html">ACC HTI Facility</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Facility (SC-007)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-am" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note" title="Any other notes and comments made about the service request. For example, internal billing notes." data-no-external="true">note</a><a name="k-ServiceRequest.note"> </a></td>
+<tr fhir="generated-heirarchy" id="k-an" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note" title="Any other notes and comments made about the service request. For example, internal billing notes." data-no-external="true">note</a><a name="k-ServiceRequest.note"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Comments<br/></td></tr>
-<tr fhir="generated-heirarchy" id="k-ama" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.note.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note.text" title="The text of the annotation in markdown format." data-no-external="true">text</a><a name="k-ServiceRequest.note.text"> </a></td>
+<tr fhir="generated-heirarchy" id="k-ana" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.note.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note.text" title="The text of the annotation in markdown format." data-no-external="true">text</a><a name="k-ServiceRequest.note.text"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestK-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestK'), 'binding', document.getElementById('cbacc-hti-servicerequestK-binding').checked, document.getElementById('ppacc-hti-servicerequestK'));
 document.getElementById('cbacc-hti-servicerequestK-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -593,6 +603,9 @@ filterDesc(document.getElementById('acc-hti-servicerequestK'), 'obligation', doc
     <td>
       <b>Source</b>
     </td>
+    <td>
+      <b>Documentation</b>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.identifier:claimNumber.​use</td>
@@ -607,6 +620,35 @@ filterDesc(document.getElementById('acc-hti-servicerequestK'), 'obligation', doc
     <td title="Version is explicitly stated to be 4.0.1">&#x1F4CD;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Identifies the purpose for this identifier, if known .</p>
+
+
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td>ServiceRequest.identifier:claimNumber.​type</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[extensible]">extensible</a>
+    </td>
+    <td title="A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.">
+      <a href="http://hl7.org/fhir/R4/valueset-identifier-type.html">IdentifierType</a>
+      <button data-clipboard-text="http://hl7.org/fhir/ValueSet/identifier-type" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -623,6 +665,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestK'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The status of a service order.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.intent</td>
@@ -638,6 +687,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestK'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The kind of service request.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.code</td>
@@ -651,6 +707,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestK'), 'obligation', doc
     </td>
     <td title="Version is not explicitly stated, which means it is fixed to the version provided in this specification">&#x1F4E6;0.4.0</td>
     <td>This IG</td>
+    <td></td>
   </tr>
 </table>
 
@@ -1042,7 +1099,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
 <tr fhir="generated-heirarchy" id="s-a39." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.patientInstruction" title="Instructions in terms that are understood by the patient or consumer." data-no-external="true">patientInstruction</a><a name="s-ServiceRequest.patientInstruction"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -1053,7 +1110,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Request provenance<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestS-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestS'), 'binding', document.getElementById('cbacc-hti-servicerequestS-binding').checked, document.getElementById('ppacc-hti-servicerequestS'));
 document.getElementById('cbacc-hti-servicerequestS-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1083,6 +1140,9 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <b>Source</b>
     </td>
+    <td>
+      <b>Documentation</b>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.language</td>
@@ -1097,6 +1157,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A human language.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1113,6 +1180,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Identifies the purpose for this identifier, if known .</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.identifier:claimNumber.​type</td>
@@ -1127,6 +1201,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1143,6 +1224,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The status of a service order.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.intent</td>
@@ -1157,6 +1245,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is explicitly stated to be 4.0.1">&#x1F4CD;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>The kind of service request.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1173,6 +1268,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Classification of the requested service.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.priority</td>
@@ -1188,6 +1290,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Identifies the level of importance to be assigned to actioning the request.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.code</td>
@@ -1201,6 +1310,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     </td>
     <td title="Version is not explicitly stated, which means it is fixed to the version provided in this specification">&#x1F4E6;0.4.0</td>
     <td>This IG</td>
+    <td></td>
   </tr>
   <tr>
     <td>ServiceRequest.orderDetail</td>
@@ -1215,6 +1325,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Codified order entry details which are based on order context.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1231,6 +1348,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>A coded concept identifying the pre-condition that should hold prior to performing a procedure.  For example "pain", "on flare-up", etc.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.performerType</td>
@@ -1245,6 +1369,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Indicates specific responsibility of an individual within the care team, such as "Primary physician", "Team coordinator", "Caregiver", etc.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1261,6 +1392,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="http://terminology.hl7.org/5.5.0">THO v5.5</a>
     </td>
+    <td>
+      <div>
+        <p>A location type where services are delivered.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.reasonCode</td>
@@ -1276,6 +1414,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Diagnosis or problem codes justifying the reason for requesting the service investigation.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.bodySite</td>
@@ -1290,6 +1435,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Codes describing anatomical locations. May include laterality.</p>
+
+
+      </div>
     </td>
   </tr>
 </table>
@@ -1424,7 +1576,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestS'), 'obligation', doc
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.authorReference" title="The individual responsible for making the annotation" class="dict"><span style="text-decoration: underline">authorReference</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/references.html#Reference">Reference</a></span>(<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/practitioner.html">Practitioner</a></span>)}, <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Individual responsible for the annotation</span>
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.authorString" title="The individual responsible for making the annotation" class="dict"><span style="text-decoration: underline">authorString</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Individual responsible for the annotation</span>
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.time" title="Indicates when this particular annotation was made" class="dict"><span style="text-decoration: underline">time</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">When the annotation was made</span>
-      "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.text" title="The text of the annotation in markdown format" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Description of requested service / indications (SC-013)</span>
+      "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.text" title="The text of the annotation in markdown format" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Clinical Details (SC-013)</span>
     }],
     "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.patientInstruction" title="Instructions in terms that are understood by the patient or consumer" class="dict"><span style="text-decoration: underline">patientInstruction</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Patient or consumer-oriented instructions</span>
     "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.relevantHistory" title="Key events in the history of the request" class="dict"><span style="text-decoration: underline">relevantHistory</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/references.html#Reference">Reference</a></span>(<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a></span>)}], <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Request provenance</span>
@@ -1564,8 +1716,8 @@ Summary
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestDA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestDA'), 'binding', document.getElementById('cbacc-hti-servicerequestDA-binding').checked, document.getElementById('ppacc-hti-servicerequestDA'));
 document.getElementById('cbacc-hti-servicerequestDA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1666,104 +1818,114 @@ filterDesc(document.getElementById('acc-hti-servicerequestDA'), 'obligation', do
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#uri">uri</a></td>
 <td style="" class="hierarchy xhtCellBorder0">A set of rules under which this content was created</td></tr>
-<tr fhir="generated-heirarchy" id="ka-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension" title="May be used to represent additional information that is not part of the basic definition of the resource. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." data-no-external="true">Slices for extension</a><a name="ka-ServiceRequest.extension"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.text" title="A human-readable narrative that contains a summary of the resource and can be used to represent the content of the resource to a human. The narrative need not encode all the structured data, but is required to contain sufficient detail to make it &quot;clinically safe&quot; for a human to just read the narrative. Resource definitions may define what content should be represented in the narrative to ensure clinical safety." data-no-external="true">text</a><a name="ka-ServiceRequest.text"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Narrative">Narrative</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Text summary of the resource, for human interpretation<br/><span class="xhtPieceBold">This profile does not constrain the narrative in regard to content, language, or traceability to data elements</span></td></tr>
+<tr fhir="generated-heirarchy" id="ka-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension" title="May be used to represent additional information that is not part of the basic definition of the resource. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension." data-no-external="true">Slices for extension</a><a name="ka-ServiceRequest.extension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">2..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/extensibility.html#Extension">Extension</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">Slice: </span>Unordered, Open by value:url<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-aba" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralReceivedDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date" data-no-external="true">extension:referralReceivedDate</a><a name="ka-ServiceRequest.extension:referralReceivedDate"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aca" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck134.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralReceivedDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date" data-no-external="true">extension:referralReceivedDate</a><a name="ka-ServiceRequest.extension:referralReceivedDate"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">URL: </span><a href="StructureDefinition-acc-hti-referral-received-date.html">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date</a><br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-abb" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralDecisionDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date" data-no-external="true">extension:referralDecisionDate</a><a name="ka-ServiceRequest.extension:referralDecisionDate"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-acb" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck124.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slicer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for extension.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.extension:referralDecisionDate" title="Extension URL = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date" data-no-external="true">extension:referralDecisionDate</a><a name="ka-ServiceRequest.extension:referralDecisionDate"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#date">date</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Additional content defined by implementations<br/><span class="xhtPieceBold">URL: </span><a href="StructureDefinition-acc-hti-referral-decision-date.html">http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date</a><br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.modifierExtension" title="May be used to represent additional information that is not part of the basic definition of the resource and that modifies the understanding of the element that contains it and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer is allowed to define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.
+<tr fhir="generated-heirarchy" id="ka-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_modifier_extension_simple.png" alt="" style="background-color: white; background-color: inherit" title="Simple Extension" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.modifierExtension" title="May be used to represent additional information that is not part of the basic definition of the resource and that modifies the understanding of the element that contains it and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer is allowed to define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.
 
 Modifier extensions SHALL NOT change the meaning of any elements on Resource or DomainResource (including cannot change the meaning of modifierExtension itself)." data-no-external="true">modifierExtension</a><a name="ka-ServiceRequest.modifierExtension"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/extensibility.html#Extension">Extension</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Extensions that cannot be ignored<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ad" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: white; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier" title="Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." class="xhtPieceItalic" data-no-external="true">Slices for identifier</a><a name="ka-ServiceRequest.identifier"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck13.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Definition" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier" title="Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." class="xhtPieceItalic" data-no-external="true">Slices for identifier</a><a name="ka-ServiceRequest.identifier"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries" class="xhtPieceItalic">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic"></span><span class="xhtPieceItalic">1</span><span class="xhtPieceItalic">..</span><span class="xhtPieceItalic">*</span></td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier" class="xhtPieceItalic">Identifier</a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span class="xhtPieceItalic">Identifiers assigned to this order</span><br class="xhtPieceItalic"/><span class="xhtPieceBold xhtPieceItalic">Slice: </span><span class="xhtPieceItalic">Unordered, Open by value:system</span><br class="xhtPieceItalic"/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ada" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber" title="Slice claimNumber: Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." data-no-external="true">identifier:claimNumber</a><a name="ka-ServiceRequest.identifier:claimNumber"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aea" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck125.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end_slicer-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_slice_item.png" alt="" style="background-color: white; background-color: inherit" title="Slice Item" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber" title="Slice claimNumber: Identifiers assigned to this order instance by the orderer and/or the receiver and/or order fulfiller." data-no-external="true">identifier:claimNumber</a><a name="ka-ServiceRequest.identifier:claimNumber"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Identifier">Identifier</a></td>
 <td style="" class="hierarchy xhtCellBorder0">ACC45 claim number (SC-002)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-adaa" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.use" title="The purpose of this identifier." data-no-external="true">use</a><a name="ka-ServiceRequest.identifier:claimNumber.use"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aeaa" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.use" title="The purpose of this identifier." data-no-external="true">use</a><a name="ka-ServiceRequest.identifier:claimNumber.use"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">usual | official | temp | secondary | old (If known)<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-identifier-use.html" title="http://hl7.org/fhir/ValueSet/identifier-use" class="binding">IdentifierUse</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">Identifies the purpose for this identifier, if known .</span></td></tr>
-<tr fhir="generated-heirarchy" id="ka-adab" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.system" title="Establishes the namespace for the value - that is, a URL that describes a set values that are unique." data-no-external="true">system</a><a name="ka-ServiceRequest.identifier:claimNumber.system"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aeab" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.type" title="A coded type for the identifier that can be used to determine which identifier to use for a specific purpose." data-no-external="true">type</a><a name="ka-ServiceRequest.identifier:claimNumber.type"> </a></td>
+<td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
+<td style="" class="hierarchy xhtCellBorder0">0..1</td>
+<td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
+<td style="" class="hierarchy xhtCellBorder0">Description of identifier<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-identifier-type.html" title="http://hl7.org/fhir/ValueSet/identifier-type" class="binding">Identifier Type Codes</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#extensible" title="To be conformant, the concept in this element SHALL be from the specified value set if any of the codes within the value set can apply to the concept being communicated.  If the value set does not cover the concept (based on human review), alternate codings (or, data type allowing, text) may be included instead." class="binding">extensible</a><span class="binding">)</span><span class="binding">: </span><span class="binding">A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</span></td></tr>
+<tr fhir="generated-heirarchy" id="ka-aeac" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1250.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.system" title="Establishes the namespace for the value - that is, a URL that describes a set values that are unique." data-no-external="true">system</a><a name="ka-ServiceRequest.identifier:claimNumber.system"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#uri">uri</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The namespace for the identifier value<br/><span class="xhtPieceBold">Fixed Value: </span><span class="xhtPieceDarkGreen">https://standards.digital.health.nz/ns/acc-45-number</span> (no extensions allowed)</td></tr>
-<tr fhir="generated-heirarchy" id="ka-adac" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.value" title="The portion of the identifier typically relevant to the user and which is unique within the context of the system." data-no-external="true">value</a><a name="ka-ServiceRequest.identifier:claimNumber.value"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aead" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck1240.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vline.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end_slice.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.Slices for identifier.identifier:claimNumber.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.identifier:claimNumber.value" title="The portion of the identifier typically relevant to the user and which is unique within the context of the system." data-no-external="true">value</a><a name="ka-ServiceRequest.identifier:claimNumber.value"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></td>
 <td style="" class="hierarchy xhtCellBorder0">The value that is unique<br/><span class="xhtPieceBold">Example General: </span><span class="xhtPieceDarkGreen">123456</span></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ae" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.status" title="The status of the order." data-no-external="true">status</a><a name="ka-ServiceRequest.status"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-af" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.status" title="The status of the order." data-no-external="true">status</a><a name="ka-ServiceRequest.status"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">draft | active | on-hold | revoked | completed | entered-in-error | unknown<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-request-status.html" title="http://hl7.org/fhir/ValueSet/request-status" class="binding">RequestStatus</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">The status of a service order.</span></td></tr>
-<tr fhir="generated-heirarchy" id="ka-af" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.intent" title="Whether the request is a proposal, plan, an original order or a reflex order." data-no-external="true">intent</a><a name="ka-ServiceRequest.intent"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ag" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.intent" title="Whether the request is a proposal, plan, an original order or a reflex order." data-no-external="true">intent</a><a name="ka-ServiceRequest.intent"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#code">code</a></td>
 <td style="" class="hierarchy xhtCellBorder0">proposal | plan | directive | order | original-order | reflex-order | filler-order | instance-order | option<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="http://hl7.org/fhir/R4/valueset-request-intent.html" title="http://hl7.org/fhir/ValueSet/request-intent" class="binding">RequestIntent</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span><span class="binding">: </span><span class="binding">The kind of service request.</span><br/><span class="xhtPieceBold">Fixed Value: </span><span class="xhtPieceDarkGreen">order</span> (no extensions allowed)</td></tr>
-<tr fhir="generated-heirarchy" id="ka-ag" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.doNotPerform" title="Set this to true if the record is saying that the service/procedure should NOT be performed." data-no-external="true">doNotPerform</a><a name="ka-ServiceRequest.doNotPerform"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ah" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.doNotPerform" title="Set this to true if the record is saying that the service/procedure should NOT be performed." data-no-external="true">doNotPerform</a><a name="ka-ServiceRequest.doNotPerform"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is a modifier element">?!</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is a modifier element. </span><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#boolean">boolean</a></td>
 <td style="" class="hierarchy xhtCellBorder0">True if service/procedure should not be performed</td></tr>
-<tr fhir="generated-heirarchy" id="ka-ah" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.code" title="A code that identifies a particular service (i.e., procedure, diagnostic investigation, or panel of investigations) that have been requested." data-no-external="true">code</a><a name="ka-ServiceRequest.code"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ai" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: white; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.code" title="A code that identifies a particular service (i.e., procedure, diagnostic investigation, or panel of investigations) that have been requested." data-no-external="true">code</a><a name="ka-ServiceRequest.code"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#CodeableConcept">CodeableConcept</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Requested procedure (SNOMED CT) (SC-012)<br class="binding"/><span class="xhtPieceBold binding">Binding: </span><a href="ValueSet-acc-hti-procedure.html" title="http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure" class="binding">ACC HTI Procedure</a><span class="binding"> (</span><a href="http://hl7.org/fhir/R4/terminologies.html#required" title="To be conformant, the concept in this element SHALL be from the specified value set." class="binding">required</a><span class="binding">)</span></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ai" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.subject" title="On whom or what the service is to be performed. This is usually a human patient, but can also be requested on animals, groups of humans or animals, devices such as dialysis machines, or even locations (typically for environmental scans)." data-no-external="true">subject</a><a name="ka-ServiceRequest.subject"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-aj" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.subject" title="On whom or what the service is to be performed. This is usually a human patient, but can also be requested on animals, groups of humans or animals, devices such as dialysis machines, or even locations (typically for environmental scans)." data-no-external="true">subject</a><a name="ka-ServiceRequest.subject"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-patient.html">ACC HTI Patient</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Individual or Entity the service is ordered for</td></tr>
-<tr fhir="generated-heirarchy" id="ka-aj" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.requester" title="The individual who initiated the request and has responsibility for its activation." data-no-external="true">requester</a><a name="ka-ServiceRequest.requester"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ak" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.requester" title="The individual who initiated the request and has responsibility for its activation." data-no-external="true">requester</a><a name="ka-ServiceRequest.requester"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-practitioner.html">ACC HTI Practitioner</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Referring provider (SC-009)</td></tr>
-<tr fhir="generated-heirarchy" id="ka-ak" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.performer" title="The desired performer for doing the requested service.  For example, the surgeon, dermatopathologist, endoscopist, etc." data-no-external="true">performer</a><a name="ka-ServiceRequest.performer"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-al" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.performer" title="The desired performer for doing the requested service.  For example, the surgeon, dermatopathologist, endoscopist, etc." data-no-external="true">performer</a><a name="ka-ServiceRequest.performer"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-organization.html">ACC HTI Supplier Organization</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">HTI supplier (SC-005)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-al" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.locationReference" title="A reference to the the preferred location(s) where the procedure should actually happen. E.g. at home or nursing day care center." data-no-external="true">locationReference</a><a name="ka-ServiceRequest.locationReference"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-am" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_reference.png" alt="" style="background-color: white; background-color: inherit" title="Reference to another Resource" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.locationReference" title="A reference to the the preferred location(s) where the procedure should actually happen. E.g. at home or nursing day care center." data-no-external="true">locationReference</a><a name="ka-ServiceRequest.locationReference"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="StructureDefinition-acc-hti-location.html">ACC HTI Facility</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Facility (SC-007)<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-am" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note" title="Any other notes and comments made about the service request. For example, internal billing notes." data-no-external="true">note</a><a name="ka-ServiceRequest.note"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-an" class="xhtRowBorder0 xhtRowOdd" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck01.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img onClick="tableRowAction(this)" src="tbl_vjoin_end-open.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_datatype.gif" alt="" style="background-color: #F7F7F7; background-color: inherit" title="Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note" title="Any other notes and comments made about the service request. For example, internal billing notes." data-no-external="true">note</a><a name="ka-ServiceRequest.note"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#Annotation">Annotation</a></td>
 <td style="" class="hierarchy xhtCellBorder0">Comments<br/></td></tr>
-<tr fhir="generated-heirarchy" id="ka-ama" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.note.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note.text" title="The text of the annotation in markdown format." data-no-external="true">text</a><a name="ka-ServiceRequest.note.text"> </a></td>
+<tr fhir="generated-heirarchy" id="ka-ana" class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck000.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_blank.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin_end.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.note.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.note.text" title="The text of the annotation in markdown format." data-no-external="true">text</a><a name="ka-ServiceRequest.note.text"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestKA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'binding', document.getElementById('cbacc-hti-servicerequestKA-binding').checked, document.getElementById('ppacc-hti-servicerequestKA'));
 document.getElementById('cbacc-hti-servicerequestKA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -1793,6 +1955,9 @@ filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'obligation', do
     <td>
       <b>Source</b>
     </td>
+    <td>
+      <b>Documentation</b>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.identifier:claimNumber.​use</td>
@@ -1807,6 +1972,35 @@ filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'obligation', do
     <td title="Version is explicitly stated to be 4.0.1">&#x1F4CD;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Identifies the purpose for this identifier, if known .</p>
+
+
+      </div>
+    </td>
+  </tr>
+  <tr>
+    <td>ServiceRequest.identifier:claimNumber.​type</td>
+    <td>Base</td>
+    <td>
+      <a href="http://hl7.org/fhir/R4/terminologies.html#Enumeration[extensible]">extensible</a>
+    </td>
+    <td title="A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.">
+      <a href="http://hl7.org/fhir/R4/valueset-identifier-type.html">IdentifierType</a>
+      <button data-clipboard-text="http://hl7.org/fhir/ValueSet/identifier-type" title="Click to copy URL" class="btn-copy" aria-label="copy"></button>
+    </td>
+    <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
+    <td>
+      <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -1823,6 +2017,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The status of a service order.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.intent</td>
@@ -1838,6 +2039,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The kind of service request.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.code</td>
@@ -1851,6 +2059,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestKA'), 'obligation', do
     </td>
     <td title="Version is not explicitly stated, which means it is fixed to the version provided in this specification">&#x1F4E6;0.4.0</td>
     <td>This IG</td>
+    <td></td>
   </tr>
 </table>
 
@@ -2242,7 +2451,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">1..1</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></td>
-<td style="" class="hierarchy xhtCellBorder0">Description of requested service / indications (SC-013)</td></tr>
+<td style="" class="hierarchy xhtCellBorder0">Clinical Details (SC-013)</td></tr>
 <tr fhir="generated-heirarchy" id="sa-a39." class="xhtRowBorder0 xhtRowEven" data-fhir="generated-heirarchy"><td role="rowheader" style="background-image: url(tbl_bck10.png)" class="hierarchy xhtCellBorder0 xhtCellNoWrap"><img src="tbl_spacer.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="tbl_vjoin.png" alt="" style="background-color: inherit" class="hierarchy"/><img src="icon_primitive.png" alt="" style="background-color: white; background-color: inherit" title="Primitive Data Type" class="hierarchy"/> <span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only">ServiceRequest.</span><a no-external="true" href="StructureDefinition-acc-hti-servicerequest-definitions.html#ServiceRequest.patientInstruction" title="Instructions in terms that are understood by the patient or consumer." data-no-external="true">patientInstruction</a><a name="sa-ServiceRequest.patientInstruction"> </a></td>
 <td style="" class="hierarchy xhtCellBorder0"><span aria-hidden="true" style="padding-left: 3px; padding-right: 3px; color: black; background-color: white" title="This element is included in summaries">Σ</span><span style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0" class="sr-only"> This element is included in summaries. </span></td>
 <td style="" class="hierarchy xhtCellBorder0">0..1</td>
@@ -2253,7 +2462,7 @@ Modifier extensions SHALL NOT change the meaning of any elements on Resource or 
 <td style="" class="hierarchy xhtCellBorder0">0..*</td>
 <td style="" class="hierarchy xhtCellBorder0"><a href="http://hl7.org/fhir/R4/references.html">Reference</a>(<a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a>)</td>
 <td style="" class="hierarchy xhtCellBorder0">Request provenance<br/></td></tr>
-<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // f978343d-263e-4df1-884e-1c6f649943ec
+<tr fhir="generated-heirarchy" data-fhir="generated-heirarchy"><td colspan="5" class="hierarchy"><br/><a href="https://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#table-views" title="Legend for this format"><img src="https://hl7.org/fhir/R4/help16.png" alt="doco" style="background-color: inherit"/> Documentation for this format</a></td></tr><script type="text/javascript">  // 45774276-1ad4-43ae-b0b7-754ce8cd0291
 document.getElementById('cbacc-hti-servicerequestSA-binding').checked = 'false' != localStorage.getItem('ht-table-states-binding');
 filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'binding', document.getElementById('cbacc-hti-servicerequestSA-binding').checked, document.getElementById('ppacc-hti-servicerequestSA'));
 document.getElementById('cbacc-hti-servicerequestSA-constraint').checked = 'false' != localStorage.getItem('ht-table-states-constraint');
@@ -2283,6 +2492,9 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <b>Source</b>
     </td>
+    <td>
+      <b>Documentation</b>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.language</td>
@@ -2297,6 +2509,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A human language.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -2313,6 +2532,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Identifies the purpose for this identifier, if known .</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.identifier:claimNumber.​type</td>
@@ -2327,6 +2553,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -2343,6 +2576,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>The status of a service order.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.intent</td>
@@ -2357,6 +2597,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is explicitly stated to be 4.0.1">&#x1F4CD;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>The kind of service request.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -2373,6 +2620,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Classification of the requested service.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.priority</td>
@@ -2388,6 +2642,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Identifies the level of importance to be assigned to actioning the request.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.code</td>
@@ -2401,6 +2662,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     </td>
     <td title="Version is not explicitly stated, which means it is fixed to the version provided in this specification">&#x1F4E6;0.4.0</td>
     <td>This IG</td>
+    <td></td>
   </tr>
   <tr>
     <td>ServiceRequest.orderDetail</td>
@@ -2415,6 +2677,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Codified order entry details which are based on order context.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -2431,6 +2700,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>A coded concept identifying the pre-condition that should hold prior to performing a procedure.  For example "pain", "on flare-up", etc.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.performerType</td>
@@ -2445,6 +2721,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Indicates specific responsibility of an individual within the care team, such as "Primary physician", "Team coordinator", "Caregiver", etc.</p>
+
+
+      </div>
     </td>
   </tr>
   <tr>
@@ -2461,6 +2744,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="http://terminology.hl7.org/5.5.0">THO v5.5</a>
     </td>
+    <td>
+      <div>
+        <p>A location type where services are delivered.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.reasonCode</td>
@@ -2476,6 +2766,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
     </td>
+    <td>
+      <div>
+        <p>Diagnosis or problem codes justifying the reason for requesting the service investigation.</p>
+
+
+      </div>
+    </td>
   </tr>
   <tr>
     <td>ServiceRequest.bodySite</td>
@@ -2490,6 +2787,13 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
     <td title="Version is not explicitly stated, which means it is fixed to 4.0.1, the version found through the package references">&#x1F4E6;4.0.1</td>
     <td>
       <a href="https://hl7.org/fhir/R4/">FHIR Std.</a>
+    </td>
+    <td>
+      <div>
+        <p>Codes describing anatomical locations. May include laterality.</p>
+
+
+      </div>
     </td>
   </tr>
 </table>
@@ -2624,7 +2928,7 @@ filterDesc(document.getElementById('acc-hti-servicerequestSA'), 'obligation', do
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.authorReference" title="The individual responsible for making the annotation" class="dict"><span style="text-decoration: underline">authorReference</span></a>" : {<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/references.html#Reference">Reference</a></span>(<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/practitioner.html">Practitioner</a></span>)}, <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Individual responsible for the annotation</span>
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.authorString" title="The individual responsible for making the annotation" class="dict"><span style="text-decoration: underline">authorString</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Individual responsible for the annotation</span>
       "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.time" title="Indicates when this particular annotation was made" class="dict"><span style="text-decoration: underline">time</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#dateTime">dateTime</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">When the annotation was made</span>
-      "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.text" title="The text of the annotation in markdown format" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Description of requested service / indications (SC-013)</span>
+      "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.note.text" title="The text of the annotation in markdown format" class="dict"><span style="text-decoration: underline">text</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#markdown">markdown</a></span>&gt;", <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: brown" title="This element is required"><b>R!</b></span> <span style="color: navy; opacity: 0.8">Clinical Details (SC-013)</span>
     }],
     "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.patientInstruction" title="Instructions in terms that are understood by the patient or consumer" class="dict"><span style="text-decoration: underline">patientInstruction</span></a>" : "&lt;<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/datatypes.html#string">string</a></span>&gt;" <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Patient or consumer-oriented instructions</span>
     "<a href="StructureDefinition-acc-hti-servicerequest.html#ServiceRequest.relevantHistory" title="Key events in the history of the request" class="dict"><span style="text-decoration: underline">relevantHistory</span></a>" : [{<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/references.html#Reference">Reference</a></span>(<span style="color: darkgreen"><a href="http://hl7.org/fhir/R4/provenance.html">Provenance</a></span>)}], <span style="color: Gray">//</span> <span style="color: brown" title=""><b>C?</b></span> <span style="color: navy; opacity: 0.8">Request provenance</span>
@@ -2703,7 +3007,7 @@ Summary
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 18, 2026 01:01+0000">2026-11-18</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 25, 2026 00:09+0000">2026-11-25</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -11,7 +11,7 @@
   <name value="HTI"/>
   <title value="New Zealand ACC High Tech Imaging (HTI) Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-11-18T01:01:03+00:00"/>
+  <date value="2026-11-25T00:09:35+00:00"/>
   <publisher value="Accident Compensation Corporation"/>
   <contact>
     <name value="Accident Compensation Corporation"/>
@@ -495,17 +495,6 @@
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
-        <valueString value="StructureDefinition:extension"/>
-      </extension>
-      <reference>
-        <reference value="StructureDefinition/acc-hti-first-client-contact-attempt-date"/>
-      </reference>
-      <name value="First Client Contact Attempt Date"/>
-      <description value="Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable."/>
-      <exampleBoolean value="false"/>
-    </resource>
-    <resource>
-      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="ValueSet"/>
       </extension>
       <reference>
@@ -776,7 +765,7 @@
         <reference value="StructureDefinition/acc-hti-service-variance-reason"/>
       </reference>
       <name value="Service Variance Reason"/>
-      <description value="Coded reason the delivered procedure differs from the requested procedure (SC-031)."/>
+      <description value="Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure."/>
       <exampleBoolean value="false"/>
     </resource>
     <page>

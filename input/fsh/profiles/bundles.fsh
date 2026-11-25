@@ -57,6 +57,6 @@ Expression: "entry.resource.ofType(Procedure).where(status = 'not-done').exists(
 Severity: #error
 
 Invariant: hti-report-bundle-2
-Description: "A service variance reason is required when the delivered procedure code differs from the requested procedure code."
+Description: "A service variance reason is conditionally mandatory when the delivered procedure code differs from the requested procedure code."
 Expression: "(entry.resource.ofType(Procedure).code.coding.where(system='http://snomed.info/sct').code = entry.resource.ofType(ServiceRequest).code.coding.where(system='http://snomed.info/sct').code) or entry.resource.ofType(Procedure).extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason').exists()"
 Severity: #error

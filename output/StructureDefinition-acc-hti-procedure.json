@@ -459,7 +459,7 @@
       "path" : "Procedure.extension",
       "sliceName" : "serviceVarianceReason",
       "short" : "Service Variance Reason",
-      "definition" : "Coded reason the delivered procedure differs from the requested procedure (SC-031).",
+      "definition" : "Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure.",
       "min" : 0,
       "max" : "1",
       "base" : {

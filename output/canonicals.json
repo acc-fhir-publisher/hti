@@ -76,13 +76,6 @@
   "name" : "HtiDiagnosticReport"
 },
 {
-  "id" : "acc-hti-first-client-contact-attempt-date",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date",
-  "version" : "0.4.0",
-  "name" : "HtiFirstClientContactAttemptDate"
-},
-{
   "id" : "acc-hti-imaging-technique",
   "type" : "StructureDefinition",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique",

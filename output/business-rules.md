@@ -12,13 +12,12 @@ Rules from **FHIR Alignment v0.3**, except where marked **(IG)**: those are addi
 | | |
 | :--- | :--- |
 | hti-sr-1 | Referral decision date >= referral received date**(IG)** |
-| hti-srd-2 | First contact attempt date required when decline reason = client-not-contactable |
 | hti-proc-1 | statusReason absent iff status = completed |
 | hti-proc-2 | not-done reasons: client-did-not-attend, client-cancelled, supplier-cancelled, unable-to-contact-client, service-no-longer-required, infrastructure-issue, other |
 | hti-proc-3 | stopped reasons: contraindication, claustrophobia, infrastructure-issue, other |
 | hti-proc-7 | Accession number (type ACSN) required when status = completed |
 | hti-report-bundle-1 | DiagnosticReport absent iff Procedure.status = not-done |
-| hti-report-bundle-2 | Variance reason required when Procedure.code differs from ServiceRequest.code |
+| hti-report-bundle-2 | Variance reason conditionally mandatory when Procedure.code differs from ServiceRequest.code |
 | hti-date-not-in-future / hti-text-max-1000 | Dates not in the future; non-core description, adverse event and imaging technique max 1000 characters**(IG)** |
 | (cardinality) | Patient.name (official given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
 | (slices) | ACC Claim Number; ACC Vendor ID + HPI Organisation ID; ACC Provider ID + HPI CPN; ACC Facility ID + HPI Facility ID |

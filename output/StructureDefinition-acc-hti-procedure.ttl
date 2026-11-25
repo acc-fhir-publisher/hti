@@ -591,7 +591,7 @@
        fhir:ElementDefinition.path [ fhir:value "Procedure.extension" ] ;
        fhir:ElementDefinition.sliceName [ fhir:value "serviceVarianceReason" ] ;
        fhir:ElementDefinition.short [ fhir:value "Service Variance Reason" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "Coded reason the delivered procedure differs from the requested procedure (SC-031)." ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ] ;
        fhir:ElementDefinition.base [

@@ -11,13 +11,6 @@
       ]
     },
     {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date",
-      "title": "First Client Contact Attempt Date",
-      "types": [
-        "date"
-      ]
-    },
-    {
       "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique",
       "title": "Imaging Technique",
       "types": [
@@ -158,10 +151,6 @@
   "usage": {
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type": [
       "Procedure"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date": [
-      "Bundle.entry.resource",
-      "ServiceRequest"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-imaging-technique": [
       "Bundle.entry.resource",

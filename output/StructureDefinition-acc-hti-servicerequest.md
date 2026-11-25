@@ -231,7 +231,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
     {
       "id" : "ServiceRequest.note.text",
       "path" : "ServiceRequest.note.text",
-      "short" : "Description of requested service / indications (SC-013)"
+      "short" : "Clinical Details (SC-013)"
     }]
   }
 }

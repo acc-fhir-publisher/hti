@@ -91,17 +91,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
-      "id" : "ServiceRequest",
-      "path" : "ServiceRequest",
-      "constraint" : [{
-        "key" : "hti-srd-2",
-        "severity" : "error",
-        "human" : "First client contact attempt date is required when the decline reason is 'client-not-contactable'.",
-        "expression" : "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason').value.coding.where(code='client-not-contactable').exists() implies extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date').exists()",
-        "source" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline"
-      }]
-    },
-    {
       "id" : "ServiceRequest.extension",
       "path" : "ServiceRequest.extension",
       "min" : 3
@@ -115,17 +104,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-servicereque
       "type" : [{
         "code" : "Extension",
         "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason"]
-      }]
-    },
-    {
-      "id" : "ServiceRequest.extension:firstClientContactAttemptDate",
-      "path" : "ServiceRequest.extension",
-      "sliceName" : "firstClientContactAttemptDate",
-      "min" : 0,
-      "max" : "1",
-      "type" : [{
-        "code" : "Extension",
-        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date"]
       }]
     },
     {

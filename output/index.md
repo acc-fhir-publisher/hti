@@ -8,7 +8,7 @@
 | | |
 | :--- | :--- |
 | *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.4.0 |
-| Draft as of 2026-11-18 | *Computable Name*:HTI |
+| Draft as of 2026-11-25 | *Computable Name*:HTI |
 
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
@@ -79,7 +79,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-18T01:01:03+00:00",
+  "date" : "2026-11-25T00:09:35+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -750,22 +750,6 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
     {
       "extension" : [{
         "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:extension"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-acc-hti-first-client-contact-attempt-date.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/acc-hti-first-client-contact-attempt-date"
-      },
-      "name" : "First Client Contact Attempt Date",
-      "description" : "Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
         "valueString" : "ValueSet"
       },
       {
@@ -1160,7 +1144,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-service-variance-reason"
       },
       "name" : "Service Variance Reason",
-      "description" : "Coded reason the delivered procedure differs from the requested procedure (SC-031).",
+      "description" : "Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure.",
       "exampleBoolean" : false
     }],
     "page" : {

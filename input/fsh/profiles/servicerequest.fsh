@@ -17,7 +17,7 @@ Description: "Common constraints for the HTI referral received by the supplier a
 * code from $hti-procedure-vs (required)
 * code ^short = "Requested procedure (SNOMED CT) (SC-012)"
 * note 1..1
-* note.text ^short = "Description of requested service / indications (SC-013)"
+* note.text ^short = "Clinical Details (SC-013)"
 * subject only Reference(HtiPatient)
 * requester 1..1
 * requester only Reference(HtiPractitioner)
@@ -54,11 +54,4 @@ Description: "An HTI referral declined by the supplier, with the decline reason.
 * insert Hti-Metadata
 * status ^short = "Required by FHIR; not used by ACC. Typically completed."
 * extension contains
-    $hti-referral-decline-reason named declineReason 1..1 and
-    $hti-first-client-contact-attempt-date named firstClientContactAttemptDate 0..1
-* obeys hti-srd-2
-
-Invariant: hti-srd-2
-Description: "First client contact attempt date is required when the decline reason is 'client-not-contactable'."
-Expression: "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason').value.coding.where(code='client-not-contactable').exists() implies extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date').exists()"
-Severity: #error
+    $hti-referral-decline-reason named declineReason 1..1

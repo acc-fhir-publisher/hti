@@ -33,7 +33,6 @@ These define constraints on FHIR data types for systems conforming to this imple
 | :--- | :--- |
 | [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2). |
 | [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md) | Description of a delivered non-core service (SC-029). |
-| [First Client Contact Attempt Date](StructureDefinition-acc-hti-first-client-contact-attempt-date.md) | Date the supplier first attempted to contact the client (SC-015). Required when the decline reason is client-not-contactable. |
 | [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md) | The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport. |
 | [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md) | Date the supplier made a decision on the referral (SC-016). |
 | [Referral Decline Reason](StructureDefinition-acc-hti-referral-decline-reason.md) | Coded reason the supplier declined the referral (SC-018). |
@@ -41,7 +40,7 @@ These define constraints on FHIR data types for systems conforming to this imple
 | [Report Comparison](StructureDefinition-acc-hti-report-comparison.md) | Comparison with previous imaging (SC-044). |
 | [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md) | Coded reason the report was provided outside the agreed timeframe (SC-039). |
 | [Report Findings](StructureDefinition-acc-hti-report-findings.md) | Body of the report describing what the radiologist observed (SC-045). |
-| [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md) | Coded reason the delivered procedure differs from the requested procedure (SC-031). |
+| [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md) | Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure. |
 
 ### Terminology: Value Sets 
 

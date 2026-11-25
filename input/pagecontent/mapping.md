@@ -11,9 +11,8 @@ Mapping of HTI fields to FHIR elements, following *FHIR Alignment v0.3* Appendix
 | SC-008 | Referral Received Date | Y | Y | ServiceRequest.extension[referralReceivedDate] |
 | SC-009 | Referring Provider ID | Y | Y | ServiceRequest.requester -> Practitioner.identifier[accProviderId] + [hpiPersonId] |
 | SC-012 | Requested Procedure | Y | Y | ServiceRequest.code (ACC HTI Procedure: SNOMED CT descendants of 363679005) |
-| SC-013 | Description of Requested Service | Y | Y | ServiceRequest.note.text |
+| SC-013 | Clinical Details | Y | Y | ServiceRequest.note.text |
 | SC-014 | Requested Side | - | - | n/a - procedure codes are site/laterality specific |
-| SC-015 | First client contact attempt date | - | Y | ServiceRequest.extension[firstClientContactAttemptDate] |
 | SC-016 | Referral Decision Date | Y | Y | ServiceRequest.extension[referralDecisionDate] |
 | SC-017 | Referral Outcome | - | - | Implied by bundle profile |
 | SC-018 | Decline Reason | - | Y | ServiceRequest.extension[declineReason] |
@@ -25,7 +24,7 @@ Mapping of HTI fields to FHIR elements, following *FHIR Alignment v0.3* Appendix
 | SC-029 | Delivered Non-Core Service Description | Y | - | Procedure.extension[nonCoreServiceDescription] |
 | SC-030 | Delivered Side | - | - | n/a - in procedure code |
 | - | Accession Number | Y | - | Procedure.identifier[accessionNumber] (type ACSN) |
-| SC-031 | Service Variance Reason | Y | - | Procedure.extension[serviceVarianceReason] |
+| SC-031 | Service Variance Reason (conditional) | Y | - | Procedure.extension[serviceVarianceReason] when Procedure.code differs from ServiceRequest.code |
 | SC-035 | Service Delivered Provider ID | Y | - | Procedure.performer.actor -> Practitioner |
 | SC-037 | Report Completed Date | Y | - | DiagnosticReport.issued |
 | SC-038 | Report Received Date | - | - | System-derived by ACC API |

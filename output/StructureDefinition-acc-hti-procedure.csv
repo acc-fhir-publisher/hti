@@ -33,7 +33,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Procedure.extension:serviceVarianceReason","Procedure.extension","serviceVarianceReason","","",0,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason]]} {[]}
-","Service Variance Reason","Coded reason the delivered procedure differs from the requested procedure (SC-031).","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+","Service Variance Reason","Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure.","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}","n/a","N/A"
 "Procedure.modifierExtension","Procedure.modifierExtension","","extensions

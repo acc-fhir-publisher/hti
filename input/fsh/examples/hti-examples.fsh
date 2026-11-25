@@ -172,7 +172,6 @@ InstanceOf: HtiServiceRequestDecline
 Usage: #inline
 * insert HtiSR(#completed, 2026-09-05)
 * extension[declineReason].valueCodeableConcept = $hti-referral-decline-reason-cs#client-not-contactable
-* extension[firstClientContactAttemptDate].valueDate = "2026-09-02"
 
 Instance: hti-referral-decline
 InstanceOf: HtiReferralDeclineBundle

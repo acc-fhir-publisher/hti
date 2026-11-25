@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Bundle xmlns="http://hl7.org/fhir">
-  <id value="7eb2db34-4173-4679-aaf8-b45539f391c3"/>
+  <id value="5fade3e5-70eb-4081-bfd0-9dc484bba350"/>
   <meta>
-    <lastUpdated value="2026-11-18T01:01:03.003+00:00"/>
+    <lastUpdated value="2026-11-25T00:09:35.217+00:00"/>
   </meta>
   <type value="collection"/>
   <entry>
@@ -200,8 +200,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:a9b0b7b7-cccc-4028-a4dc-509c6434b999"/>
-          <timestamp value="2026-11-18T01:02:27+00:00"/>
+          <identifier value="urn:uuid:ac419e98-450c-41cc-9933-413eca9510a0"/>
+          <timestamp value="2026-11-25T00:11:09+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -499,8 +499,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:bd43395b-1fe9-4366-a63d-1edd69d3a2d8"/>
-          <timestamp value="2026-11-18T01:02:27+00:00"/>
+          <identifier value="urn:uuid:437f3622-d62a-41f8-8eb4-2bd3eee092ff"/>
+          <timestamp value="2026-11-25T00:11:09+00:00"/>
           <total value="9"/>
           <offset value="0"/>
           <parameter>
@@ -682,8 +682,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:97c9ba99-c1dd-4c69-a1e8-e5c61d59c7d7"/>
-          <timestamp value="2026-11-18T01:02:27+00:00"/>
+          <identifier value="urn:uuid:f1072042-cdda-4a9b-8730-2475c0c8b9f2"/>
+          <timestamp value="2026-11-25T00:11:09+00:00"/>
           <total value="3"/>
           <offset value="0"/>
           <parameter>
@@ -13668,15 +13668,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241056007">241056007</a>
                 </td>
-                <td>Localisation mammography</td>
+                <td>Localization mammography</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241056007&quot;, &quot;display&quot;: &quot;Localisation mammography&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241056007&quot;, &quot;display&quot;: &quot;Localization mammography&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241056007&quot;/&gt;&lt;display value=&quot;Localisation mammography&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241056007&quot;/&gt;&lt;display value=&quot;Localization mammography&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -14808,15 +14808,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241243009">241243009</a>
                 </td>
-                <td>Angiography of coeliac artery, superior mesenteric artery and inferior mesenteric artery</td>
+                <td>Angiography of celiac artery, superior mesenteric artery and inferior mesenteric artery</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241243009&quot;, &quot;display&quot;: &quot;Angiography of coeliac artery, superior mesenteric artery and inferior mesenteric artery&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241243009&quot;, &quot;display&quot;: &quot;Angiography of celiac artery, superior mesenteric artery and inferior mesenteric artery&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241243009&quot;/&gt;&lt;display value=&quot;Angiography of coeliac artery, superior mesenteric artery and inferior mesenteric artery&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241243009&quot;/&gt;&lt;display value=&quot;Angiography of celiac artery, superior mesenteric artery and inferior mesenteric artery&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15588,15 +15588,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241307001">241307001</a>
                 </td>
-                <td>Radionuclide thrombus localisation study</td>
+                <td>Radionuclide thrombus localization study</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241307001&quot;, &quot;display&quot;: &quot;Radionuclide thrombus localisation study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241307001&quot;, &quot;display&quot;: &quot;Radionuclide thrombus localization study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241307001&quot;/&gt;&lt;display value=&quot;Radionuclide thrombus localisation study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241307001&quot;/&gt;&lt;display value=&quot;Radionuclide thrombus localization study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15748,15 +15748,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241322006">241322006</a>
                 </td>
-                <td>Radionuclide study for oesophageal transit time</td>
+                <td>Radionuclide study for esophageal transit time</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241322006&quot;, &quot;display&quot;: &quot;Radionuclide study for oesophageal transit time&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241322006&quot;, &quot;display&quot;: &quot;Radionuclide study for esophageal transit time&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241322006&quot;/&gt;&lt;display value=&quot;Radionuclide study for oesophageal transit time&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241322006&quot;/&gt;&lt;display value=&quot;Radionuclide study for esophageal transit time&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15768,15 +15768,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241323001">241323001</a>
                 </td>
-                <td>Study of oesophageal transit using radiolabelled fluid</td>
+                <td>Study of esophageal transit using radiolabeled fluid</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241323001&quot;, &quot;display&quot;: &quot;Study of oesophageal transit using radiolabelled fluid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241323001&quot;, &quot;display&quot;: &quot;Study of esophageal transit using radiolabeled fluid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241323001&quot;/&gt;&lt;display value=&quot;Study of oesophageal transit using radiolabelled fluid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241323001&quot;/&gt;&lt;display value=&quot;Study of esophageal transit using radiolabeled fluid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15788,15 +15788,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241324007">241324007</a>
                 </td>
-                <td>Study of oesophageal transit using radiolabelled solid</td>
+                <td>Study of esophageal transit using radiolabeled solid</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241324007&quot;, &quot;display&quot;: &quot;Study of oesophageal transit using radiolabelled solid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241324007&quot;, &quot;display&quot;: &quot;Study of esophageal transit using radiolabeled solid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241324007&quot;/&gt;&lt;display value=&quot;Study of oesophageal transit using radiolabelled solid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241324007&quot;/&gt;&lt;display value=&quot;Study of esophageal transit using radiolabeled solid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15808,15 +15808,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241325008">241325008</a>
                 </td>
-                <td>Study of oesophageal transit using both radiolabelled fluid and solid</td>
+                <td>Study of esophageal transit using both radiolabeled fluid and solid</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241325008&quot;, &quot;display&quot;: &quot;Study of oesophageal transit using both radiolabelled fluid and solid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241325008&quot;, &quot;display&quot;: &quot;Study of esophageal transit using both radiolabeled fluid and solid&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241325008&quot;/&gt;&lt;display value=&quot;Study of oesophageal transit using both radiolabelled fluid and solid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241325008&quot;/&gt;&lt;display value=&quot;Study of esophageal transit using both radiolabeled fluid and solid&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15828,15 +15828,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241328005">241328005</a>
                 </td>
-                <td>Radionuclide gastro-oesophageal reflux study</td>
+                <td>Radionuclide gastro-esophageal reflux study</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241328005&quot;, &quot;display&quot;: &quot;Radionuclide gastro-oesophageal reflux study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241328005&quot;, &quot;display&quot;: &quot;Radionuclide gastro-esophageal reflux study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241328005&quot;/&gt;&lt;display value=&quot;Radionuclide gastro-oesophageal reflux study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241328005&quot;/&gt;&lt;display value=&quot;Radionuclide gastro-esophageal reflux study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15868,15 +15868,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241330007">241330007</a>
                 </td>
-                <td>Radionuclide study of oesophageal reflux of bile</td>
+                <td>Radionuclide study of esophageal reflux of bile</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241330007&quot;, &quot;display&quot;: &quot;Radionuclide study of oesophageal reflux of bile&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241330007&quot;, &quot;display&quot;: &quot;Radionuclide study of esophageal reflux of bile&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241330007&quot;/&gt;&lt;display value=&quot;Radionuclide study of oesophageal reflux of bile&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241330007&quot;/&gt;&lt;display value=&quot;Radionuclide study of esophageal reflux of bile&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15928,15 +15928,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241333009">241333009</a>
                 </td>
-                <td>Measuring permeability of small intestine using radiolabelled serum proteins</td>
+                <td>Measuring permeability of small intestine using radiolabeled serum proteins</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241333009&quot;, &quot;display&quot;: &quot;Measuring permeability of small intestine using radiolabelled serum proteins&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241333009&quot;, &quot;display&quot;: &quot;Measuring permeability of small intestine using radiolabeled serum proteins&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241333009&quot;/&gt;&lt;display value=&quot;Measuring permeability of small intestine using radiolabelled serum proteins&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241333009&quot;/&gt;&lt;display value=&quot;Measuring permeability of small intestine using radiolabeled serum proteins&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -15948,15 +15948,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241334003">241334003</a>
                 </td>
-                <td>Measuring permeability of small intestine using radiolabelled macromolecules</td>
+                <td>Measuring permeability of small intestine using radiolabeled macromolecules</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241334003&quot;, &quot;display&quot;: &quot;Measuring permeability of small intestine using radiolabelled macromolecules&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241334003&quot;, &quot;display&quot;: &quot;Measuring permeability of small intestine using radiolabeled macromolecules&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241334003&quot;/&gt;&lt;display value=&quot;Measuring permeability of small intestine using radiolabelled macromolecules&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241334003&quot;/&gt;&lt;display value=&quot;Measuring permeability of small intestine using radiolabeled macromolecules&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -16168,15 +16168,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241352003">241352003</a>
                 </td>
-                <td>Splenic study with radiolabelled denatured red cells</td>
+                <td>Splenic study with radiolabeled denatured red cells</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241352003&quot;, &quot;display&quot;: &quot;Splenic study with radiolabelled denatured red cells&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241352003&quot;, &quot;display&quot;: &quot;Splenic study with radiolabeled denatured red cells&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241352003&quot;/&gt;&lt;display value=&quot;Splenic study with radiolabelled denatured red cells&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241352003&quot;/&gt;&lt;display value=&quot;Splenic study with radiolabeled denatured red cells&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -16588,15 +16588,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241395004">241395004</a>
                 </td>
-                <td>Radionuclide adrenal study with kidney localisation</td>
+                <td>Radionuclide adrenal study with kidney localization</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241395004&quot;, &quot;display&quot;: &quot;Radionuclide adrenal study with kidney localisation&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241395004&quot;, &quot;display&quot;: &quot;Radionuclide adrenal study with kidney localization&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241395004&quot;/&gt;&lt;display value=&quot;Radionuclide adrenal study with kidney localisation&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241395004&quot;/&gt;&lt;display value=&quot;Radionuclide adrenal study with kidney localization&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -16728,15 +16728,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241411006">241411006</a>
                 </td>
-                <td>Tc99m mixed leucocyte study</td>
+                <td>Tc99m mixed leukocyte study</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241411006&quot;, &quot;display&quot;: &quot;Tc99m mixed leucocyte study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241411006&quot;, &quot;display&quot;: &quot;Tc99m mixed leukocyte study&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241411006&quot;/&gt;&lt;display value=&quot;Tc99m mixed leucocyte study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241411006&quot;/&gt;&lt;display value=&quot;Tc99m mixed leukocyte study&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -16948,15 +16948,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241443006">241443006</a>
                 </td>
-                <td>PET study for localisation of tumour</td>
+                <td>PET study for localization of tumor</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241443006&quot;, &quot;display&quot;: &quot;PET study for localisation of tumour&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241443006&quot;, &quot;display&quot;: &quot;PET study for localization of tumor&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241443006&quot;/&gt;&lt;display value=&quot;PET study for localisation of tumour&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241443006&quot;/&gt;&lt;display value=&quot;PET study for localization of tumor&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -16988,15 +16988,15 @@
                 <td style="white-space:nowrap">  
                   <a href="http://snomed.info/id/241445004">241445004</a>
                 </td>
-                <td>PET study for tumour uptake of methionine</td>
+                <td>PET study for tumor uptake of methionine</td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241445004&quot;, &quot;display&quot;: &quot;PET study for tumour uptake of methionine&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="{&quot;system&quot;: &quot;http://snomed.info/sct&quot;, &quot;version&quot;: &quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;, &quot;code&quot;: &quot;241445004&quot;, &quot;display&quot;: &quot;PET study for tumor uptake of methionine&quot;}" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
                 <td>
                   <span class="copy-text-inline">
-                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241445004&quot;/&gt;&lt;display value=&quot;PET study for tumour uptake of methionine&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
+                    <button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://snomed.info/sct&quot;/&gt;&lt;version value=&quot;http://snomed.info/sct/900000000000207008/version/20260701&quot;/&gt;&lt;code value=&quot;241445004&quot;/&gt;&lt;display value=&quot;PET study for tumor uptake of methionine&quot;/&gt;&lt;/coding&gt;" title="Click to Copy as Coding" class="btn-copy" aria-label="copy"> </button>
                   </span>
                 </td>
               </tr>
@@ -20785,8 +20785,8 @@
           <extension url="http://hl7.org/fhir/StructureDefinition/valueset-unclosed">
             <valueBoolean value="true"/>
           </extension>
-          <identifier value="urn:uuid:6117d740-9ea0-40f4-8221-94e244b589c3"/>
-          <timestamp value="2026-11-18T01:02:27.708Z"/>
+          <identifier value="urn:uuid:0edffdbb-5df1-4613-bd92-03affa39bff6"/>
+          <timestamp value="2026-11-25T00:11:09.813Z"/>
           <total value="7564"/>
           <offset value="0"/>
           <parameter>
@@ -24041,7 +24041,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241056007"/>
-            <display value="Localisation mammography"/>
+            <display value="Localization mammography"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24326,7 +24326,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241243009"/>
-            <display value="Angiography of coeliac artery, superior mesenteric artery and inferior mesenteric artery"/>
+            <display value="Angiography of celiac artery, superior mesenteric artery and inferior mesenteric artery"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24521,7 +24521,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241307001"/>
-            <display value="Radionuclide thrombus localisation study"/>
+            <display value="Radionuclide thrombus localization study"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24561,27 +24561,27 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241322006"/>
-            <display value="Radionuclide study for oesophageal transit time"/>
+            <display value="Radionuclide study for esophageal transit time"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241323001"/>
-            <display value="Study of oesophageal transit using radiolabelled fluid"/>
+            <display value="Study of esophageal transit using radiolabeled fluid"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241324007"/>
-            <display value="Study of oesophageal transit using radiolabelled solid"/>
+            <display value="Study of esophageal transit using radiolabeled solid"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241325008"/>
-            <display value="Study of oesophageal transit using both radiolabelled fluid and solid"/>
+            <display value="Study of esophageal transit using both radiolabeled fluid and solid"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241328005"/>
-            <display value="Radionuclide gastro-oesophageal reflux study"/>
+            <display value="Radionuclide gastro-esophageal reflux study"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24591,7 +24591,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241330007"/>
-            <display value="Radionuclide study of oesophageal reflux of bile"/>
+            <display value="Radionuclide study of esophageal reflux of bile"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24606,12 +24606,12 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241333009"/>
-            <display value="Measuring permeability of small intestine using radiolabelled serum proteins"/>
+            <display value="Measuring permeability of small intestine using radiolabeled serum proteins"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241334003"/>
-            <display value="Measuring permeability of small intestine using radiolabelled macromolecules"/>
+            <display value="Measuring permeability of small intestine using radiolabeled macromolecules"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24666,7 +24666,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241352003"/>
-            <display value="Splenic study with radiolabelled denatured red cells"/>
+            <display value="Splenic study with radiolabeled denatured red cells"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24771,7 +24771,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241395004"/>
-            <display value="Radionuclide adrenal study with kidney localisation"/>
+            <display value="Radionuclide adrenal study with kidney localization"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24806,7 +24806,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241411006"/>
-            <display value="Tc99m mixed leucocyte study"/>
+            <display value="Tc99m mixed leukocyte study"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24861,7 +24861,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241443006"/>
-            <display value="PET study for localisation of tumour"/>
+            <display value="PET study for localization of tumor"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -24871,7 +24871,7 @@
           <contains>
             <system value="http://snomed.info/sct"/>
             <code value="241445004"/>
-            <display value="PET study for tumour uptake of methionine"/>
+            <display value="PET study for tumor uptake of methionine"/>
           </contains>
           <contains>
             <system value="http://snomed.info/sct"/>
@@ -26011,8 +26011,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:80194efb-5a8e-44fd-adcf-a984c44b6fb2"/>
-          <timestamp value="2026-11-18T01:02:28+00:00"/>
+          <identifier value="urn:uuid:fbebb6fb-d3fc-42e8-92d8-9f7119ce86b6"/>
+          <timestamp value="2026-11-25T00:11:10+00:00"/>
           <total value="7"/>
           <offset value="0"/>
           <parameter>
@@ -26226,8 +26226,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:f49889b6-bcf5-460c-ac3f-2fcdc7dd9a84"/>
-          <timestamp value="2026-11-18T01:02:28+00:00"/>
+          <identifier value="urn:uuid:6722b4c7-e80c-48d8-a99d-3727fc867651"/>
+          <timestamp value="2026-11-25T00:11:10+00:00"/>
           <total value="5"/>
           <offset value="0"/>
           <parameter>
@@ -26347,8 +26347,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:41e73a7b-49d9-4d82-bc88-bc62d760e269"/>
-          <timestamp value="2026-11-18T01:02:28+00:00"/>
+          <identifier value="urn:uuid:38cb92a4-f36c-4368-8563-d14f7ac675d7"/>
+          <timestamp value="2026-11-25T00:11:10+00:00"/>
           <total value="1"/>
           <offset value="0"/>
           <parameter>
@@ -26553,8 +26553,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:90497ffa-587d-427e-9c13-14ddd40acf1f"/>
-          <timestamp value="2026-11-18T01:02:28+00:00"/>
+          <identifier value="urn:uuid:9506e20b-2e80-4f25-94b6-f3a656936bd1"/>
+          <timestamp value="2026-11-25T00:11:10+00:00"/>
           <total value="6"/>
           <offset value="0"/>
           <parameter>
@@ -26742,8 +26742,8 @@
         <experimental value="true"/>
         <date value="2026-11-18"/>
         <expansion>
-          <identifier value="urn:uuid:21a57058-bc5c-4523-a138-8272bb8e4b8f"/>
-          <timestamp value="2026-11-18T01:02:28+00:00"/>
+          <identifier value="urn:uuid:82461a07-cf66-406c-be07-b458291ae669"/>
+          <timestamp value="2026-11-25T00:11:10+00:00"/>
           <total value="4"/>
           <offset value="0"/>
           <parameter>

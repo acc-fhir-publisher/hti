@@ -12,7 +12,7 @@
 | Draft as of 2026-11-18 | *Computable Name*:HtiServiceVarianceReason |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
-Coded reason the delivered procedure differs from the requested procedure (SC-031).
+Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure.
 
 **Context of Use**
 
@@ -68,7 +68,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-vari
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Coded reason the delivered procedure differs from the requested procedure (SC-031).",
+  "description" : "Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -90,7 +90,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-service-vari
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Service Variance Reason",
-      "definition" : "Coded reason the delivered procedure differs from the requested procedure (SC-031)."
+      "definition" : "Coded reason for a difference between the delivered and requested procedures (SC-031). Conditionally mandatory when the delivered procedure differs from the requested procedure."
     },
     {
       "id" : "Extension.extension",
