@@ -8,9 +8,9 @@
     "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.",
     "uses" : {
     },
-    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
     "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
-    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason"
+    "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason"
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
@@ -101,10 +101,10 @@
     "description" : "All possible sources of information",
     "uses" : {
     },
-    "https://nzhts.digital.health.nz/fhir/ValueSet/date-of-birth-source-code" : "Date of birth information source",
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code" : "Death date Information Source",
-    "https://nzhts.digital.health.nz/fhir/ValueSet/country-of-birth-source-code" : "Country of birth information source",
     "https://nzhts.digital.health.nz/fhir/ValueSet/name-source-code" : "Name Information Source",
+    "https://nzhts.digital.health.nz/fhir/ValueSet/country-of-birth-source-code" : "Country of birth information source",
+    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code" : "Death date Information Source",
+    "https://nzhts.digital.health.nz/fhir/ValueSet/date-of-birth-source-code" : "Date of birth information source",
     "https://nzhts.digital.health.nz/fhir/ValueSet/nz-citizenship-source-code" : "NZ Citizenship Information Source"
   },
   {

@@ -1,16 +1,17 @@
 {
   "resourceType" : "ImplementationGuide",
   "id" : "hl7.org.nz.fhir.ig.hti",
+  "language" : "en",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name=\"hl7.org.nz.fhir.ig.hti\"> </a><a name=\"hchl7.org.nz.fhir.ig.hti\"> </a><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).</p>\n</div></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide hl7.org.nz.fhir.ig.hti</b></p><a name=\"hl7.org.nz.fhir.ig.hti\"> </a><a name=\"hchl7.org.nz.fhir.ig.hti\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\">Language: en</p></div><h2>HTI</h2><p>The official URL for this implementation guide is: </p><pre>http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti</pre><div><p>FHIR R4 implementation guide for High Tech Imaging (HTI) submissions to ACC (HTI Report and HTI Referral Decline).</p>\n</div></div>"
   },
   "url" : "http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti",
   "version" : "0.4.0",
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-29T23:20:19+00:00",
+  "date" : "2026-11-30T01:51:09+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -149,7 +150,7 @@
       },
       {
         "url" : "value",
-        "valueString" : "en-NZ"
+        "valueString" : "en"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },
@@ -403,6 +404,50 @@
       {
         "url" : "value",
         "valueString" : "true"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-ttl"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-ttl-html"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-xml"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
+      }],
+      "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
+    },
+    {
+      "extension" : [{
+        "url" : "code",
+        "valueCode" : "wantGen-xml-html"
+      },
+      {
+        "url" : "value",
+        "valueString" : "false"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     }],
@@ -1043,81 +1088,45 @@
       "exampleBoolean" : false
     }],
     "page" : {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-        "valueUrl" : "toc.html"
-      }],
       "nameUrl" : "toc.html",
       "title" : "Table of Contents",
       "generation" : "html",
       "page" : [{
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "index.html"
-        }],
         "nameUrl" : "index.html",
         "title" : "IG Home",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "usecases.html"
-        }],
         "nameUrl" : "usecases.html",
         "title" : "Submission Types",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "profiles.html"
-        }],
         "nameUrl" : "profiles.html",
         "title" : "Profiles",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "mapping.html"
-        }],
         "nameUrl" : "mapping.html",
         "title" : "Business-to-FHIR Mapping",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "business-rules.html"
-        }],
         "nameUrl" : "business-rules.html",
         "title" : "Business Rules & Validation",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "terminology.html"
-        }],
         "nameUrl" : "terminology.html",
         "title" : "Terminology",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "identifiers.html"
-        }],
         "nameUrl" : "identifiers.html",
         "title" : "Identifiers",
         "generation" : "markdown"
       },
       {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-page-name",
-          "valueUrl" : "open-issues.html"
-        }],
         "nameUrl" : "open-issues.html",
         "title" : "Open Issues",
         "generation" : "markdown"

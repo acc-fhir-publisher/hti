@@ -1,93 +1,93 @@
-# hl7.org.nz.fhir.ig.hti#0.4.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide
+# hl7.org.nz.fhir.ig.hti#0.4.0: New Zealand ACC High Tech Imaging (HTI) Implementation Guide(en)
 
 ## Pages
 
-* [IG Home](index.md)
-* [Identifiers](identifiers.md)
-* [Open Issues](open-issues.md)
-* [Business Rules & Validation](business-rules.md)
-* [Business-to-FHIR Mapping](mapping.md)
-* [Profiles](profiles.md)
-* [Terminology](terminology.md)
-* [Artifacts Summary](artifacts.md)
-* [Submission Types](usecases.md)
+* [IG Home](en/index.md)
+* [Identifiers](en/identifiers.md)
+* [Open Issues](en/open-issues.md)
+* [Business Rules & Validation](en/business-rules.md)
+* [Business-to-FHIR Mapping](en/mapping.md)
+* [Profiles](en/profiles.md)
+* [Terminology](en/terminology.md)
+* [Artifacts Summary](en/artifacts.md)
+* [Submission Types](en/usecases.md)
 
 ## Resources
 
 ### CodeSystems
 
-* [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md)
-* [HTI Referral Decline Reason](CodeSystem-acc-hti-referral-decline-reason.md)
-* [HTI Report Delay Reason](CodeSystem-acc-hti-report-delay-reason.md)
-* [HTI Report Type](CodeSystem-acc-hti-report-type.md)
-* [HTI Service Variance Reason](CodeSystem-acc-hti-service-variance-reason.md)
+* [HTI Procedure Status Reason](en/CodeSystem-acc-hti-procedure-status-reason.md)
+* [HTI Referral Decline Reason](en/CodeSystem-acc-hti-referral-decline-reason.md)
+* [HTI Report Delay Reason](en/CodeSystem-acc-hti-report-delay-reason.md)
+* [HTI Report Type](en/CodeSystem-acc-hti-report-type.md)
+* [HTI Service Variance Reason](en/CodeSystem-acc-hti-service-variance-reason.md)
 
 ### ValueSets
 
-* [HTI Not-Done Reason](ValueSet-acc-hti-not-done-reason.md)
-* [HTI Procedure Status Reason](ValueSet-acc-hti-procedure-status-reason.md)
-* [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md)
-* [ACC HTI Procedure](ValueSet-acc-hti-procedure.md)
-* [HTI Referral Decline Reason](ValueSet-acc-hti-referral-decline-reason.md)
-* [HTI Report Delay Reason](ValueSet-acc-hti-report-delay-reason.md)
-* [HTI Report Type](ValueSet-acc-hti-report-type.md)
-* [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.md)
-* [HTI Stopped Reason](ValueSet-acc-hti-stopped-reason.md)
+* [HTI Not-Done Reason](en/ValueSet-acc-hti-not-done-reason.md)
+* [HTI Procedure Status Reason](en/ValueSet-acc-hti-procedure-status-reason.md)
+* [HTI Procedure Status](en/ValueSet-acc-hti-procedure-status.md)
+* [ACC HTI Procedure](en/ValueSet-acc-hti-procedure.md)
+* [HTI Referral Decline Reason](en/ValueSet-acc-hti-referral-decline-reason.md)
+* [HTI Report Delay Reason](en/ValueSet-acc-hti-report-delay-reason.md)
+* [HTI Report Type](en/ValueSet-acc-hti-report-type.md)
+* [HTI Service Variance Reason](en/ValueSet-acc-hti-service-variance-reason.md)
+* [HTI Stopped Reason](en/ValueSet-acc-hti-stopped-reason.md)
 
 ### Complex-type Profiles
 
-* [NHI Address](StructureDefinition-NhiAddress.md)
+* [NHI Address](en/StructureDefinition-NhiAddress.md)
 
 ### Resource Profiles
 
-* [HPI Location](StructureDefinition-HPILocation.md)
-* [HPI Organization](StructureDefinition-HPIOrganization.md)
-* [HPI Practitioner](StructureDefinition-HPIPractitioner.md)
-* [NHI Patient](StructureDefinition-NhiPatient.md)
-* [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md)
-* [ACC HTI Facility](StructureDefinition-acc-hti-location.md)
-* [ACC HTI Supplier Organization](StructureDefinition-acc-hti-organization.md)
-* [ACC HTI Patient](StructureDefinition-acc-hti-patient.md)
-* [ACC HTI Practitioner](StructureDefinition-acc-hti-practitioner.md)
-* [ACC HTI Procedure](StructureDefinition-acc-hti-procedure.md)
-* [ACC HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.md)
-* [ACC HTI Report Bundle](StructureDefinition-acc-hti-report-bundle.md)
-* [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md)
-* [ACC HTI ServiceRequest - Report](StructureDefinition-acc-hti-servicerequest-report.md)
-* [ACC HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.md)
+* [HPI Location](en/StructureDefinition-HPILocation.md)
+* [HPI Organization](en/StructureDefinition-HPIOrganization.md)
+* [HPI Practitioner](en/StructureDefinition-HPIPractitioner.md)
+* [NHI Patient](en/StructureDefinition-NhiPatient.md)
+* [ACC HTI DiagnosticReport](en/StructureDefinition-acc-hti-diagnosticreport.md)
+* [ACC HTI Facility](en/StructureDefinition-acc-hti-location.md)
+* [ACC HTI Supplier Organization](en/StructureDefinition-acc-hti-organization.md)
+* [ACC HTI Patient](en/StructureDefinition-acc-hti-patient.md)
+* [ACC HTI Practitioner](en/StructureDefinition-acc-hti-practitioner.md)
+* [ACC HTI Procedure](en/StructureDefinition-acc-hti-procedure.md)
+* [ACC HTI Referral Decline Bundle](en/StructureDefinition-acc-hti-referral-decline-bundle.md)
+* [ACC HTI Report Bundle](en/StructureDefinition-acc-hti-report-bundle.md)
+* [ACC HTI ServiceRequest - Referral Decline](en/StructureDefinition-acc-hti-servicerequest-decline.md)
+* [ACC HTI ServiceRequest - Report](en/StructureDefinition-acc-hti-servicerequest-report.md)
+* [ACC HTI ServiceRequest (base)](en/StructureDefinition-acc-hti-servicerequest.md)
 
 ### Extensions
 
-* [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md)
-* [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md)
-* [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md)
-* [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md)
-* [Referral Decline Reason](StructureDefinition-acc-hti-referral-decline-reason.md)
-* [Referral Received Date](StructureDefinition-acc-hti-referral-received-date.md)
-* [Report Comparison](StructureDefinition-acc-hti-report-comparison.md)
-* [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md)
-* [Report Findings](StructureDefinition-acc-hti-report-findings.md)
-* [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md)
-* [BirthPlace](StructureDefinition-birth-place.md)
-* [OriginalText](StructureDefinition-gender-original-text.md)
-* [NameUseExtra](StructureDefinition-name-use-extra.md)
-* [NhiAddressDerived](StructureDefinition-nhi-address-derived.md)
-* [NotValidatedAddressReason](StructureDefinition-not-validated-address-reason.md)
-* [NzAddressId](StructureDefinition-nz-address-id.md)
+* [Adverse Event Type](en/StructureDefinition-acc-hti-adverse-event-type.md)
+* [Imaging Technique](en/StructureDefinition-acc-hti-imaging-technique.md)
+* [Delivered Non-Core Service Description](en/StructureDefinition-acc-hti-non-core-service-description.md)
+* [Referral Decision Date](en/StructureDefinition-acc-hti-referral-decision-date.md)
+* [Referral Decline Reason](en/StructureDefinition-acc-hti-referral-decline-reason.md)
+* [Referral Received Date](en/StructureDefinition-acc-hti-referral-received-date.md)
+* [Report Comparison](en/StructureDefinition-acc-hti-report-comparison.md)
+* [Report Delay Reason](en/StructureDefinition-acc-hti-report-delay-reason.md)
+* [Report Findings](en/StructureDefinition-acc-hti-report-findings.md)
+* [Service Variance Reason](en/StructureDefinition-acc-hti-service-variance-reason.md)
+* [BirthPlace](en/StructureDefinition-birth-place.md)
+* [OriginalText](en/StructureDefinition-gender-original-text.md)
+* [NameUseExtra](en/StructureDefinition-name-use-extra.md)
+* [NhiAddressDerived](en/StructureDefinition-nhi-address-derived.md)
+* [NotValidatedAddressReason](en/StructureDefinition-not-validated-address-reason.md)
+* [NzAddressId](en/StructureDefinition-nz-address-id.md)
 
 ### ImplementationGuides
 
-* [New Zealand ACC High Tech Imaging (HTI) Implementation Guide](index.md)
+* [New Zealand ACC High Tech Imaging (HTI) Implementation Guide](en/ImplementationGuide-hl7.org.nz.fhir.ig.hti.md)
 
 ### NamingSystems
 
-* [AccFacilityId](NamingSystem-acc-facility-id.md)
-* [AccProviderId](NamingSystem-acc-provider-id.md)
-* [AccVendorId](NamingSystem-acc-vendor-id.md)
+* [AccFacilityId](en/NamingSystem-acc-facility-id.md)
+* [AccProviderId](en/NamingSystem-acc-provider-id.md)
+* [AccVendorId](en/NamingSystem-acc-vendor-id.md)
 
 ### Examples
 
-* [hti-referral-decline (Bundle)](Bundle-hti-referral-decline.md)
-* [hti-report-completed (Bundle)](Bundle-hti-report-completed.md)
-* [hti-report-not-done (Bundle)](Bundle-hti-report-not-done.md)
-* [hti-report-stopped (Bundle)](Bundle-hti-report-stopped.md)
+* [hti-referral-decline (Bundle)](en/Bundle-hti-referral-decline.md)
+* [hti-report-completed (Bundle)](en/Bundle-hti-report-completed.md)
+* [hti-report-not-done (Bundle)](en/Bundle-hti-report-not-done.md)
+* [hti-report-stopped (Bundle)](en/Bundle-hti-report-stopped.md)

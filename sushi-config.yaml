@@ -21,7 +21,7 @@ parameters:
   generate-version: r4
   excludettl: true
   excludexml: true
-  i18n-default-lang: en-NZ
+  i18n-default-lang: en
 
 dependencies:
   fhir.org.nz.ig.base:

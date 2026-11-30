@@ -1,10 +1,10 @@
 HTI : Validation Results
 =========================================
 
-err = 42, warn = 114, info = 93, broken links = 0
-IG Publisher Version: 3.0.5 Out of date - current version is 3.0.8
-Generated Sun Nov 29 23:22:40 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.ig.hti#0.4.0 (canonical = http://hl7.org.nz/fhir)
- Build Errors : 0 / 12 / 0
+err = 43, warn = 123, info = 93, broken links = 0
+IG Publisher Version: 3.0.8
+Generated Mon Nov 30 01:53:39 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.ig.hti#0.4.0 (canonical = http://hl7.org.nz/fhir)
+ Build Errors : 1 / 21 / 0
  /ig/fsh-generated/resources/Bundle-hti-referral-decline : 6 / 1 / 17
  /ig/fsh-generated/resources/Bundle-hti-report-completed : 13 / 1 / 37
  /ig/fsh-generated/resources/Bundle-hti-report-not-done : 10 / 1 / 26
@@ -40,7 +40,7 @@ Generated Sun Nov 29 23:22:40 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.i
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline : 0 / 1 / 3
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-report : 0 / 1 / 3
  /ig/fsh-generated/resources/ValueSet-acc-hti-not-done-reason : 0 / 1 / 1
- /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 0 / 1 / 2
+ /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 0 / 1 / 3
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status-reason : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-referral-decline-reason : 0 / 1 / 1
@@ -62,14 +62,24 @@ Generated Sun Nov 29 23:22:40 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.i
 </table>
 
 == n/a ==
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 176
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 8
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 12
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 20
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 16
-WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 12
+WARNING: ImplementationGuide: The IG's repository has 3 scripts or programs in sub-folders: acc-fhir-ig-authoring/scripts/extract_office.py, acc-fhir-ig-authoring/templates/docker-build.sh, input-cache/publisher.jar. The IG Publisher doesn't run them, but they arrive with every pull: don't run them unless you know what they do. Scripts and programs don't belong in an IG's repository
+ERROR: ImplementationGuide: The IG's repository has 4 scripts or programs in its root folder (/ig): _build.sh, build-publish.sh, docker-build.sh, publisher.jar. Scripts and programs don't belong in an IG's repository: they arrive with every pull, and people run them out of habit, so anyone who can change the repository can run code on the computer of everyone who builds the IG. Remove them from the repository (people who want them can get them from their source, and keep them out of the IG's repository). IMPORTANT: in a future version of the IG Publisher, the build will stop here, and the ci-build will refuse to build the IG. If you accept these as they are, you can say so now by running the IG Publisher with '-allow-committed-scripts' (recorded in /root/.fhir/fhir-settings.json, for this IG), and local builds will go on then (but not the ci-build). The IG Publisher doesn't check what they do: accepting them is your decision
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 175
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 9
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 8
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 7
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 11
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 19
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 15
+WARNING: /ig/output/en/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 11
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 175
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 9
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 8
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 109 column 7
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 111 column 11
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 112 column 19
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 113 column 15
+WARNING: /ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 115 column 11
 WARNING: 1: The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
 WARNING: 2: An HTML fragment from the set [cross-version-analysis.xhtml, cross-version-analysis-inline.xhtml] is not included anywhere in the produced implementation guide
 WARNING: 3: An HTML fragment from the set [dependency-table.xhtml, dependency-table-short.xhtml, dependency-table-nontech.xhtml] is not included anywhere in the produced implementation guide

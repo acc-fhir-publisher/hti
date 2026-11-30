@@ -113,10 +113,10 @@
     "https://standards.digital.health.nz/ns/country-code"],
     "uses" : {
     },
-    "StructureDefinition-NhiAddress.html" : "NHI Address",
     "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-birth-place.html" : "BirthPlace",
-    "StructureDefinition-HPILocation.html" : "HPI Location"
+    "StructureDefinition-HPILocation.html" : "HPI Location",
+    "StructureDefinition-NhiAddress.html" : "NHI Address",
+    "StructureDefinition-birth-place.html" : "BirthPlace"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/country-of-birth-source-code",
