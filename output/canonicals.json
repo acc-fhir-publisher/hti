@@ -83,20 +83,6 @@
   "name" : "HpiPractitioner"
 },
 {
-  "id" : "NhiAddress",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/NhiAddress",
-  "version" : "0.4.0",
-  "name" : "NhiAddress"
-},
-{
-  "id" : "NhiPatient",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/NhiPatient",
-  "version" : "0.4.0",
-  "name" : "NhiPatient"
-},
-{
   "id" : "acc-hti-adverse-event-type",
   "type" : "StructureDefinition",
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type",
@@ -242,48 +228,6 @@
   "url" : "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-report",
   "version" : "0.4.0",
   "name" : "HtiServiceRequestReport"
-},
-{
-  "id" : "birth-place",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/birth-place",
-  "version" : "0.4.0",
-  "name" : "BirthPlace"
-},
-{
-  "id" : "gender-original-text",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/gender-original-text",
-  "version" : "0.4.0",
-  "name" : "OriginalText"
-},
-{
-  "id" : "name-use-extra",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/name-use-extra",
-  "version" : "0.4.0",
-  "name" : "NameUseExtra"
-},
-{
-  "id" : "nhi-address-derived",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/nhi-address-derived",
-  "version" : "0.4.0",
-  "name" : "NhiAddressDerived"
-},
-{
-  "id" : "not-validated-address-reason",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/not-validated-address-reason",
-  "version" : "0.4.0",
-  "name" : "NotValidatedAddressReason"
-},
-{
-  "id" : "nz-address-id",
-  "type" : "StructureDefinition",
-  "url" : "http://hl7.org.nz/fhir/StructureDefinition/nz-address-id",
-  "version" : "0.4.0",
-  "name" : "NzAddressId"
 },
 {
   "id" : "acc-hti-not-done-reason",

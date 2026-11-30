@@ -8,7 +8,7 @@
 - [HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.html)
 
 ### Participants
-- [HTI Patient](StructureDefinition-acc-hti-patient.html) (NhiPatient; preferred name with given and family name required)
+- [HTI Patient](StructureDefinition-acc-hti-patient.html) (NzPatient; official given and family name required)
 - [HTI Organization](StructureDefinition-acc-hti-organization.html) (NZ base profile; HPI Organisation ID mandatory)
 - [HTI Practitioner](StructureDefinition-acc-hti-practitioner.html) (NZ base profile; HPI CPN mandatory)
 - [HTI Location](StructureDefinition-acc-hti-location.html) (NZ base profile; HPI Facility ID mandatory)

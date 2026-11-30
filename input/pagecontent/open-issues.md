@@ -12,15 +12,11 @@ The alignment document uses some R5 element/type names. This IG is FHIR R4 and u
 | `DiagnosticReport.conclusion` markdown | `string` |
 | `ServiceRequest.note.text` markdown | `string` |
 
-### New Zealand HPI and NHI profiles
+### New Zealand base profiles
 
-The HTI profiles inherit from the official HPI R4 profiles (`HPIOrganization`, `HPIPractitioner`, and `HPILocation`) from HPI IG release 1.4.10. The HPI IG is published as a website but is not available from the standard FHIR package registries, so the profile JSON resources are included in `input/resources` to make the dependency reproducible. The HTI profiles additionally require the ACC identifier slices.
+The HTI Organization, Practitioner and Location profiles inherit from the official HPI R4 profiles (`HPIOrganization`, `HPIPractitioner`, and `HPILocation`) from HPI IG release 1.4.10. The HPI IG is published as a website but is not available from the standard FHIR package registries, so the profile JSON resources are included in `input/resources` to make the dependency reproducible. The HTI profiles additionally require the ACC identifier slices.
 
-HTI Patient likewise inherits from the official `NhiPatient` profile from NHI IG release 1.6.5 (`hl7.org.nz.fhir.ig.nhi`), included in `input/resources` for the same reason, together with the NHI extensions and `NhiAddress` profile it references. As a result:
-
-- **Deviation from the alignment document:** the alignment document asks for an *official* name, but NhiPatient invariant `nhi-nz-pat-1` only allows `Patient.name.use` to be empty, `nickname`, `maiden` or `temp`. HTI Patient therefore follows NHI: the name used for Inbound Docs API mapping is the one marked with the `iso21090-preferred` extension (`true`), with `use` absent.
-- `Patient.name.given` is limited to two values (given name and other given names).
-- The `iso21090-preferred` extension is defined for `Address` and `ContactPoint` only in every release of the HL7 extensions package, but NhiPatient requires it on `HumanName`. The IG Publisher therefore reports the example patient as invalid, and every example bundle then fails its patient (and dependent) slice matching. These QA errors come from this upstream NHI defect (NHI's own example patients use the same encoding) and need to be raised with Health NZ. They are expected in this release and cannot be suppressed.
+HTI Patient inherits from `NzPatient` (`fhir.org.nz.ig.base`), not the NHI `NhiPatient` profile. NhiPatient requires the `iso21090-preferred` extension on `Patient.name`, but every release of the HL7 extensions package allows that extension only on `Address` and `ContactPoint`, so conformant patients fail validation. NhiPatient also does not allow `Patient.name.use = official`, which the alignment document requires.
 
 ### SNOMED CT edition
 

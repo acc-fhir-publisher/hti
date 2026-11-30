@@ -1,5 +1,5 @@
 Profile: HtiPatient
-Parent: $nhi-patient
+Parent: $nz-patient
 Id: acc-hti-patient
 Title: "ACC HTI Patient"
 Description: "The client receiving, or intended to receive, the HTI service. Provides NHI and/or date of birth for client and claim matching."
@@ -10,10 +10,9 @@ Description: "The client receiving, or intended to receive, the HTI service. Pro
 * birthDate ^short = "Client date of birth (SC-003)"
 * birthDate obeys hti-date-not-in-future
 * name 1..1
-* name ^short = "Client preferred name (NHI marks it with the preferred extension rather than use = official)"
-* name.extension[preferred].valueBoolean = true
+* name.use = #official
 * name.family 1..1
-* name.given 1..2
+* name.given 1..*
 
 
 Profile: HtiOrganization

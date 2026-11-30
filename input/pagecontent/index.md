@@ -7,7 +7,7 @@ It implements *SC HTI - FHIR Alignment and Profiling* **v0.4.0 (27 Nov 2026)**, 
 ### Scope
 - HTI Report and HTI Referral Decline submission bundles
 - Resource profiles, extensions, value sets and validation rules
-- NZ base (NhiPatient/HPIPractitioner/HPIOrganization/HPILocation) with mandatory NHI/HPI and ACC identifiers
+- NZ base NzPatient and HPI base profiles (HPIPractitioner/HPIOrganization/HPILocation) with NHI/HPI and mandatory ACC identifiers
 - Patient first name and last name for Inbound Docs API mapping
 
 ### Out of scope
@@ -27,8 +27,8 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 
 ### Changes in 0.4.0 (FHIR Alignment v0.4.0)
 - Renamed the HTI Exit submission/profile to HTI Report.
-- Patient now requires a name with given and family names for Inbound Docs API mapping.
-- Patient now inherits from the Health NZ `NhiPatient` profile; the name is marked as preferred (`iso21090-preferred`) instead of `use = official`.
+- Patient now requires an official name with given and family names for Inbound Docs API mapping.
+- Organization, Practitioner and Location now inherit from the HPI profiles.
 - Corrected bundle practitioner cardinalities and made the HPI identifier requirement explicit.
 
 ### Changes in 0.3.0 (FHIR Alignment v0.2)

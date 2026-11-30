@@ -113,46 +113,8 @@
     "https://standards.digital.health.nz/ns/country-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
     "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-NhiAddress.html" : "NHI Address",
-    "StructureDefinition-birth-place.html" : "BirthPlace"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/country-of-birth-source-code",
-    "version" : "20230401",
-    "status" : "draft",
-    "name" : "CountryofBirthInformationSource",
-    "title" : "Country of birth information source",
-    "description" : "",
-    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
-    "uses" : {
-    },
-    "StructureDefinition-birth-place.html" : "BirthPlace"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/date-of-birth-source-code",
-    "version" : "1.2",
-    "status" : "draft",
-    "name" : "Nhi_date_of_birth_source",
-    "title" : "Date of birth information source",
-    "description" : "A coded type for the source of information for a birth date",
-    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
-    "uses" : {
-    },
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code",
-    "version" : "1.0.0",
-    "status" : "active",
-    "name" : "DodInformationSource",
-    "title" : "Death date Information Source",
-    "description" : "The source from where the date of death was sourced",
-    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
-    "uses" : {
-    },
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/location-type-code",
@@ -176,20 +138,7 @@
     "systems" : ["https://standards.digital.health.nz/ns/name-prefix-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-source-code",
-    "version" : "1.3",
-    "status" : "draft",
-    "name" : "Nhi_name_source",
-    "title" : "Name Information Source",
-    "description" : "A coded type for the source of information for a person's name",
-    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
-    "uses" : {
-    },
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-suffix-code",
@@ -202,30 +151,6 @@
     "uses" : {
     },
     "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nhi-contact-point-system-code",
-    "version" : "4.0.1",
-    "status" : "draft",
-    "name" : "Nhi_contact_point_system_code",
-    "title" : "NHI contact point system",
-    "description" : "NHI Telecommunications form for contact point.",
-    "systems" : ["http://hl7.org/fhir/contact-point-system"],
-    "uses" : {
-    },
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
-  },
-  {
-    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nz-citizenship-source-code",
-    "version" : "20230401",
-    "status" : "active",
-    "name" : "NZCitizenshipInformationSource",
-    "title" : "NZ Citizenship Information Source",
-    "description" : "",
-    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
-    "uses" : {
-    },
-    "StructureDefinition-NhiPatient.html" : "NHI Patient"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/organisation-type-code",

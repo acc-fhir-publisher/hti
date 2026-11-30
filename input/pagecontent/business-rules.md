@@ -12,7 +12,7 @@ Rules from *FHIR Alignment v0.4.0*, except where marked *(IG)*: those are additi
 | hti-report-bundle-1 | DiagnosticReport absent iff Procedure.status = not-done |
 | hti-report-bundle-2 | Variance reason conditionally mandatory when Procedure.code differs from ServiceRequest.code |
 | hti-date-not-in-future / hti-text-max-1000 | Dates not in the future; non-core description, adverse event and imaging technique max 1000 characters *(IG)* |
-| (cardinality) | Patient.name (preferred, with given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
+| (cardinality) | Patient.name (official given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
 | (slices) | ACC Claim Number; ACC Vendor ID + HPI Organisation ID; ACC Provider ID + HPI CPN; ACC Facility ID + HPI Facility ID |
 
 ### Service completion mapping

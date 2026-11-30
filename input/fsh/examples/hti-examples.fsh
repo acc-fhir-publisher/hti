@@ -6,7 +6,7 @@ Usage: #inline
 * identifier[NHI].value = "ZZZ0016"
 * identifier[NHI].use = #official
 * birthDate = "1980-05-12"
-* name.extension[preferred].valueBoolean = true
+* name.use = #official
 * name.family = "Example"
 * name.given = "Alex"
 

@@ -84,151 +84,6 @@
         "Coding",
         "string"
       ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/birth-place",
-      "title": "BirthPlace",
-      "types": [
-        "CodeableConcept",
-        "string",
-        "CodeableConcept",
-        "base64Binary",
-        "boolean",
-        "canonical",
-        "code",
-        "date",
-        "dateTime",
-        "decimal",
-        "id",
-        "instant",
-        "integer",
-        "markdown",
-        "oid",
-        "positiveInt",
-        "string",
-        "time",
-        "unsignedInt",
-        "uri",
-        "url",
-        "uuid",
-        "Address",
-        "Age",
-        "Annotation",
-        "Attachment",
-        "CodeableConcept",
-        "Coding",
-        "ContactPoint",
-        "Count",
-        "Distance",
-        "Duration",
-        "HumanName",
-        "Identifier",
-        "Money",
-        "Period",
-        "Quantity",
-        "Range",
-        "Ratio",
-        "Reference",
-        "SampledData",
-        "Signature",
-        "Timing",
-        "ContactDetail",
-        "Contributor",
-        "DataRequirement",
-        "Expression",
-        "ParameterDefinition",
-        "RelatedArtifact",
-        "TriggerDefinition",
-        "UsageContext",
-        "Dosage",
-        "Meta"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/gender-original-text",
-      "title": "OriginalText",
-      "types": [
-        "string"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/name-use-extra",
-      "title": "NameUseExtra",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/nhi-address-derived",
-      "title": "NhiAddressDerived",
-      "types": [
-        "decimal",
-        "decimal",
-        "base64Binary",
-        "boolean",
-        "canonical",
-        "code",
-        "date",
-        "dateTime",
-        "decimal",
-        "id",
-        "instant",
-        "integer",
-        "markdown",
-        "oid",
-        "positiveInt",
-        "string",
-        "time",
-        "unsignedInt",
-        "uri",
-        "url",
-        "uuid",
-        "Address",
-        "Age",
-        "Annotation",
-        "Attachment",
-        "CodeableConcept",
-        "Coding",
-        "ContactPoint",
-        "Count",
-        "Distance",
-        "Duration",
-        "HumanName",
-        "Identifier",
-        "Money",
-        "Period",
-        "Quantity",
-        "Range",
-        "Ratio",
-        "Reference",
-        "SampledData",
-        "Signature",
-        "Timing",
-        "ContactDetail",
-        "Contributor",
-        "DataRequirement",
-        "Expression",
-        "ParameterDefinition",
-        "RelatedArtifact",
-        "TriggerDefinition",
-        "UsageContext",
-        "Dosage",
-        "Meta"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/not-validated-address-reason",
-      "title": "NotValidatedAddressReason",
-      "types": [
-        "CodeableConcept"
-      ]
-    },
-    {
-      "url": "http://hl7.org.nz/fhir/StructureDefinition/nz-address-id",
-      "title": "NzAddressId",
-      "types": [
-        "string"
-      ]
     }
   ],
   "profiles": {
@@ -250,16 +105,16 @@
         "title": "ACC HTI Practitioner"
       }
     ],
-    "Patient": [
-      {
-        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient",
-        "title": "ACC HTI Patient"
-      }
-    ],
     "DiagnosticReport": [
       {
         "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-diagnosticreport",
         "title": "ACC HTI DiagnosticReport"
+      }
+    ],
+    "Patient": [
+      {
+        "url": "http://hl7.org.nz/fhir/StructureDefinition/acc-hti-patient",
+        "title": "ACC HTI Patient"
       }
     ],
     "Procedure": [
@@ -338,19 +193,11 @@
       "Location.alias",
       "Organization.alias"
     ],
-    "http://hl7.org.nz/fhir/StructureDefinition/birth-place": [
-      "Patient"
-    ],
     "http://hl7.org.nz/fhir/StructureDefinition/building-name": [
-      "Address",
-      "Location.address",
-      "Patient.address"
+      "Location.address"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/condition-on-practice": [
       "Practitioner.qualification"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/contactpoint-purpose": [
-      "Patient.telecom"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/death-date": [
       "Practitioner"
@@ -360,10 +207,8 @@
       "Patient"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/domicile-code": [
-      "Address",
       "Location.address",
-      "Patient",
-      "Patient.address"
+      "Patient"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/educational-qualification": [
       "Practitioner"
@@ -376,31 +221,8 @@
       "Location",
       "Organization"
     ],
-    "http://hl7.org.nz/fhir/StructureDefinition/gender-original-text": [
-      "Patient.gender"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/information-source": [
-      "Patient.birthDate",
-      "Patient.deceased[x]",
-      "Patient.name"
-    ],
     "http://hl7.org.nz/fhir/StructureDefinition/messaging-address": [
       "Location"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/name-use-extra": [
-      "Patient.name"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/nhi-address-derived": [
-      "Address",
-      "Patient.address"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/not-validated-address-reason": [
-      "Address",
-      "Patient.address"
-    ],
-    "http://hl7.org.nz/fhir/StructureDefinition/nz-address-id": [
-      "Address",
-      "Patient.address"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship": [
       "Patient"
@@ -410,9 +232,7 @@
       "Practitioner"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/nz-geocode": [
-      "Address",
-      "Location.address",
-      "Patient.address"
+      "Location.address"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/nz-iwi": [
       "Patient",
@@ -435,9 +255,7 @@
       "Patient"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/suburb": [
-      "Address",
-      "Location.address",
-      "Patient.address"
+      "Location.address"
     ],
     "http://hl7.org/fhir/5.0/StructureDefinition/extension-NamingSystem.url": [
       "NamingSystem"
@@ -462,10 +280,6 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
       "StructureDefinition.snapshot.element"
-    ],
-    "http://hl7.org/fhir/StructureDefinition/iso21090-preferred": [
-      "Bundle.entry.resource.name",
-      "Patient.name"
     ],
     "http://hl7.org/fhir/StructureDefinition/regex": [
       "StructureDefinition.snapshot.element.type"
