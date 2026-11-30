@@ -139,7 +139,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-diagnosticre
       "id" : "DiagnosticReport.extension:reportDelayReason",
       "path" : "DiagnosticReport.extension",
       "sliceName" : "reportDelayReason",
-      "comment" : "Optional; no conditional rule (FHIR Alignment v0.3 s4.3).",
+      "comment" : "Optional; no conditional rule (FHIR Alignment v0.4.0 s4.3).",
       "min" : 0,
       "max" : "1",
       "type" : [{

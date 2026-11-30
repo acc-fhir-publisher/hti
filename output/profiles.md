@@ -18,8 +18,8 @@
 
 ### Participants
 
-* [HTI Patient](StructureDefinition-acc-hti-patient.md) (NzPatient; official given and family name required)
-* [HTI Organization](StructureDefinition-acc-hti-organization.md) (NzOrganization)
-* [HTI Practitioner](StructureDefinition-acc-hti-practitioner.md) (NzPractitioner)
-* [HTI Location](StructureDefinition-acc-hti-location.md) (NzLocation)
+* [HTI Patient](StructureDefinition-acc-hti-patient.md) (NhiPatient; preferred name with given and family name required)
+* [HTI Organization](StructureDefinition-acc-hti-organization.md) (NZ base profile; HPI Organisation ID mandatory)
+* [HTI Practitioner](StructureDefinition-acc-hti-practitioner.md) (NZ base profile; HPI CPN mandatory)
+* [HTI Location](StructureDefinition-acc-hti-location.md) (NZ base profile; HPI Facility ID mandatory)
 

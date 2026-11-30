@@ -12,7 +12,7 @@
 | Draft as of 2026-11-18 | *Computable Name*:HtiAdverseEventType |
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
-Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).
+Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).
 
 **Context of Use**
 
@@ -65,7 +65,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-adverse-even
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).",
+  "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "fhirVersion" : "4.0.1",
   "mapping" : [{
@@ -87,7 +87,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-adverse-even
       "id" : "Extension",
       "path" : "Extension",
       "short" : "Adverse Event Type",
-      "definition" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)."
+      "definition" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2)."
     },
     {
       "id" : "Extension.extension",

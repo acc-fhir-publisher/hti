@@ -48,7 +48,7 @@ ACC-assigned identifier for a contracted vendor (HTI supplier organisation).
   }],
   "responsible" : "ACC New Zealand",
   "description" : "ACC-assigned identifier for a contracted vendor (HTI supplier organisation).",
-  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG).",
+  "usage" : "Defined by the ACC HTI IG (FHIR Alignment v0.4.0 leaves identifier systems to the IG).",
   "uniqueId" : [{
     "type" : "uri",
     "value" : "http://hl7.org.nz/fhir/NamingSystem/acc-vendor-id",

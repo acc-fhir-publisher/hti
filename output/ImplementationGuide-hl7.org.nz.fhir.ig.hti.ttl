@@ -17,7 +17,7 @@
   fhir:ImplementationGuide.name [ fhir:value "HTI"] ;
   fhir:ImplementationGuide.title [ fhir:value "New Zealand ACC High Tech Imaging (HTI) Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-11-25T00:09:35+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-11-29T23:20:19+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Accident Compensation Corporation"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -52,7 +52,7 @@
        fhir:link <http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions>
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.0" ]
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
   ], [
      fhir:index 1 ;
      fhir:Element.id [ fhir:value "fhir_org_nz_ig_base" ] ;
@@ -558,7 +558,7 @@
          fhir:Reference.reference [ fhir:value "ValueSet/acc-hti-procedure" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ACC HTI Procedure" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 7 ;
@@ -684,10 +684,24 @@
          fhir:Reference.reference [ fhir:value "StructureDefinition/acc-hti-adverse-event-type" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "Adverse Event Type" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
        fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/birth-place> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/birth-place" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "BirthPlace" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The country where the person was born" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 17 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -701,7 +715,49 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Description of a delivered non-core service (SC-029)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 17 ;
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/HPILocation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/HPILocation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "HPI Location" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A physical location from which health goods and/or services are provided.  They are also referred to as an HPI Facility." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/HPIOrganization> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/HPIOrganization" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "HPI Organization" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "An entity that provides services of interest to, or is involved in, the business of health care service provision." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/HPIPractitioner> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/HPIPractitioner" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "HPI Practitioner" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The practitioner exposed by the HPI. This is the person who delivers healthcare or healthcare related services." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 21 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -715,7 +771,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons allowed when Procedure.status = not-done." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 18 ;
+       fhir:index 22 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -729,7 +785,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Procedure.status values allowed for HTI (Service Completion Code)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 19 ;
+       fhir:index 23 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -743,7 +799,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 20 ;
+       fhir:index 24 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -754,10 +810,10 @@
          fhir:Reference.reference [ fhir:value "CodeSystem/acc-hti-procedure-status-reason" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "HTI Procedure Status Reason" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2." ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 21 ;
+       fhir:index 25 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -771,7 +827,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI referral decline reasons." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 22 ;
+       fhir:index 26 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -785,7 +841,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Coded reasons an HTI supplier declined a referral." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 23 ;
+       fhir:index 27 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -799,7 +855,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI report delay reasons." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 24 ;
+       fhir:index 28 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -813,7 +869,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons a radiology report was provided outside the agreed timeframe." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 25 ;
+       fhir:index 29 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -827,7 +883,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Single-value value set for DiagnosticReport.code." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 26 ;
+       fhir:index 30 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -841,7 +897,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "DiagnosticReport.code for HTI." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 27 ;
+       fhir:index 31 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -855,7 +911,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "HTI service variance reasons." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 28 ;
+       fhir:index 32 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -869,7 +925,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons the delivered procedure differs from the requested procedure." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 29 ;
+       fhir:index 33 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -883,7 +939,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Reasons allowed when Procedure.status = stopped." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 30 ;
+       fhir:index 34 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -900,7 +956,7 @@
          fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-bundle>
        ]
      ], [
-       fhir:index 31 ;
+       fhir:index 35 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -917,7 +973,7 @@
          fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
-       fhir:index 32 ;
+       fhir:index 36 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -934,7 +990,7 @@
          fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
-       fhir:index 33 ;
+       fhir:index 37 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -951,7 +1007,7 @@
          fhir:link <http://hl7.org.nz/fhir/StructureDefinition/acc-hti-report-bundle>
        ]
      ], [
-       fhir:index 34 ;
+       fhir:index 38 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -965,7 +1021,105 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 35 ;
+       fhir:index 39 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/name-use-extra> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/name-use-extra" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NameUseExtra" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Additional name use codes for NHI names" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 40 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:complex-type" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/NhiAddress> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/NhiAddress" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NHI Address" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Adds additional, NHI specific extensions" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 41 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/NhiPatient> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/NhiPatient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NHI Patient" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The Patient resource exposed by the NHI." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 42 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/nhi-address-derived> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nhi-address-derived" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NhiAddressDerived" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Address elements that are directly derived from the address validation service" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 43 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/not-validated-address-reason> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/not-validated-address-reason" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NotValidatedAddressReason" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The reason why the address has not been validated" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 44 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/nz-address-id> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nz-address-id" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NzAddressId" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Uniquely identifies this address as a physical entity. Will remain constant over time even if address administrative data such as DPID change" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 45 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://hl7.org.nz/fhir/StructureDefinition/gender-original-text> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/gender-original-text" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "OriginalText" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The uncoded original text that was provided by the patient as their Gender" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 46 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -979,7 +1133,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Date the supplier made a decision on the referral (SC-016)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 36 ;
+       fhir:index 47 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -993,7 +1147,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Coded reason the supplier declined the referral (SC-018)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 37 ;
+       fhir:index 48 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -1007,7 +1161,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Date the HTI supplier received the referral (SC-008)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 38 ;
+       fhir:index 49 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -1021,7 +1175,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Comparison with previous imaging (SC-044)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 39 ;
+       fhir:index 50 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -1035,7 +1189,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Coded reason the report was provided outside the agreed timeframe (SC-039)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 40 ;
+       fhir:index 51 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
@@ -1049,7 +1203,7 @@
        fhir:ImplementationGuide.definition.resource.description [ fhir:value "Body of the report describing what the radiologist observed (SC-045)." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 41 ;
+       fhir:index 52 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;

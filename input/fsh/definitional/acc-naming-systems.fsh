@@ -7,7 +7,7 @@ RuleSet: HtiNamingSystem(name, uri, desc)
 * responsible = "ACC New Zealand"
 * jurisdiction = urn:iso:std:iso:3166#NZ "New Zealand"
 * description = "{desc}"
-* usage = "Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG)."
+* usage = "Defined by the ACC HTI IG (FHIR Alignment v0.4.0 leaves identifier systems to the IG)."
 * uniqueId[0].type = #uri
 * uniqueId[0].value = "{uri}"
 * uniqueId[0].preferred = true

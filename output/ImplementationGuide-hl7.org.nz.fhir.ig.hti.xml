@@ -11,7 +11,7 @@
   <name value="HTI"/>
   <title value="New Zealand ACC High Tech Imaging (HTI) Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-11-25T00:09:35+00:00"/>
+  <date value="2026-11-29T23:20:19+00:00"/>
   <publisher value="Accident Compensation Corporation"/>
   <contact>
     <name value="Accident Compensation Corporation"/>
@@ -34,7 +34,7 @@
     </extension>
     <uri value="http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions"/>
     <packageId value="hl7.fhir.uv.extensions.r4"/>
-    <version value="5.4.0"/>
+    <version value="5.4.1"/>
   </dependsOn>
   <dependsOn id="fhir_org_nz_ig_base">
     <uri value="http://fhir.org.nz/ig/base/ImplementationGuide/fhir.org.nz.ig.base"/>
@@ -380,7 +380,7 @@
         <reference value="ValueSet/acc-hti-procedure"/>
       </reference>
       <name value="ACC HTI Procedure"/>
-      <description value="SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."/>
+      <description value="SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -479,7 +479,18 @@
         <reference value="StructureDefinition/acc-hti-adverse-event-type"/>
       </reference>
       <name value="Adverse Event Type"/>
-      <description value="Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)."/>
+      <description value="Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/birth-place"/>
+      </reference>
+      <name value="BirthPlace"/>
+      <description value="The country where the person was born"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -491,6 +502,39 @@
       </reference>
       <name value="Delivered Non-Core Service Description"/>
       <description value="Description of a delivered non-core service (SC-029)."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/HPILocation"/>
+      </reference>
+      <name value="HPI Location"/>
+      <description value="A physical location from which health goods and/or services are provided.  They are also referred to as an HPI Facility."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/HPIOrganization"/>
+      </reference>
+      <name value="HPI Organization"/>
+      <description value="An entity that provides services of interest to, or is involved in, the business of health care service provision."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/HPIPractitioner"/>
+      </reference>
+      <name value="HPI Practitioner"/>
+      <description value="The practitioner exposed by the HPI. This is the person who delivers healthcare or healthcare related services."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -534,7 +578,7 @@
         <reference value="CodeSystem/acc-hti-procedure-status-reason"/>
       </reference>
       <name value="HTI Procedure Status Reason"/>
-      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2."/>
+      <description value="Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -689,6 +733,83 @@
       </reference>
       <name value="Imaging Technique"/>
       <description value="The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/name-use-extra"/>
+      </reference>
+      <name value="NameUseExtra"/>
+      <description value="Additional name use codes for NHI names"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:complex-type"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/NhiAddress"/>
+      </reference>
+      <name value="NHI Address"/>
+      <description value="Adds additional, NHI specific extensions"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/NhiPatient"/>
+      </reference>
+      <name value="NHI Patient"/>
+      <description value="The Patient resource exposed by the NHI."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nhi-address-derived"/>
+      </reference>
+      <name value="NhiAddressDerived"/>
+      <description value="Address elements that are directly derived from the address validation service"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/not-validated-address-reason"/>
+      </reference>
+      <name value="NotValidatedAddressReason"/>
+      <description value="The reason why the address has not been validated"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nz-address-id"/>
+      </reference>
+      <name value="NzAddressId"/>
+      <description value="Uniquely identifies this address as a physical entity. Will remain constant over time even if address administrative data such as DPID change"/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/gender-original-text"/>
+      </reference>
+      <name value="OriginalText"/>
+      <description value="The uncoded original text that was provided by the patient as their Gender"/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>

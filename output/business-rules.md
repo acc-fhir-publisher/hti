@@ -7,7 +7,7 @@
 
 ### Enforced in profiles (FHIRPath invariants)
 
-Rules from **FHIR Alignment v0.3**, except where marked **(IG)**: those are additional checks carried by this guide (originally from the background requirements workbook) and do not conflict with the document.
+Rules from **FHIR Alignment v0.4.0**, except where marked **(IG)**: those are additional checks carried by this guide and do not conflict with the document.
 
 | | |
 | :--- | :--- |
@@ -19,7 +19,7 @@ Rules from **FHIR Alignment v0.3**, except where marked **(IG)**: those are addi
 | hti-report-bundle-1 | DiagnosticReport absent iff Procedure.status = not-done |
 | hti-report-bundle-2 | Variance reason conditionally mandatory when Procedure.code differs from ServiceRequest.code |
 | hti-date-not-in-future / hti-text-max-1000 | Dates not in the future; non-core description, adverse event and imaging technique max 1000 characters**(IG)** |
-| (cardinality) | Patient.name (official given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
+| (cardinality) | Patient.name (preferred, with given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
 | (slices) | ACC Claim Number; ACC Vendor ID + HPI Organisation ID; ACC Provider ID + HPI CPN; ACC Facility ID + HPI Facility ID |
 
 ### Service completion mapping
@@ -35,5 +35,4 @@ Rules from **FHIR Alignment v0.3**, except where marked **(IG)**: those are addi
 * Report Received Date is system-derived on receipt.
 * Report Delay Reason is optional, with no conditional rule in the document.
 * Amendment/correction of a previously accepted HTI Report (matching key and correction marker TBC).
-* Derivation of ACC service item code from SNOMED CT is not possible (mapping is many-to-many); see Open Issues.
 

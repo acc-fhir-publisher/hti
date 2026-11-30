@@ -24,6 +24,18 @@ These define constraints on FHIR resources for systems conforming to this implem
 | [ACC HTI ServiceRequest - Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.md) | An HTI referral declined by the supplier, with the decline reason. |
 | [ACC HTI ServiceRequest - Report](StructureDefinition-acc-hti-servicerequest-report.md) | The accepted HTI referral, as submitted in an HTI Report bundle. |
 | [ACC HTI Supplier Organization](StructureDefinition-acc-hti-organization.md) | The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory. |
+| [HPI Location](StructureDefinition-HPILocation.md) | A physical location from which health goods and/or services are provided. They are also referred to as an HPI Facility. |
+| [HPI Organization](StructureDefinition-HPIOrganization.md) | An entity that provides services of interest to, or is involved in, the business of health care service provision. |
+| [HPI Practitioner](StructureDefinition-HPIPractitioner.md) | The practitioner exposed by the HPI. This is the person who delivers healthcare or healthcare related services. |
+| [NHI Patient](StructureDefinition-NhiPatient.md) | The Patient resource exposed by the NHI. |
+
+### Structures: Data Type Profiles 
+
+These define constraints on FHIR data types for systems conforming to this implementation guide.
+
+| | |
+| :--- | :--- |
+| [NHI Address](StructureDefinition-NhiAddress.md) | Adds additional, NHI specific extensions |
 
 ### Structures: Extension Definitions 
 
@@ -31,9 +43,15 @@ These define constraints on FHIR data types for systems conforming to this imple
 
 | | |
 | :--- | :--- |
-| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2). |
+| [Adverse Event Type](StructureDefinition-acc-hti-adverse-event-type.md) | Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2). |
+| [BirthPlace](StructureDefinition-birth-place.md) | The country where the person was born |
 | [Delivered Non-Core Service Description](StructureDefinition-acc-hti-non-core-service-description.md) | Description of a delivered non-core service (SC-029). |
 | [Imaging Technique](StructureDefinition-acc-hti-imaging-technique.md) | The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport. |
+| [NameUseExtra](StructureDefinition-name-use-extra.md) | Additional name use codes for NHI names |
+| [NhiAddressDerived](StructureDefinition-nhi-address-derived.md) | Address elements that are directly derived from the address validation service |
+| [NotValidatedAddressReason](StructureDefinition-not-validated-address-reason.md) | The reason why the address has not been validated |
+| [NzAddressId](StructureDefinition-nz-address-id.md) | Uniquely identifies this address as a physical entity. Will remain constant over time even if address administrative data such as DPID change |
+| [OriginalText](StructureDefinition-gender-original-text.md) | The uncoded original text that was provided by the patient as their Gender |
 | [Referral Decision Date](StructureDefinition-acc-hti-referral-decision-date.md) | Date the supplier made a decision on the referral (SC-016). |
 | [Referral Decline Reason](StructureDefinition-acc-hti-referral-decline-reason.md) | Coded reason the supplier declined the referral (SC-018). |
 | [Referral Received Date](StructureDefinition-acc-hti-referral-received-date.md) | Date the HTI supplier received the referral (SC-008). |
@@ -51,7 +69,7 @@ These define sets of codes used by systems conforming to this implementation gui
 | [ACC HTI Procedure](ValueSet-acc-hti-procedure.md) | 
 | | | |
 | :--- | :--- | :--- |
-| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
+| SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 | Imaging (procedure) | (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues). |
  |
 | [HTI Not-Done Reason](ValueSet-acc-hti-not-done-reason.md) | Reasons allowed when Procedure.status = not-done. |
 | [HTI Procedure Status](ValueSet-acc-hti-procedure-status.md) | Procedure.status values allowed for HTI (Service Completion Code). |
@@ -68,7 +86,7 @@ These define new code systems used by systems conforming to this implementation 
 
 | | |
 | :--- | :--- |
-| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2. |
+| [HTI Procedure Status Reason](CodeSystem-acc-hti-procedure-status-reason.md) | Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2. |
 | [HTI Referral Decline Reason](CodeSystem-acc-hti-referral-decline-reason.md) | Coded reasons an HTI supplier declined a referral. |
 | [HTI Report Delay Reason](CodeSystem-acc-hti-report-delay-reason.md) | Reasons a radiology report was provided outside the agreed timeframe. |
 | [HTI Report Type](CodeSystem-acc-hti-report-type.md) | DiagnosticReport.code for HTI. |

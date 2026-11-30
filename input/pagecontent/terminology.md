@@ -10,6 +10,6 @@ Code systems and value sets used in this guide.
 | [HTI Report Delay Reason](ValueSet-acc-hti-report-delay-reason.html) | report delay extension | required |
 | [HTI Report Type](ValueSet-acc-hti-report-type.html) | DiagnosticReport.code | required (single value) |
 
-ACC service item codes (e.g. R11, T30, X26) are contractual/billing constructs and are deliberately **not** used for the clinical procedure (FHIR Alignment v0.3 s3.4).
+ACC service item codes (e.g. R11, T30, X26) are contractual/billing constructs and are deliberately **not** used for the clinical procedure (FHIR Alignment v0.4.0 s3.4).
 
-The procedure value set is defined by filter, per FHIR Alignment v0.3 Appendix 2, and is to use the latest New Zealand Edition of SNOMED CT. This draft does not pin the edition; see [Open Issues](open-issues.html).
+The procedure value set is defined by filter, per FHIR Alignment v0.4.0 Appendix 2, and is to use the latest New Zealand Edition of SNOMED CT. This draft does not pin the edition; see [Open Issues](open-issues.html).

@@ -1,4 +1,4 @@
-Identifier systems used in this guide. FHIR Alignment v0.3 leaves identifier systems to this IG; the ACC operational identifier systems are defined here as NamingSystem resources.
+Identifier systems used in this guide. FHIR Alignment v0.4.0 requires HPI identifiers for organisations, practitioners and facilities; the ACC operational identifier systems are defined here as NamingSystem resources.
 
 | Identifier | System | Element | Card. |
 |---|---|---|---|
@@ -12,4 +12,4 @@ Identifier systems used in this guide. FHIR Alignment v0.3 leaves identifier sys
 | HPI Facility ID | `https://standards.digital.health.nz/ns/hpi-facility-id` | Location.identifier | 1..1 |
 | Accession number | none - identified by type (supplier PACS-specific) | Procedure.identifier, type v2-0203#ACSN | 0..1, required when completed |
 
-HPI identifiers are mandatory per FHIR Alignment s3.5 ("proposed approach"); this will be revisited if external stakeholders raise concerns.
+HPI identifiers are mandatory. The official HPI profile definitions should be inherited when those profiles are available; this IG additionally constrains the HPI identifier slices to 1..1 alongside the mandatory ACC identifiers.

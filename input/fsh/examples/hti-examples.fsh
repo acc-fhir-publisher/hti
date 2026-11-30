@@ -6,7 +6,7 @@ Usage: #inline
 * identifier[NHI].value = "ZZZ0016"
 * identifier[NHI].use = #official
 * birthDate = "1980-05-12"
-* name.use = #official
+* name.extension[preferred].valueBoolean = true
 * name.family = "Example"
 * name.given = "Alex"
 
@@ -14,33 +14,43 @@ Instance: hti-supplier-1
 InstanceOf: HtiOrganization
 Usage: #inline
 * identifier[accVendorId].value = "G12345"
-* identifier[hpiOrganisationId].value = "G00001-G"
+* identifier[accVendorId].use = #official
+* identifier[orgId].value = "G00001-G"
+* identifier[orgId].use = #official
 * name = "Example Imaging Ltd"
 
 Instance: hti-facility-1
 InstanceOf: HtiLocation
 Usage: #inline
 * identifier[accFacilityId].value = "F1234"
-* identifier[hpiFacilityId].value = "F0K068-D"
+* identifier[accFacilityId].use = #official
+* identifier[facId].value = "F0K068-D"
+* identifier[facId].use = #official
 * name = "Example Imaging - Wellington"
 
 Instance: hti-referrer-1
 InstanceOf: HtiPractitioner
 Usage: #inline
 * identifier[accProviderId].value = "J99966"
-* identifier[hpiPersonId].value = "99ZZZZ"
+* identifier[accProviderId].use = #official
+* identifier[HPI].value = "99ZZZZ"
+* identifier[HPI].use = #official
 
 Instance: hti-radiologist-1
 InstanceOf: HtiPractitioner
 Usage: #inline
 * identifier[accProviderId].value = "R12345"
-* identifier[hpiPersonId].value = "99ZZRA"
+* identifier[accProviderId].use = #official
+* identifier[HPI].value = "99ZZRA"
+* identifier[HPI].use = #official
 
 Instance: hti-report-provider-1
 InstanceOf: HtiPractitioner
 Usage: #inline
 * identifier[accProviderId].value = "R67890"
-* identifier[hpiPersonId].value = "99ZZRB"
+* identifier[accProviderId].use = #official
+* identifier[HPI].value = "99ZZRB"
+* identifier[HPI].use = #official
 
 RuleSet: HtiSR(status, decision)
 * identifier[claimNumber].value = "AB12345"
@@ -165,6 +175,7 @@ Description: "HTI Report - client did not attend; no DiagnosticReport."
 * insert HtiEntry(serviceRequest, ServiceRequest, hti-sr-report-1)
 * insert HtiEntry(procedure, Procedure, hti-proc-not-done-1)
 * insert HtiCommonEntries
+* insert HtiEntry(practitioner, Practitioner, hti-radiologist-1)
 
 // ---------- Referral Decline ----------
 Instance: hti-sr-decline-1

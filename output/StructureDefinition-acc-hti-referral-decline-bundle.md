@@ -182,7 +182,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-referral-dec
       "path" : "Bundle.entry",
       "sliceName" : "practitioner",
       "min" : 1,
-      "max" : "*"
+      "max" : "1"
     },
     {
       "id" : "Bundle.entry:practitioner.resource",

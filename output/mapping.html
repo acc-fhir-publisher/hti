@@ -146,7 +146,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <div>
 <!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<p>Mapping of HTI fields to FHIR elements, following <em>FHIR Alignment v0.3</em> Appendix 1. SC IDs from the background requirements workbook are shown for traceability only.</p>
+<p>Mapping of HTI fields to FHIR elements, following <em>FHIR Alignment v0.4.0</em> Appendix 1. SC IDs from the background requirements workbook are shown for traceability only.</p>
 
 <table>
   <thead>
@@ -192,14 +192,14 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Supplier ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.performer -&gt; Organization.identifier[accVendorId] + [hpiOrganisationId]</td>
+      <td>ServiceRequest.performer -&gt; Organization.identifier[accVendorId] + [orgId]</td>
     </tr>
     <tr>
       <td>SC-007</td>
       <td>Facility ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId] + [hpiFacilityId]</td>
+      <td>ServiceRequest.locationReference -&gt; Location.identifier[accFacilityId] + [facId]</td>
     </tr>
     <tr>
       <td>SC-008</td>
@@ -213,7 +213,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Referring Provider ID</td>
       <td>Y</td>
       <td>Y</td>
-      <td>ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId] + [hpiPersonId]</td>
+      <td>ServiceRequest.requester -&gt; Practitioner.identifier[accProviderId] + [HPI]</td>
     </tr>
     <tr>
       <td>SC-012</td>
@@ -262,7 +262,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Decline Reason - Other</td>
       <td>-</td>
       <td>-</td>
-      <td>Not carried (not in FHIR Alignment v0.3; see Open Issues)</td>
+      <td>Not carried (not in FHIR Alignment v0.4.0; see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-024</td>
@@ -276,7 +276,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <td>Service Not Completed - Other</td>
       <td>-</td>
       <td>-</td>
-      <td>Not carried (not in FHIR Alignment v0.3; see Open Issues)</td>
+      <td>Not carried (not in FHIR Alignment v0.4.0; see Open Issues)</td>
     </tr>
     <tr>
       <td>SC-026</td>
@@ -414,7 +414,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 25, 2026 00:09+0000">2026-11-25</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sun, Nov 29, 2026 23:20+0000">2026-11-29</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

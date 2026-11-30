@@ -8,11 +8,11 @@
 | | |
 | :--- | :--- |
 | *Official URL*:http://hl7.org.nz/fhir/ImplementationGuide/hl7.org.nz.fhir.ig.hti | *Version*:0.4.0 |
-| Draft as of 2026-11-25 | *Computable Name*:HTI |
+| Draft as of 2026-11-29 | *Computable Name*:HTI |
 
 This Implementation Guide defines the HL7 FHIR R4 representation of **High Tech Imaging (HTI)** submissions from contracted suppliers to ACC.
 
-It implements **SC HTI - FHIR Alignment and Profiling** **v0.3 (18 Nov 2026)**, which is the primary source for this guide. Earlier requirements workbooks are background only.
+It implements **SC HTI - FHIR Alignment and Profiling** **v0.4.0 (27 Nov 2026)**, which is the primary source for this guide. Earlier requirements workbooks are not part of this guide.
 
 > **Status: DRAFT (0.4.0).** Several design points are still open - see [Open Issues](open-issues.md).
 
@@ -20,7 +20,7 @@ It implements **SC HTI - FHIR Alignment and Profiling** **v0.3 (18 Nov 2026)**, 
 
 * HTI Report and HTI Referral Decline submission bundles
 * Resource profiles, extensions, value sets and validation rules
-* NZ base (NzPatient/NzPractitioner/NzOrganization/NzLocation) with NHI/HPI identifiers, plus mandatory ACC identifiers
+* NZ base (NhiPatient/HPIPractitioner/HPIOrganization/HPILocation) with mandatory NHI/HPI and ACC identifiers
 * Patient first name and last name for Inbound Docs API mapping
 
 ### Out of scope
@@ -39,10 +39,12 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 | [Practitioner](StructureDefinition-acc-hti-practitioner.md) | Referrer, radiologist, report provider |
 | [Location](StructureDefinition-acc-hti-location.md) | Facility |
 
-### Changes in 0.4.0 (FHIR Alignment v0.3)
+### Changes in 0.4.0 (FHIR Alignment v0.4.0)
 
 * Renamed the HTI Exit submission/profile to HTI Report.
-* Patient now requires an official name with given and family names for Inbound Docs API mapping.
+* Patient now requires a name with given and family names for Inbound Docs API mapping.
+* Patient now inherits from the Health NZ `NhiPatient` profile; the name is marked as preferred (`iso21090-preferred`) instead of `use = official`.
+* Corrected bundle practitioner cardinalities and made the HPI identifier requirement explicit.
 
 ### Changes in 0.3.0 (FHIR Alignment v0.2)
 
@@ -50,7 +52,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 
 | | | |
 | :--- | :--- | :--- |
-| ACC HTI Procedure value set is now the doc’s filter: all SNOMED CT descendants of 363679005 | Imaging (procedure) | . The enumerated list generated from the HTIS-to-SNOMED mapping workbook is removed. |
+| ACC HTI Procedure value set uses the document’s filter: all SNOMED CT descendants of 363679005 | Imaging (procedure) | . |
 
  
 * Removed the free-text extensions **Referral Decline Reason - Other** and **Service Not Completed Reason - Other** and their invariants (not in the document).
@@ -63,7 +65,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
 * Status reason, variance reason and report delay reason codes aligned to FHIR Alignment Appendix 2; status reason value set renamed `acc-hti-procedure-status-reason`; `infrastructure-issue` added (not-done and stopped).
 * Procedure accession number (identifier type ACSN), required when completed.
 * Imaging technique moved from `Procedure.note` to a DiagnosticReport extension (1..1).
-* HPI identifiers mandatory for supplier, practitioners and facility; client DOB mandatory.
+* HPI identifiers are mandatory for supplier, practitioners and facility; client DOB is mandatory.
 * Service Variance Reason - Other extension removed; report delay reason no longer API-enforced.
 
 
@@ -79,7 +81,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-25T00:09:35+00:00",
+  "date" : "2026-11-29T23:20:19+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -104,7 +106,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
     }],
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
-    "version" : "5.4.0"
+    "version" : "5.4.1"
   },
   {
     "id" : "fhir_org_nz_ig_base",
@@ -584,7 +586,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "ValueSet/acc-hti-procedure"
       },
       "name" : "ACC HTI Procedure",
-      "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
+      "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
       "exampleBoolean" : false
     },
     {
@@ -728,7 +730,23 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "StructureDefinition/acc-hti-adverse-event-type"
       },
       "name" : "Adverse Event Type",
-      "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).",
+      "description" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-birth-place.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/birth-place"
+      },
+      "name" : "BirthPlace",
+      "description" : "The country where the person was born",
       "exampleBoolean" : false
     },
     {
@@ -745,6 +763,54 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       "name" : "Delivered Non-Core Service Description",
       "description" : "Description of a delivered non-core service (SC-029).",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-HPILocation.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/HPILocation"
+      },
+      "name" : "HPI Location",
+      "description" : "A physical location from which health goods and/or services are provided.  They are also referred to as an HPI Facility.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-HPIOrganization.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/HPIOrganization"
+      },
+      "name" : "HPI Organization",
+      "description" : "An entity that provides services of interest to, or is involved in, the business of health care service provision.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-HPIPractitioner.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/HPIPractitioner"
+      },
+      "name" : "HPI Practitioner",
+      "description" : "The practitioner exposed by the HPI. This is the person who delivers healthcare or healthcare related services.",
       "exampleBoolean" : false
     },
     {
@@ -808,7 +874,7 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
         "reference" : "CodeSystem/acc-hti-procedure-status-reason"
       },
       "name" : "HTI Procedure Status Reason",
-      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.",
+      "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.",
       "exampleBoolean" : false
     },
     {
@@ -1033,6 +1099,118 @@ API design, authentication/authorisation, EOS persistence, downstream reporting 
       },
       "name" : "Imaging Technique",
       "description" : "The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-name-use-extra.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/name-use-extra"
+      },
+      "name" : "NameUseExtra",
+      "description" : "Additional name use codes for NHI names",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:complex-type"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-NhiAddress.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/NhiAddress"
+      },
+      "name" : "NHI Address",
+      "description" : "Adds additional, NHI specific extensions",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:resource"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-NhiPatient.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/NhiPatient"
+      },
+      "name" : "NHI Patient",
+      "description" : "The Patient resource exposed by the NHI.",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-nhi-address-derived.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/nhi-address-derived"
+      },
+      "name" : "NhiAddressDerived",
+      "description" : "Address elements that are directly derived from the address validation service",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-not-validated-address-reason.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/not-validated-address-reason"
+      },
+      "name" : "NotValidatedAddressReason",
+      "description" : "The reason why the address has not been validated",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-nz-address-id.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/nz-address-id"
+      },
+      "name" : "NzAddressId",
+      "description" : "Uniquely identifies this address as a physical entity. Will remain constant over time even if address administrative data such as DPID change",
+      "exampleBoolean" : false
+    },
+    {
+      "extension" : [{
+        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
+        "valueString" : "StructureDefinition:extension"
+      },
+      {
+        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
+        "valueUri" : "StructureDefinition-gender-original-text.html"
+      }],
+      "reference" : {
+        "reference" : "StructureDefinition/gender-original-text"
+      },
+      "name" : "OriginalText",
+      "description" : "The uncoded original text that was provided by the patient as their Gender",
       "exampleBoolean" : false
     },
     {

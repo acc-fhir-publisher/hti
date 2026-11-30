@@ -14,12 +14,12 @@
     "status" : "draft",
     "name" : "AccHtiProcedureVS",
     "title" : "ACC HTI Procedure",
-    "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
+    "description" : "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).",
     "systems" : ["http://snomed.info/sct"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
-    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure"
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",
@@ -101,5 +101,178 @@
     "title" : "HTI Stopped Reason",
     "description" : "Reasons allowed when Procedure.status = stopped.",
     "systems" : ["http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason"]
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/country-code",
+    "version" : "2013",
+    "status" : "draft",
+    "name" : "Hpi_country_code_iso_3166_1",
+    "title" : "Health NZ country code",
+    "description" : "This value set includes codes based on the following rules:\n- Include codes fromurn:iso:std:iso:3166 where code matches (by regex) [A-Z]{2}\n- Include these codes as defined in https://standards.digital.health.nz/ns/country-code",
+    "systems" : ["urn:iso:std:iso:3166",
+    "https://standards.digital.health.nz/ns/country-code"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiAddress.html" : "NHI Address",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
+    "StructureDefinition-birth-place.html" : "BirthPlace",
+    "StructureDefinition-HPILocation.html" : "HPI Location"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/country-of-birth-source-code",
+    "version" : "20230401",
+    "status" : "draft",
+    "name" : "CountryofBirthInformationSource",
+    "title" : "Country of birth information source",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
+    "uses" : {
+    },
+    "StructureDefinition-birth-place.html" : "BirthPlace"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/date-of-birth-source-code",
+    "version" : "1.2",
+    "status" : "draft",
+    "name" : "Nhi_date_of_birth_source",
+    "title" : "Date of birth information source",
+    "description" : "A coded type for the source of information for a birth date",
+    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "DodInformationSource",
+    "title" : "Death date Information Source",
+    "description" : "The source from where the date of death was sourced",
+    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/location-type-code",
+    "version" : "1.0",
+    "status" : "active",
+    "name" : "Hpi_location_type",
+    "title" : "HPI Location Type",
+    "description" : "Indicates the type of function performed at the location. HPI description - A code to allow the classification of facility entities.",
+    "systems" : ["https://standards.digital.health.nz/ns/location-type-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPILocation.html" : "HPI Location"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-prefix-code",
+    "version" : "20230401",
+    "status" : "active",
+    "name" : "NamePrefixCode",
+    "title" : "Name prefix Code",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/name-prefix-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-source-code",
+    "version" : "1.3",
+    "status" : "draft",
+    "name" : "Nhi_name_source",
+    "title" : "Name Information Source",
+    "description" : "A coded type for the source of information for a person's name",
+    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-suffix-code",
+    "version" : "1.0",
+    "status" : "draft",
+    "name" : "NameSuffix",
+    "title" : "Name suffix",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/name-suffix-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nhi-contact-point-system-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Nhi_contact_point_system_code",
+    "title" : "NHI contact point system",
+    "description" : "NHI Telecommunications form for contact point.",
+    "systems" : ["http://hl7.org/fhir/contact-point-system"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nz-citizenship-source-code",
+    "version" : "20230401",
+    "status" : "active",
+    "name" : "NZCitizenshipInformationSource",
+    "title" : "NZ Citizenship Information Source",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
+    "uses" : {
+    },
+    "StructureDefinition-NhiPatient.html" : "NHI Patient"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/organisation-type-code",
+    "version" : "1.1",
+    "status" : "draft",
+    "name" : "Hpi_organisation_type",
+    "title" : "NZ Organisation type",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/organisation-type-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIOrganization.html" : "HPI Organization"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-additional-authorisation-code",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "PractitionerAdditionalAuthorisationCode",
+    "title" : "Additional Practitioner authorisations",
+    "description" : "A coded type for additional authorisations",
+    "systems" : ["https://standards.digital.health.nz/ns/practitioner-additional-authorisation-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-registration-authority-code",
+    "version" : "2.1",
+    "status" : "active",
+    "name" : "Hpi_registration_type",
+    "title" : "HPI Registration Type",
+    "description" : "",
+    "systems" : ["https://standards.digital.health.nz/ns/practitioner-registration-authority-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-scope-of-practice-code",
+    "version" : "2.1.0",
+    "status" : "active",
+    "name" : "PractitionerScopeOfPractice",
+    "title" : "Scope of practice",
+    "description" : "A coded type for professional scope of practice.",
+    "systems" : ["https://standards.digital.health.nz/ns/practitioner-scope-of-practice-code"],
+    "uses" : {
+    },
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   }]
 }

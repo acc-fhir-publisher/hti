@@ -83,7 +83,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-practitioner
   "kind" : "resource",
   "abstract" : false,
   "type" : "Practitioner",
-  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/NzPractitioner",
+  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/HPIPractitioner",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -96,12 +96,28 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-practitioner
       "slicing" : {
         "discriminator" : [{
           "type" : "value",
+          "path" : "use"
+        },
+        {
+          "type" : "value",
           "path" : "system"
         }],
         "description" : "Slice by identifier system",
-        "rules" : "open"
+        "rules" : "openAtEnd"
       },
       "min" : 2
+    },
+    {
+      "id" : "Practitioner.identifier:HPI",
+      "path" : "Practitioner.identifier",
+      "sliceName" : "HPI",
+      "short" : "HPI Common Person Number (CPN)",
+      "min" : 1
+    },
+    {
+      "id" : "Practitioner.identifier:HPI.value",
+      "path" : "Practitioner.identifier.value",
+      "min" : 1
     },
     {
       "id" : "Practitioner.identifier:accProviderId",
@@ -112,6 +128,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-practitioner
       "max" : "1"
     },
     {
+      "id" : "Practitioner.identifier:accProviderId.use",
+      "path" : "Practitioner.identifier.use",
+      "min" : 1,
+      "patternCode" : "official"
+    },
+    {
       "id" : "Practitioner.identifier:accProviderId.system",
       "path" : "Practitioner.identifier.system",
       "min" : 1,
@@ -119,25 +141,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-practitioner
     },
     {
       "id" : "Practitioner.identifier:accProviderId.value",
-      "path" : "Practitioner.identifier.value",
-      "min" : 1
-    },
-    {
-      "id" : "Practitioner.identifier:hpiPersonId",
-      "path" : "Practitioner.identifier",
-      "sliceName" : "hpiPersonId",
-      "short" : "HPI Common Person Number (CPN)",
-      "min" : 1,
-      "max" : "1"
-    },
-    {
-      "id" : "Practitioner.identifier:hpiPersonId.system",
-      "path" : "Practitioner.identifier.system",
-      "min" : 1,
-      "fixedUri" : "https://standards.digital.health.nz/ns/hpi-person-id"
-    },
-    {
-      "id" : "Practitioner.identifier:hpiPersonId.value",
       "path" : "Practitioner.identifier.value",
       "min" : 1
     }]

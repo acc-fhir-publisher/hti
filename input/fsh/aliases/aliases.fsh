@@ -2,10 +2,13 @@
 Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
 Alias: $SCT = http://snomed.info/sct
 Alias: $event-status = http://hl7.org/fhir/event-status
-Alias: $nz-patient = http://hl7.org.nz/fhir/StructureDefinition/NzPatient
+Alias: $nhi-patient = http://hl7.org.nz/fhir/StructureDefinition/NhiPatient
 Alias: $nz-practitioner = http://hl7.org.nz/fhir/StructureDefinition/NzPractitioner
 Alias: $nz-organization = http://hl7.org.nz/fhir/StructureDefinition/NzOrganization
 Alias: $nz-location = http://hl7.org.nz/fhir/StructureDefinition/NzLocation
+Alias: $hpi-practitioner = http://hl7.org.nz/fhir/StructureDefinition/HPIPractitioner
+Alias: $hpi-organization = http://hl7.org.nz/fhir/StructureDefinition/HPIOrganization
+Alias: $hpi-location = http://hl7.org.nz/fhir/StructureDefinition/HPILocation
 
 // identifier systems
 Alias: $nhi-id = https://standards.digital.health.nz/ns/nhi-id

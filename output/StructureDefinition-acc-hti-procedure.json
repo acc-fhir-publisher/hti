@@ -422,7 +422,7 @@
       "path" : "Procedure.extension",
       "sliceName" : "adverseEventType",
       "short" : "Adverse Event Type",
-      "definition" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).",
+      "definition" : "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).",
       "min" : 0,
       "max" : "1",
       "base" : {

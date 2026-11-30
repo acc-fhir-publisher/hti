@@ -145,305 +145,74 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <p><!-- white space is critical inside of capture --></p>
 <div class="markdown-toc">
 <ul id="markdown-toc">
-  <li><a href="#fhir-alignment-document-v03" id="markdown-toc-fhir-alignment-document-v03">FHIR Alignment document (v0.3)</a></li>
-  <li><a href="#htis-to-snomed-mapping-workbook" id="markdown-toc-htis-to-snomed-mapping-workbook">HTIS-to-SNOMED mapping workbook</a></li>
-  <li><a href="#mapped-concepts-not-found-in-snomed-ct-international-20250201" id="markdown-toc-mapped-concepts-not-found-in-snomed-ct-international-20250201">Mapped concepts not found in SNOMED CT International 20250201</a></li>
+  <li><a href="#fhir-r4-compatibility" id="markdown-toc-fhir-r4-compatibility">FHIR R4 compatibility</a></li>
+  <li><a href="#new-zealand-hpi-and-nhi-profiles" id="markdown-toc-new-zealand-hpi-and-nhi-profiles">New Zealand HPI and NHI profiles</a></li>
+  <li><a href="#snomed-ct-edition" id="markdown-toc-snomed-ct-edition">SNOMED CT edition</a></li>
+  <li><a href="#submission-semantics" id="markdown-toc-submission-semantics">Submission semantics</a></li>
+  <li><a href="#report-findings-representation" id="markdown-toc-report-findings-representation">Report findings representation</a></li>
 </ul>
 
 </div>
-<p>Issues identified while aligning the guide with <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.3 (18 Nov 2026)</strong>, the source for this guide. Earlier requirements workbooks (<em>Detailed Requirements v280926</em>, <em>Data Points v041126</em>) are background only and are not tracked here.</p>
+<p>Open issues and implementation notes for <em>SC HTI - FHIR Alignment and Profiling</em> <strong>v0.4.0 (27 Nov 2026)</strong>.</p>
 
-<h3 id="fhir-alignment-document-v03">FHIR Alignment document (v0.3)</h3>
+<h3 id="fhir-r4-compatibility">FHIR R4 compatibility</h3>
 
-<table>
-  <thead>
-    <tr>
-      <th>#</th>
-      <th>Issue</th>
-      <th>IG interim position</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1</td>
-      <td>R5 types/elements: <code class="language-plaintext highlighter-rouge">CodeableReference</code> (ServiceRequest.code, .location), <code class="language-plaintext highlighter-rouge">Procedure.occurrenceDateTime</code>, <code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusion</code> and <code class="language-plaintext highlighter-rouge">ServiceRequest.note.text</code> as markdown.</td>
-      <td>R4: <code class="language-plaintext highlighter-rouge">code</code> CodeableConcept, <code class="language-plaintext highlighter-rouge">locationReference</code> Reference(Location), <code class="language-plaintext highlighter-rouge">performedDateTime</code>, <code class="language-plaintext highlighter-rouge">conclusion</code> string</td>
-    </tr>
-    <tr>
-      <td>2</td>
-      <td>NhiPatient/HpiPractitioner/HpiOrganization/HpiLocation are not published on packages.fhir.org.</td>
-      <td>fhir.org.nz.ig.base 3.0.0 Nz* profiles with NHI/HPI identifier slices</td>
-    </tr>
-    <tr>
-      <td>3</td>
-      <td>Procedure value set should use “the latest New Zealand Edition of SNOMED CT”, but the IG build validates against the International edition, and the NZ edition URI/version is not stated.</td>
-      <td>Filter on 363679005, edition not pinned</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>HPI identifiers: s3.5 proposes making them mandatory, but the resource tables only require ACC Vendor/Provider/Facility IDs.</td>
-      <td>Both ACC and HPI mandatory (s3.5)</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>Procedure.performer has no rule, but the bundle diagrams show 3 practitioners (2 when not-done).</td>
-      <td>Not enforced; Practitioner 1..* per bundle table</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>ServiceRequest.status: “likely” <code class="language-plaintext highlighter-rouge">active</code> (Report) / <code class="language-plaintext highlighter-rouge">completed</code> (Decline), not used by ACC.</td>
-      <td>Not fixed; any valid status accepted</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>Bundle type, submission semantics and the amendment/correction marker (s2.2.1; mocks show “Initial Submission or Correction”).</td>
-      <td><code class="language-plaintext highlighter-rouge">collection</code>; API design TBD</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>Report Findings as an extension vs Observation/presentedForm.</td>
-      <td>Extension per doc</td>
-    </tr>
-  </tbody>
-</table>
-
-<h3 id="htis-to-snomed-mapping-workbook">HTIS-to-SNOMED mapping workbook</h3>
-
-<p>The value set is now the document’s filter, so the workbook is no longer its source. It is still the likely basis for supplier mapping from HTIS service items, so these gaps remain relevant.</p>
+<p>The alignment document uses some R5 element/type names. This IG is FHIR R4 and uses the corresponding R4 elements:</p>
 
 <table>
   <thead>
     <tr>
-      <th>#</th>
-      <th>Issue</th>
+      <th>Alignment document</th>
+      <th>FHIR R4 implementation</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>9</td>
-      <td>10 service items unmapped: R80, R90, R91, T94, T98, N40, U51, S30, S31, S85.</td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.code</code> <code class="language-plaintext highlighter-rouge">CodeableReference</code></td>
+      <td><code class="language-plaintext highlighter-rouge">CodeableConcept</code></td>
     </tr>
     <tr>
-      <td>10</td>
-      <td>26 mapping rows flagged REVIEW (e.g. T92 Leg Lengths -&gt; spine scanogram; U58 -&gt; generic echocardiography).</td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.location</code> <code class="language-plaintext highlighter-rouge">CodeableReference(Location)</code></td>
+      <td><code class="language-plaintext highlighter-rouge">locationReference</code> <code class="language-plaintext highlighter-rouge">Reference(Location)</code></td>
     </tr>
     <tr>
-      <td>11</td>
-      <td>31 mapped concepts (13 service items) are not in SNOMED CT International 20250201: 17 UK, 7 US, 4 NL, 1 other national extension, and 2 newer International concepts. National-extension concepts are not in the NZ Edition either, so they would fail the procedure value set. Listed below.</td>
+      <td><code class="language-plaintext highlighter-rouge">Procedure.occurrenceDateTime</code></td>
+      <td><code class="language-plaintext highlighter-rouge">performedDateTime</code></td>
     </tr>
     <tr>
-      <td>12</td>
-      <td>Mapping is many-to-many (e.g. R41/R41GP share concepts), so the ACC service item cannot be derived from the procedure code.</td>
+      <td><code class="language-plaintext highlighter-rouge">DiagnosticReport.conclusion</code> markdown</td>
+      <td><code class="language-plaintext highlighter-rouge">string</code></td>
     </tr>
     <tr>
-      <td>13</td>
-      <td>Not verified that every mapped concept is a descendant of 363679005 (e.g. echocardiography rows).</td>
+      <td><code class="language-plaintext highlighter-rouge">ServiceRequest.note.text</code> markdown</td>
+      <td><code class="language-plaintext highlighter-rouge">string</code></td>
     </tr>
   </tbody>
 </table>
 
-<h3 id="mapped-concepts-not-found-in-snomed-ct-international-20250201">Mapped concepts not found in SNOMED CT International 20250201</h3>
+<h3 id="new-zealand-hpi-and-nhi-profiles">New Zealand HPI and NHI profiles</h3>
 
-<p>Found by the IG Publisher terminology check on build 0.2.0 (issue 11).</p>
+<p>The HTI profiles inherit from the official HPI R4 profiles (<code class="language-plaintext highlighter-rouge">HPIOrganization</code>, <code class="language-plaintext highlighter-rouge">HPIPractitioner</code>, and <code class="language-plaintext highlighter-rouge">HPILocation</code>) from HPI IG release 1.4.10. The HPI IG is published as a website but is not available from the standard FHIR package registries, so the profile JSON resources are included in <code class="language-plaintext highlighter-rouge">input/resources</code> to make the dependency reproducible. The HTI profiles additionally require the ACC identifier slices.</p>
 
-<table>
-  <thead>
-    <tr>
-      <th>Service item</th>
-      <th>SCTID</th>
-      <th>Term</th>
-      <th>Source</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>R03</td>
-      <td>1404668006</td>
-      <td>MRI of left internal auditory meatus with contrast</td>
-      <td>International (newer than 20250201)</td>
-    </tr>
-    <tr>
-      <td>R03</td>
-      <td>1404669003</td>
-      <td>MRI of right internal auditory meatus with contrast</td>
-      <td>International (newer than 20250201)</td>
-    </tr>
-    <tr>
-      <td>R54</td>
-      <td>123791000146104</td>
-      <td>MRI of left lower leg</td>
-      <td>NL</td>
-    </tr>
-    <tr>
-      <td>R54</td>
-      <td>123801000146100</td>
-      <td>MRI of right lower leg</td>
-      <td>NL</td>
-    </tr>
-    <tr>
-      <td>R54</td>
-      <td>124671000146108</td>
-      <td>MRI of left lower leg with contrast</td>
-      <td>NL</td>
-    </tr>
-    <tr>
-      <td>R54</td>
-      <td>124681000146105</td>
-      <td>MRI of right lower leg with contrast</td>
-      <td>NL</td>
-    </tr>
-    <tr>
-      <td>R74</td>
-      <td>157321000000109</td>
-      <td>Magnetic resonance angiography of artery of bilateral upper limbs</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>R76</td>
-      <td>11321000202102</td>
-      <td>Magnetic resonance angiography of artery of pelvis and bilateral lower limbs</td>
-      <td>other national (namespace 1000202)</td>
-    </tr>
-    <tr>
-      <td>T13</td>
-      <td>1137351000000100</td>
-      <td>CT of bilateral orbits proper with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T13</td>
-      <td>1893381000000103</td>
-      <td>CT of bilateral orbits proper</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T47</td>
-      <td>1137721000000106</td>
-      <td>CT of left upper arm</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T47</td>
-      <td>1137731000000108</td>
-      <td>CT of right upper arm</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T47</td>
-      <td>1137751000000101</td>
-      <td>CT of left upper arm with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T47</td>
-      <td>1137761000000103</td>
-      <td>CT of right upper arm with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T54</td>
-      <td>1137481000000101</td>
-      <td>CT of left thigh</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T54</td>
-      <td>1137491000000104</td>
-      <td>CT of right thigh</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T54</td>
-      <td>1137661000000108</td>
-      <td>CT of left thigh with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T54</td>
-      <td>1137671000000101</td>
-      <td>CT of right thigh with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T55</td>
-      <td>384471000119103</td>
-      <td>CT of bilateral hips without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T56</td>
-      <td>410241000119109</td>
-      <td>CT of left knee without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T56</td>
-      <td>410251000119106</td>
-      <td>CT of right knee without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T57</td>
-      <td>1137301000000101</td>
-      <td>CT of left lower leg with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T57</td>
-      <td>1137311000000104</td>
-      <td>CT of right lower leg with contrast</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>T58</td>
-      <td>386221000119106</td>
-      <td>CT of right ankle without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T58</td>
-      <td>386231000119109</td>
-      <td>CT of left ankle without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T59</td>
-      <td>409681000119106</td>
-      <td>CT of left foot without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>T59</td>
-      <td>409691000119109</td>
-      <td>CT of right foot without contrast</td>
-      <td>US</td>
-    </tr>
-    <tr>
-      <td>U53</td>
-      <td>1892861000000106</td>
-      <td>Doppler ultrasonography compression venography of left lower limb</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>U53</td>
-      <td>1892871000000104</td>
-      <td>Doppler ultrasonography compression venography of right lower limb</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>U53</td>
-      <td>1892891000000100</td>
-      <td>Doppler ultrasonography compression venography of left upper limb</td>
-      <td>UK</td>
-    </tr>
-    <tr>
-      <td>U53</td>
-      <td>1892901000000104</td>
-      <td>Doppler ultrasonography compression venography of right upper limb</td>
-      <td>UK</td>
-    </tr>
-  </tbody>
-</table>
+<p>HTI Patient likewise inherits from the official <code class="language-plaintext highlighter-rouge">NhiPatient</code> profile from NHI IG release 1.6.5 (<code class="language-plaintext highlighter-rouge">hl7.org.nz.fhir.ig.nhi</code>), included in <code class="language-plaintext highlighter-rouge">input/resources</code> for the same reason, together with the NHI extensions and <code class="language-plaintext highlighter-rouge">NhiAddress</code> profile it references. As a result:</p>
+
+<ul>
+  <li><strong>Deviation from the alignment document:</strong> the alignment document asks for an <em>official</em> name, but NhiPatient invariant <code class="language-plaintext highlighter-rouge">nhi-nz-pat-1</code> only allows <code class="language-plaintext highlighter-rouge">Patient.name.use</code> to be empty, <code class="language-plaintext highlighter-rouge">nickname</code>, <code class="language-plaintext highlighter-rouge">maiden</code> or <code class="language-plaintext highlighter-rouge">temp</code>. HTI Patient therefore follows NHI: the name used for Inbound Docs API mapping is the one marked with the <code class="language-plaintext highlighter-rouge">iso21090-preferred</code> extension (<code class="language-plaintext highlighter-rouge">true</code>), with <code class="language-plaintext highlighter-rouge">use</code> absent.</li>
+  <li><code class="language-plaintext highlighter-rouge">Patient.name.given</code> is limited to two values (given name and other given names).</li>
+  <li>The <code class="language-plaintext highlighter-rouge">iso21090-preferred</code> extension is defined for <code class="language-plaintext highlighter-rouge">Address</code> and <code class="language-plaintext highlighter-rouge">ContactPoint</code> only in every release of the HL7 extensions package, but NhiPatient requires it on <code class="language-plaintext highlighter-rouge">HumanName</code>. The IG Publisher therefore reports the example patient as invalid, and every example bundle then fails its patient (and dependent) slice matching. These QA errors come from this upstream NHI defect (NHI’s own example patients use the same encoding) and need to be raised with Health NZ. They are expected in this release and cannot be suppressed.</li>
+</ul>
+
+<h3 id="snomed-ct-edition">SNOMED CT edition</h3>
+
+<p>The procedure value set uses all descendants of <code class="language-plaintext highlighter-rouge">363679005 |Imaging (procedure)|</code> and should use the latest New Zealand Edition of SNOMED CT. The edition URI and version are not pinned by the alignment document, while the IG build terminology service may validate against the International edition.</p>
+
+<h3 id="submission-semantics">Submission semantics</h3>
+
+<p>The bundle type is <code class="language-plaintext highlighter-rouge">collection</code>. API submission semantics and the amendment/correction marker remain outside the scope of this IG.</p>
+
+<h3 id="report-findings-representation">Report findings representation</h3>
+
+<p>Report findings remain represented by the extension specified by the alignment document rather than an Observation or <code class="language-plaintext highlighter-rouge">presentedForm</code>.</p>
 
 
 
@@ -464,7 +233,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 25, 2026 00:09+0000">2026-11-25</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sun, Nov 29, 2026 23:20+0000">2026-11-29</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

@@ -29,7 +29,7 @@ ext-1:Must have either extensions or value[x], not both {extension.exists() != v
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Procedure.extension:adverseEventType","Procedure.extension","adverseEventType","","",0,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type]]} {[]}
-","Adverse Event Type","Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
+","Adverse Event Type","Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).","","","","","","","","","",,,,,"",,,,"DomainResource.extension",0,*,"ele-1
 ","ele-1:All FHIR elements must have a @value or children {hasValue() or (children().count() > id.count())}
 ext-1:Must have either extensions or value[x], not both {extension.exists() != value.exists()}"
 "Procedure.extension:serviceVarianceReason","Procedure.extension","serviceVarianceReason","","",0,1,"","","","Extension {[CanonicalType[http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason]]} {[]}

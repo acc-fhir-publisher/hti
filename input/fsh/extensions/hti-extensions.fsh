@@ -28,7 +28,7 @@ Description: "Description of a delivered non-core service (SC-029)."
 Extension: HtiAdverseEventType
 Id: acc-hti-adverse-event-type
 Title: "Adverse Event Type"
-Description: "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)."
+Description: "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2)."
 * insert Hti-Metadata
 * insert Hti-Extension-Context(Procedure)
 * insert Hti-Simple-Extension(string)

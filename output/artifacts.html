@@ -142,19 +142,22 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          <a href="#1">Structures: Resource Profiles</a>
       </li>
       <li>
-         <a href="#2">Structures: Extension Definitions</a>
+         <a href="#2">Structures: Data Type Profiles</a>
       </li>
       <li>
-         <a href="#3">Terminology: Value Sets</a>
+         <a href="#3">Structures: Extension Definitions</a>
       </li>
       <li>
-         <a href="#4">Terminology: Code Systems</a>
+         <a href="#4">Terminology: Value Sets</a>
       </li>
       <li>
-         <a href="#5">Terminology: Naming Systems</a>
+         <a href="#5">Terminology: Code Systems</a>
       </li>
       <li>
-         <a href="#6">Example: Example Instances</a>
+         <a href="#6">Terminology: Naming Systems</a>
+      </li>
+      <li>
+         <a href="#7">Example: Example Instances</a>
       </li>
    </ul>
 </div>
@@ -267,9 +270,62 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 <p>The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID are both mandatory.</p>
 </td>
          </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-HPILocation.html"
+                  title="StructureDefinition/HPILocation">HPI Location</a>
+            </td>
+            <td>
+<p>A physical location from which health goods and/or services are provided.  They are also referred to as an HPI Facility.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-HPIOrganization.html"
+                  title="StructureDefinition/HPIOrganization">HPI Organization</a>
+            </td>
+            <td>
+<p>An entity that provides services of interest to, or is involved in, the business of health care service provision.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-HPIPractitioner.html"
+                  title="StructureDefinition/HPIPractitioner">HPI Practitioner</a>
+            </td>
+            <td>
+<p>The practitioner exposed by the HPI. This is the person who delivers healthcare or healthcare related services.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-NhiPatient.html"
+                  title="StructureDefinition/NhiPatient">NHI Patient</a>
+            </td>
+            <td>
+<p>The Patient resource exposed by the NHI.</p>
+</td>
+         </tr>
       </tbody>
    </table>
    <a name="2"> </a>
+   <h3>Structures: Data Type Profiles </h3>
+    <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-NhiAddress.html"
+                  title="StructureDefinition/NhiAddress">NHI Address</a>
+            </td>
+            <td>
+<p>Adds additional, NHI specific extensions</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="3"> </a>
    <h3>Structures: Extension Definitions </h3>
     <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -281,7 +337,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="StructureDefinition/acc-hti-adverse-event-type">Adverse Event Type</a>
             </td>
             <td>
-<p>Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2).</p>
+<p>Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2).</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-birth-place.html"
+                  title="StructureDefinition/birth-place">BirthPlace</a>
+            </td>
+            <td>
+<p>The country where the person was born</p>
 </td>
          </tr>
          <tr>
@@ -300,6 +365,51 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
             </td>
             <td>
 <p>The modality with a detailed description of what was undertaken (SC-042). Mandatory on every HTI DiagnosticReport.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-name-use-extra.html"
+                  title="StructureDefinition/name-use-extra">NameUseExtra</a>
+            </td>
+            <td>
+<p>Additional name use codes for NHI names</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nhi-address-derived.html"
+                  title="StructureDefinition/nhi-address-derived">NhiAddressDerived</a>
+            </td>
+            <td>
+<p>Address elements that are directly derived from the address validation service</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-not-validated-address-reason.html"
+                  title="StructureDefinition/not-validated-address-reason">NotValidatedAddressReason</a>
+            </td>
+            <td>
+<p>The reason why the address has not been validated</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nz-address-id.html"
+                  title="StructureDefinition/nz-address-id">NzAddressId</a>
+            </td>
+            <td>
+<p>Uniquely identifies this address as a physical entity. Will remain constant over time even if address administrative data such as DPID change</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-gender-original-text.html"
+                  title="StructureDefinition/gender-original-text">OriginalText</a>
+            </td>
+            <td>
+<p>The uncoded original text that was provided by the patient as their Gender</p>
 </td>
          </tr>
          <tr>
@@ -367,7 +477,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
       </tbody>
    </table>
-   <a name="3"> </a>
+   <a name="4"> </a>
    <h3>Terminology: Value Sets </h3>
     <p>These define sets of codes used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -384,7 +494,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
     <tr>
       <td>SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005</td>
       <td>Imaging (procedure)</td>
-      <td>(FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).</td>
+      <td>(FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues).</td>
     </tr>
   </tbody>
 </table>
@@ -464,7 +574,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
       </tbody>
    </table>
-   <a name="4"> </a>
+   <a name="5"> </a>
    <h3>Terminology: Code Systems </h3>
     <p>These define new code systems used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -476,7 +586,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
                   title="CodeSystem/acc-hti-procedure-status-reason">HTI Procedure Status Reason</a>
             </td>
             <td>
-<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.</p>
+<p>Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.</p>
 </td>
          </tr>
          <tr>
@@ -517,7 +627,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
       </tbody>
    </table>
-   <a name="5"> </a>
+   <a name="6"> </a>
    <h3>Terminology: Naming Systems </h3>
     <p>These define identifier and/or code system identities used by systems conforming to this implementation guide.</p>
 <table class="grid">
@@ -552,7 +662,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          </tr>
       </tbody>
    </table>
-   <a name="6"> </a>
+   <a name="7"> </a>
    <h3>Example: Example Instances </h3>
     <p>These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.</p>
 <table class="grid">
@@ -613,7 +723,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Nov 25, 2026 00:09+0000">2026-11-25</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.acc.co.nz">Accident Compensation Corporation</a>.  Package hl7.org.nz.fhir.ig.hti#0.4.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Sun, Nov 29, 2026 23:20+0000">2026-11-29</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

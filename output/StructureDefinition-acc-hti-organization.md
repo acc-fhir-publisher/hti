@@ -83,7 +83,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
   "kind" : "resource",
   "abstract" : false,
   "type" : "Organization",
-  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/NzOrganization",
+  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/HPIOrganization",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -96,12 +96,27 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
       "slicing" : {
         "discriminator" : [{
           "type" : "value",
+          "path" : "use"
+        },
+        {
+          "type" : "value",
           "path" : "system"
         }],
         "description" : "Slice by identifier system",
         "rules" : "open"
       },
       "min" : 2
+    },
+    {
+      "id" : "Organization.identifier:orgId",
+      "path" : "Organization.identifier",
+      "sliceName" : "orgId",
+      "short" : "HPI Organisation ID"
+    },
+    {
+      "id" : "Organization.identifier:orgId.value",
+      "path" : "Organization.identifier.value",
+      "min" : 1
     },
     {
       "id" : "Organization.identifier:accVendorId",
@@ -112,6 +127,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
       "max" : "1"
     },
     {
+      "id" : "Organization.identifier:accVendorId.use",
+      "path" : "Organization.identifier.use",
+      "min" : 1,
+      "patternCode" : "official"
+    },
+    {
       "id" : "Organization.identifier:accVendorId.system",
       "path" : "Organization.identifier.system",
       "min" : 1,
@@ -119,25 +140,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-organization
     },
     {
       "id" : "Organization.identifier:accVendorId.value",
-      "path" : "Organization.identifier.value",
-      "min" : 1
-    },
-    {
-      "id" : "Organization.identifier:hpiOrganisationId",
-      "path" : "Organization.identifier",
-      "sliceName" : "hpiOrganisationId",
-      "short" : "HPI Organisation ID",
-      "min" : 1,
-      "max" : "1"
-    },
-    {
-      "id" : "Organization.identifier:hpiOrganisationId.system",
-      "path" : "Organization.identifier.system",
-      "min" : 1,
-      "fixedUri" : "https://standards.digital.health.nz/ns/hpi-organisation-id"
-    },
-    {
-      "id" : "Organization.identifier:hpiOrganisationId.value",
       "path" : "Organization.identifier.value",
       "min" : 1
     }]

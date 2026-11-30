@@ -1,4 +1,4 @@
-Mapping of HTI fields to FHIR elements, following *FHIR Alignment v0.3* Appendix 1. SC IDs from the background requirements workbook are shown for traceability only.
+Mapping of HTI fields to FHIR elements, following *FHIR Alignment v0.4.0* Appendix 1. SC IDs from the background requirements workbook are shown for traceability only.
 
 | SC ID | HTI field | Report | Decline | FHIR element |
 |---|---|---|---|---|
@@ -6,19 +6,19 @@ Mapping of HTI fields to FHIR elements, following *FHIR Alignment v0.3* Appendix
 | SC-002 | ACC Claim Number | Y | Y | ServiceRequest.identifier[claimNumber] |
 | SC-003 | Client DOB | Y | Y | Patient.birthDate (1..1) |
 | SC-004 | Client NHI | Y | Y | Patient.identifier[NHI] (0..1) |
-| SC-005 | Supplier ID | Y | Y | ServiceRequest.performer -> Organization.identifier[accVendorId] + [hpiOrganisationId] |
-| SC-007 | Facility ID | Y | Y | ServiceRequest.locationReference -> Location.identifier[accFacilityId] + [hpiFacilityId] |
+| SC-005 | Supplier ID | Y | Y | ServiceRequest.performer -> Organization.identifier[accVendorId] + [orgId] |
+| SC-007 | Facility ID | Y | Y | ServiceRequest.locationReference -> Location.identifier[accFacilityId] + [facId] |
 | SC-008 | Referral Received Date | Y | Y | ServiceRequest.extension[referralReceivedDate] |
-| SC-009 | Referring Provider ID | Y | Y | ServiceRequest.requester -> Practitioner.identifier[accProviderId] + [hpiPersonId] |
+| SC-009 | Referring Provider ID | Y | Y | ServiceRequest.requester -> Practitioner.identifier[accProviderId] + [HPI] |
 | SC-012 | Requested Procedure | Y | Y | ServiceRequest.code (ACC HTI Procedure: SNOMED CT descendants of 363679005) |
 | SC-013 | Clinical Details | Y | Y | ServiceRequest.note.text |
 | SC-014 | Requested Side | - | - | n/a - procedure codes are site/laterality specific |
 | SC-016 | Referral Decision Date | Y | Y | ServiceRequest.extension[referralDecisionDate] |
 | SC-017 | Referral Outcome | - | - | Implied by bundle profile |
 | SC-018 | Decline Reason | - | Y | ServiceRequest.extension[declineReason] |
-| SC-019 | Decline Reason - Other | - | - | Not carried (not in FHIR Alignment v0.3; see Open Issues) |
+| SC-019 | Decline Reason - Other | - | - | Not carried (not in FHIR Alignment v0.4.0; see Open Issues) |
 | SC-024 | Service Not Completed Reason | Y | - | Procedure.status + Procedure.statusReason |
-| SC-025 | Service Not Completed - Other | - | - | Not carried (not in FHIR Alignment v0.3; see Open Issues) |
+| SC-025 | Service Not Completed - Other | - | - | Not carried (not in FHIR Alignment v0.4.0; see Open Issues) |
 | SC-026 | Service Delivered Date | Y | - | Procedure.performedDateTime (planned date when not-done) |
 | SC-027 | Delivered Procedure | Y | - | Procedure.code (ACC HTI Procedure: SNOMED CT descendants of 363679005) |
 | SC-029 | Delivered Non-Core Service Description | Y | - | Procedure.extension[nonCoreServiceDescription] |

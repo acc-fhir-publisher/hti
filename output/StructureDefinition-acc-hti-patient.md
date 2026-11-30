@@ -88,7 +88,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
   "kind" : "resource",
   "abstract" : false,
   "type" : "Patient",
-  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/NzPatient",
+  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/NhiPatient",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -105,13 +105,19 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-patient.csv)
     {
       "id" : "Patient.name",
       "path" : "Patient.name",
+      "short" : "Client preferred name (NHI marks it with the preferred extension rather than use = official)",
       "min" : 1,
       "max" : "1"
     },
     {
-      "id" : "Patient.name.use",
-      "path" : "Patient.name.use",
-      "patternCode" : "official"
+      "id" : "Patient.name.extension:preferred",
+      "path" : "Patient.name.extension",
+      "sliceName" : "preferred"
+    },
+    {
+      "id" : "Patient.name.extension:preferred.value[x]",
+      "path" : "Patient.name.extension.value[x]",
+      "patternBoolean" : true
     },
     {
       "id" : "Patient.name.family",

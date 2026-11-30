@@ -655,7 +655,7 @@
        fhir:ElementDefinition.sliceName [ fhir:value "reportDelayReason" ] ;
        fhir:ElementDefinition.short [ fhir:value "Report Delay Reason" ] ;
        fhir:ElementDefinition.definition [ fhir:value "Coded reason the report was provided outside the agreed timeframe (SC-039)." ] ;
-       fhir:ElementDefinition.comment [ fhir:value "Optional; no conditional rule (FHIR Alignment v0.3 s4.3)." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "Optional; no conditional rule (FHIR Alignment v0.4.0 s4.3)." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ] ;
        fhir:ElementDefinition.base [
@@ -2320,7 +2320,7 @@
        fhir:Element.id [ fhir:value "DiagnosticReport.extension:reportDelayReason" ] ;
        fhir:ElementDefinition.path [ fhir:value "DiagnosticReport.extension" ] ;
        fhir:ElementDefinition.sliceName [ fhir:value "reportDelayReason" ] ;
-       fhir:ElementDefinition.comment [ fhir:value "Optional; no conditional rule (FHIR Alignment v0.3 s4.3)." ] ;
+       fhir:ElementDefinition.comment [ fhir:value "Optional; no conditional rule (FHIR Alignment v0.4.0 s4.3)." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ] ;
        fhir:ElementDefinition.type [

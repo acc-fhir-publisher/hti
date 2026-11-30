@@ -41,7 +41,7 @@
   ] ;
   fhir:NamingSystem.responsible [ fhir:value "ACC New Zealand"] ;
   fhir:NamingSystem.description [ fhir:value "ACC-assigned identifier for a registered provider (practitioner)."] ;
-  fhir:NamingSystem.usage [ fhir:value "Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG)."] ;
+  fhir:NamingSystem.usage [ fhir:value "Defined by the ACC HTI IG (FHIR Alignment v0.4.0 leaves identifier systems to the IG)."] ;
   fhir:NamingSystem.uniqueId [
      fhir:index 0 ;
      fhir:NamingSystem.uniqueId.type [ fhir:value "uri" ] ;

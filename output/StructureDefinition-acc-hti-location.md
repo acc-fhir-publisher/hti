@@ -73,7 +73,7 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
   "kind" : "resource",
   "abstract" : false,
   "type" : "Location",
-  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/NzLocation",
+  "baseDefinition" : "http://hl7.org.nz/fhir/StructureDefinition/HPILocation",
   "derivation" : "constraint",
   "differential" : {
     "element" : [{
@@ -86,12 +86,27 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
       "slicing" : {
         "discriminator" : [{
           "type" : "value",
+          "path" : "use"
+        },
+        {
+          "type" : "value",
           "path" : "system"
         }],
         "description" : "Slice by identifier system",
         "rules" : "open"
       },
       "min" : 2
+    },
+    {
+      "id" : "Location.identifier:facId",
+      "path" : "Location.identifier",
+      "sliceName" : "facId",
+      "short" : "HPI Facility ID"
+    },
+    {
+      "id" : "Location.identifier:facId.value",
+      "path" : "Location.identifier.value",
+      "min" : 1
     },
     {
       "id" : "Location.identifier:accFacilityId",
@@ -102,6 +117,12 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
       "max" : "1"
     },
     {
+      "id" : "Location.identifier:accFacilityId.use",
+      "path" : "Location.identifier.use",
+      "min" : 1,
+      "patternCode" : "official"
+    },
+    {
       "id" : "Location.identifier:accFacilityId.system",
       "path" : "Location.identifier.system",
       "min" : 1,
@@ -109,25 +130,6 @@ Other representations of profile: [CSV](StructureDefinition-acc-hti-location.csv
     },
     {
       "id" : "Location.identifier:accFacilityId.value",
-      "path" : "Location.identifier.value",
-      "min" : 1
-    },
-    {
-      "id" : "Location.identifier:hpiFacilityId",
-      "path" : "Location.identifier",
-      "sliceName" : "hpiFacilityId",
-      "short" : "HPI Facility ID",
-      "min" : 1,
-      "max" : "1"
-    },
-    {
-      "id" : "Location.identifier:hpiFacilityId.system",
-      "path" : "Location.identifier.system",
-      "min" : 1,
-      "fixedUri" : "https://standards.digital.health.nz/ns/hpi-facility-id"
-    },
-    {
-      "id" : "Location.identifier:hpiFacilityId.value",
       "path" : "Location.identifier.value",
       "min" : 1
     }]

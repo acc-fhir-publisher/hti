@@ -30,7 +30,7 @@
   </contact>
   <responsible value="ACC New Zealand"/>
   <description value="ACC-assigned identifier for a supplier facility (location)."/>
-  <usage value="Defined by the ACC HTI IG (FHIR Alignment v0.3 leaves identifier systems to the IG)."/>
+  <usage value="Defined by the ACC HTI IG (FHIR Alignment v0.4.0 leaves identifier systems to the IG)."/>
   <uniqueId>
     <type value="uri"/>
     <value value="http://hl7.org.nz/fhir/NamingSystem/acc-facility-id"/>

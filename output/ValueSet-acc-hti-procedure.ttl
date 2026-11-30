@@ -33,7 +33,7 @@
        fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
      ]
   ] ;
-  fhir:ValueSet.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.3 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."] ;
+  fhir:ValueSet.description [ fhir:value "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)| (FHIR Alignment v0.4.0 Appendix 2). The latest New Zealand Edition of SNOMED CT is to be used; the edition is not pinned in this draft (see Open Issues)."] ;
   fhir:ValueSet.copyright [ fhir:value "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."] ;
   fhir:ValueSet.compose [
      fhir:ValueSet.compose.include [

@@ -34,8 +34,16 @@
 * [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.md)
 * [HTI Stopped Reason](ValueSet-acc-hti-stopped-reason.md)
 
+### Complex-type Profiles
+
+* [NHI Address](StructureDefinition-NhiAddress.md)
+
 ### Resource Profiles
 
+* [HPI Location](StructureDefinition-HPILocation.md)
+* [HPI Organization](StructureDefinition-HPIOrganization.md)
+* [HPI Practitioner](StructureDefinition-HPIPractitioner.md)
+* [NHI Patient](StructureDefinition-NhiPatient.md)
 * [ACC HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.md)
 * [ACC HTI Facility](StructureDefinition-acc-hti-location.md)
 * [ACC HTI Supplier Organization](StructureDefinition-acc-hti-organization.md)
@@ -60,6 +68,12 @@
 * [Report Delay Reason](StructureDefinition-acc-hti-report-delay-reason.md)
 * [Report Findings](StructureDefinition-acc-hti-report-findings.md)
 * [Service Variance Reason](StructureDefinition-acc-hti-service-variance-reason.md)
+* [BirthPlace](StructureDefinition-birth-place.md)
+* [OriginalText](StructureDefinition-gender-original-text.md)
+* [NameUseExtra](StructureDefinition-name-use-extra.md)
+* [NhiAddressDerived](StructureDefinition-nhi-address-derived.md)
+* [NotValidatedAddressReason](StructureDefinition-not-validated-address-reason.md)
+* [NzAddressId](StructureDefinition-nz-address-id.md)
 
 ### ImplementationGuides
 

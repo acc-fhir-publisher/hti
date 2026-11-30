@@ -539,7 +539,7 @@
        fhir:ElementDefinition.path [ fhir:value "Procedure.extension" ] ;
        fhir:ElementDefinition.sliceName [ fhir:value "adverseEventType" ] ;
        fhir:ElementDefinition.short [ fhir:value "Adverse Event Type" ] ;
-       fhir:ElementDefinition.definition [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.3 s4.2)." ] ;
+       fhir:ElementDefinition.definition [ fhir:value "Free-text description of a self-identified adverse event (FHIR Alignment v0.4.0 s4.2)." ] ;
        fhir:ElementDefinition.min [ fhir:value "0"^^xsd:nonNegativeInteger ] ;
        fhir:ElementDefinition.max [ fhir:value "1" ] ;
        fhir:ElementDefinition.base [

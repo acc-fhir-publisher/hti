@@ -33,7 +33,7 @@
        fhir:ContactPoint.value [ fhir:value "integrationsupport@acc.co.nz" ]
      ]
   ] ;
-  fhir:CodeSystem.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2."] ;
+  fhir:CodeSystem.description [ fhir:value "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2."] ;
   fhir:CodeSystem.copyright [ fhir:value "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved."] ;
   fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
   fhir:CodeSystem.content [ fhir:value "complete"] ;

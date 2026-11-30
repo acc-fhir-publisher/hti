@@ -23,4 +23,4 @@ Description: "Metadata and key content of the radiology report produced for the 
     $hti-report-findings named reportFindings 1..1 and
     $hti-report-comparison named reportComparison 0..1 and
     $hti-report-delay-reason named reportDelayReason 0..1
-* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.3 s4.3)."
+* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.4.0 s4.3)."

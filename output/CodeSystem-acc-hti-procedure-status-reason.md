@@ -13,7 +13,7 @@
 | **Copyright/Legal**: ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved. | |
 
  
-Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2. 
+Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2. 
 
  This Code system is referenced in the content logical definition of the following value sets: 
 
@@ -48,7 +48,7 @@ Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusRe
       "value" : "integrationsupport@acc.co.nz"
     }]
   }],
-  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.3 Appendix 2.",
+  "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.",
   "copyright" : "ACC New Zealand 2026+; Licensed Under Creative Commons No Rights Reserved.",
   "caseSensitive" : true,
   "content" : "complete",
