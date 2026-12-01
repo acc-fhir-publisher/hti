@@ -186,6 +186,9 @@
       "Bundle.entry.resource",
       "Procedure"
     ],
+    "http://hl7.org.nz/fhir/StructureDefinition/acc-patient-occupation": [
+      "Patient"
+    ],
     "http://hl7.org.nz/fhir/StructureDefinition/additional-authorisation": [
       "Practitioner.qualification"
     ],
@@ -198,6 +201,9 @@
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/condition-on-practice": [
       "Practitioner.qualification"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/country-name": [
+      "Location.address"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/death-date": [
       "Practitioner"
@@ -221,8 +227,19 @@
       "Location",
       "Organization"
     ],
+    "http://hl7.org.nz/fhir/StructureDefinition/gender-original-text": [
+      "Patient.gender"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/information-source": [
+      "Patient.birthDate",
+      "Patient.deceased[x]",
+      "Patient.name"
+    ],
     "http://hl7.org.nz/fhir/StructureDefinition/messaging-address": [
-      "Location"
+      "Location",
+      "Organization",
+      "Patient",
+      "Practitioner"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/nz-citizenship": [
       "Patient"
@@ -237,6 +254,9 @@
     "http://hl7.org.nz/fhir/StructureDefinition/nz-iwi": [
       "Patient",
       "Practitioner"
+    ],
+    "http://hl7.org.nz/fhir/StructureDefinition/nz-residency": [
+      "Patient"
     ],
     "http://hl7.org.nz/fhir/StructureDefinition/pho": [
       "Location",
@@ -280,6 +300,9 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
       "StructureDefinition.snapshot.element"
+    ],
+    "http://hl7.org/fhir/StructureDefinition/patient-interpreterRequired|4.0.1": [
+      "Patient"
     ],
     "http://hl7.org/fhir/StructureDefinition/regex": [
       "StructureDefinition.snapshot.element.type"

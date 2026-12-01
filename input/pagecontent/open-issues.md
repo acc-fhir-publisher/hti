@@ -14,7 +14,7 @@ The alignment document uses some R5 element/type names. This IG is FHIR R4 and u
 
 ### New Zealand base profiles
 
-The HTI Organization, Practitioner and Location profiles inherit from the official HPI R4 profiles (`HPIOrganization`, `HPIPractitioner`, and `HPILocation`) from HPI IG release 1.4.10. The HPI IG is published as a website but is not available from the standard FHIR package registries, so the profile JSON resources are included in `input/resources` to make the dependency reproducible. The HTI profiles additionally require the ACC identifier slices.
+The HTI Organization, Practitioner and Location profiles inherit from the official HPI R4 profiles (`HPIOrganization`, `HPIPractitioner`, and `HPILocation`) from HPI IG release 1.4.10. The HPI IG is published as a website but is not available from the standard FHIR package registries, so the profile JSON resources are included in `input/resources` to make the dependency reproducible. The included `HPILocation` has one local change: its `Location.operationalStatus` binding is pinned to `http://terminology.hl7.org/ValueSet/v2-0116|3.0.0`, because more than one version of that ValueSet is in the dependency tree. The HTI profiles additionally require the ACC identifier slices.
 
 HTI Patient inherits from `NzPatient` (`fhir.org.nz.ig.base`), not the NHI `NhiPatient` profile. NhiPatient requires the `iso21090-preferred` extension on `Patient.name`, but every release of the HL7 extensions package allows that extension only on `Address` and `ContactPoint`, so conformant patients fail validation. NhiPatient also does not allow `Patient.name.use = official`, which the alignment document requires.
 

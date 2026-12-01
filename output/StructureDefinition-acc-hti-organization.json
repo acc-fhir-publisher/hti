@@ -258,7 +258,7 @@
         }],
         "strength" : "preferred",
         "description" : "A human language.",
-        "valueSet" : "http://hl7.org/fhir/ValueSet/languages"
+        "valueSet" : "http://hl7.org/fhir/ValueSet/languages|4.0.1"
       }
     },
     {
@@ -398,7 +398,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Organization.extension:funded-programme",
@@ -434,7 +435,45 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
+    },
+    {
+      "id" : "Organization.extension:messaging-address",
+      "path" : "Organization.extension",
+      "sliceName" : "messaging-address",
+      "short" : "Messaging Address",
+      "definition" : "The address to where electronic communications might be sent. For historical reasons, there is an overlap with edi-address.",
+      "min" : 0,
+      "max" : "*",
+      "base" : {
+        "path" : "DomainResource.extension",
+        "min" : 0,
+        "max" : "*"
+      },
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/messaging-address"]
+      }],
+      "condition" : ["ele-1"],
+      "constraint" : [{
+        "key" : "ele-1",
+        "severity" : "error",
+        "human" : "All FHIR elements must have a @value or children",
+        "expression" : "hasValue() or (children().count() > id.count())",
+        "xpath" : "@value|f:*|h:div",
+        "source" : "http://hl7.org/fhir/StructureDefinition/Element"
+      },
+      {
+        "key" : "ext-1",
+        "severity" : "error",
+        "human" : "Must have either extensions or value[x], not both",
+        "expression" : "extension.exists() != value.exists()",
+        "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
+        "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
+      }],
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Organization.modifierExtension",
@@ -2698,7 +2737,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Organization.alias.extension:alias-type.id",
@@ -2831,6 +2871,10 @@
       }],
       "isModifier" : false,
       "isSummary" : false,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "https://nzhts.digital.health.nz/fhir/ValueSet/alias-type-code"
+      },
       "mapping" : [{
         "identity" : "rim",
         "map" : "N/A"
@@ -3507,7 +3551,7 @@
         }],
         "strength" : "extensible",
         "description" : "The purpose for which you would contact a contact party.",
-        "valueSet" : "http://hl7.org/fhir/ValueSet/contactentity-type"
+        "valueSet" : "http://hl7.org/fhir/ValueSet/contactentity-type|4.0.1"
       },
       "mapping" : [{
         "identity" : "rim",
@@ -3634,7 +3678,7 @@
       },
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Endpoint"]
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Endpoint|4.0.1"]
       }],
       "constraint" : [{
         "key" : "ele-1",

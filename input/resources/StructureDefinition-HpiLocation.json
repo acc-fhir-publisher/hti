@@ -2100,7 +2100,7 @@
         }],
         "strength" : "preferred",
         "description" : "The operational status if the location (where typically a bed/room).",
-        "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0116"
+        "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0116|3.0.0"
       },
       "mapping" : [{
         "identity" : "w5",
@@ -4469,7 +4469,11 @@
     {
       "id" : "Location.operationalStatus",
       "path" : "Location.operationalStatus",
-      "max" : "0"
+      "max" : "0",
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0116|3.0.0"
+      }
     },
     {
       "id" : "Location.alias.extension:alias-type",

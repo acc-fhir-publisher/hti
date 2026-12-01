@@ -2,6 +2,8 @@
 Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
 Alias: $SCT = http://snomed.info/sct
 Alias: $event-status = http://hl7.org/fhir/event-status
+// version-pinned: multiple hl7.terminology versions are in the dependency tree
+Alias: $v3-service-delivery-location-role-type-vs = http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0
 Alias: $nz-patient = http://hl7.org.nz/fhir/StructureDefinition/NzPatient
 Alias: $nz-practitioner = http://hl7.org.nz/fhir/StructureDefinition/NzPractitioner
 Alias: $nz-organization = http://hl7.org.nz/fhir/StructureDefinition/NzOrganization

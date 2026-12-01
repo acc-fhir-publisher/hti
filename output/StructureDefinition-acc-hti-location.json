@@ -232,7 +232,7 @@
         }],
         "strength" : "preferred",
         "description" : "A human language.",
-        "valueSet" : "http://hl7.org/fhir/ValueSet/languages"
+        "valueSet" : "http://hl7.org/fhir/ValueSet/languages|4.0.1"
       }
     },
     {
@@ -372,7 +372,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Location.extension:established",
@@ -408,7 +409,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Location.extension:funded-programme",
@@ -444,7 +446,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Location.extension:pho",
@@ -480,7 +483,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Location.extension:messaging-address",
@@ -499,6 +503,7 @@
         "code" : "Extension",
         "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/messaging-address"]
       }],
+      "condition" : ["ele-1"],
       "constraint" : [{
         "key" : "ele-1",
         "severity" : "error",
@@ -512,7 +517,7 @@
         "severity" : "error",
         "human" : "Must have either extensions or value[x], not both",
         "expression" : "extension.exists() != value.exists()",
-        "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), \"value\")])",
+        "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
       "isModifier" : false,
@@ -2154,13 +2159,8 @@
       "isModifier" : false,
       "isSummary" : true,
       "binding" : {
-        "extension" : [{
-          "url" : "http://hl7.org/fhir/StructureDefinition/elementdefinition-bindingName",
-          "valueString" : "OperationalStatus"
-        }],
         "strength" : "preferred",
-        "description" : "The operational status if the location (where typically a bed/room).",
-        "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0116"
+        "valueSet" : "http://terminology.hl7.org/ValueSet/v2-0116|3.0.0"
       },
       "mapping" : [{
         "identity" : "w5",
@@ -2333,7 +2333,8 @@
         "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), 'value')])",
         "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
       }],
-      "isModifier" : false
+      "isModifier" : false,
+      "isSummary" : false
     },
     {
       "id" : "Location.alias.extension:alias-type.id",
@@ -2466,6 +2467,10 @@
       }],
       "isModifier" : false,
       "isSummary" : false,
+      "binding" : {
+        "strength" : "preferred",
+        "valueSet" : "https://nzhts.digital.health.nz/fhir/ValueSet/alias-type-code"
+      },
       "mapping" : [{
         "identity" : "rim",
         "map" : "N/A"
@@ -3220,6 +3225,42 @@
       "isSummary" : false
     },
     {
+      "id" : "Location.address.extension:country-name",
+      "path" : "Location.address.extension",
+      "sliceName" : "country-name",
+      "short" : "The name of the country. The ISO code should be in the country property",
+      "definition" : "The display name for a country in an address.",
+      "min" : 0,
+      "max" : "1",
+      "base" : {
+        "path" : "Element.extension",
+        "min" : 0,
+        "max" : "*"
+      },
+      "type" : [{
+        "code" : "Extension",
+        "profile" : ["http://hl7.org.nz/fhir/StructureDefinition/country-name"]
+      }],
+      "constraint" : [{
+        "key" : "ele-1",
+        "severity" : "error",
+        "human" : "All FHIR elements must have a @value or children",
+        "expression" : "hasValue() or (children().count() > id.count())",
+        "xpath" : "@value|f:*|h:div",
+        "source" : "http://hl7.org/fhir/StructureDefinition/Element"
+      },
+      {
+        "key" : "ext-1",
+        "severity" : "error",
+        "human" : "Must have either extensions or value[x], not both",
+        "expression" : "extension.exists() != value.exists()",
+        "xpath" : "exists(f:extension)!=exists(f:*[starts-with(local-name(.), \"value\")])",
+        "source" : "http://hl7.org/fhir/StructureDefinition/Extension"
+      }],
+      "isModifier" : false,
+      "isSummary" : false
+    },
+    {
       "id" : "Location.address.use",
       "path" : "Location.address.use",
       "short" : "work | old - purpose of this address",
@@ -3592,7 +3633,7 @@
     {
       "id" : "Location.address.country",
       "path" : "Location.address.country",
-      "short" : "Country (e.g. can be ISO 3166 2 or 3 letter code)",
+      "short" : "Should be the ISO 3166 code",
       "definition" : "Country - a nation as commonly understood or generally accepted.",
       "comment" : "ISO 3166 3 letter codes can be used in place of a human readable country name.",
       "min" : 0,
@@ -3715,7 +3756,7 @@
         }],
         "strength" : "example",
         "description" : "Physical form of the location.",
-        "valueSet" : "http://hl7.org/fhir/ValueSet/location-physical-type"
+        "valueSet" : "http://hl7.org/fhir/ValueSet/location-physical-type|4.0.1"
       },
       "mapping" : [{
         "identity" : "w5",
@@ -4345,7 +4386,7 @@
       },
       "type" : [{
         "code" : "Reference",
-        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Endpoint"]
+        "targetProfile" : ["http://hl7.org/fhir/StructureDefinition/Endpoint|4.0.1"]
       }],
       "constraint" : [{
         "key" : "ele-1",

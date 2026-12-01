@@ -28,6 +28,7 @@ Description: "Common constraints for the HTI referral received by the supplier a
 * locationReference 1..1
 * locationReference only Reference(HtiLocation)
 * locationReference ^short = "Facility (SC-007)"
+* locationCode from $v3-service-delivery-location-role-type-vs (example)
 * extension contains
     $hti-referral-received-date named referralReceivedDate 1..1 and
     $hti-referral-decision-date named referralDecisionDate 1..1

@@ -8,9 +8,9 @@
     "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.",
     "uses" : {
     },
-    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
     "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
-    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason"
+    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason"
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
@@ -162,7 +162,7 @@
     "oids" : ["2.16.840.1.113883.4.642.4.58"],
     "uses" : {
     },
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/nhi-use-code" : "Valid use values for NHI",
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-nhi-use.html" : "Valid use values for NHI",
     "http://hl7.org/fhir/R4/valueset-identifier-use.html" : "IdentifierUse"
   },
   {
@@ -259,26 +259,26 @@
     "oids" : ["2.16.840.1.113883.6.96"],
     "uses" : {
     },
-    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
     "http://hl7.org/fhir/R4/valueset-clinical-findings.html" : "SNOMED CT Clinical Findings",
-    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes",
-    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
-    "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
-    "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes",
     "http://hl7.org/fhir/R4/valueset-body-site.html" : "SNOMED CT Body Structures",
-    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
-    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
-    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
-    "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
+    "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "http://hl7.org/fhir/R4/valueset-device-kind.html" : "FHIR Device Types",
     "http://hl7.org/fhir/R4/valueset-performer-role.html" : "Procedure Performer Role Codes",
-    "http://hl7.org/fhir/R4/valueset-device-action.html" : "Procedure Device Action Codes"
+    "http://hl7.org/fhir/R4/valueset-procedure-reason.html" : "Procedure Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-medication-as-needed-reason.html" : "SNOMED CT Medication As Needed Reason Codes",
+    "http://hl7.org/fhir/R4/valueset-procedure-category.html" : "Procedure Category Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-procedure-followup.html" : "Procedure Follow up Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-procedure-outcome.html" : "Procedure Outcome Codes (SNOMED CT)",
+    "http://hl7.org/fhir/R4/valueset-servicerequest-category.html" : "Service Request Category Codes",
+    "http://hl7.org/fhir/R4/valueset-servicerequest-orderdetail.html" : "Service Request Order Details Codes",
+    "http://hl7.org/fhir/R4/valueset-participant-role.html" : "Participant Roles",
+    "http://hl7.org/fhir/R4/valueset-condition-code.html" : "Condition/Problem/Diagnosis Codes"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/contactentity-type",
-    "version" : "1.0.0",
-    "status" : "draft",
+    "version" : "2.0.0",
+    "status" : "active",
     "name" : "ContactEntityType",
     "title" : "Contact entity type",
     "description" : "This example value set defines a set of codes that can be used to indicate the purpose for which you would contact a contact party.",
@@ -289,8 +289,8 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/location-physical-type",
-    "version" : "2.0.0",
-    "status" : "draft",
+    "version" : "2.0.1",
+    "status" : "active",
     "name" : "LocationType",
     "title" : "Location type",
     "description" : "This example value set defines a set of codes that can be used to indicate the physical form of the Location.\r\rThis includes several 'non physical' codes which are still considered a location.",
@@ -301,7 +301,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0074",
-    "version" : "2.5.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "DiagnosticServiceSectionId",
     "title" : "diagnosticServiceSectionId",
@@ -313,7 +313,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0116",
-    "version" : "2.2.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "BedStatus",
     "title" : "bedStatus",
@@ -321,11 +321,11 @@
     "oids" : ["2.16.840.1.113883.18.47"],
     "uses" : {
     },
-    "http://terminology.hl7.org/5.5.0/ValueSet-v2-0116.html" : "hl7VS-bedStatus"
+    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0116.html" : "hl7VS-bedStatus"
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0131",
-    "version" : "2.1.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "ContactRole2",
     "title" : "contactRole2",
@@ -337,7 +337,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v2-0203",
-    "version" : "4.0.0",
+    "version" : "5.0.0",
     "status" : "active",
     "name" : "IdentifierType",
     "title" : "identifierType",
@@ -349,7 +349,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
-    "version" : "3.0.0",
+    "version" : "4.0.0",
     "status" : "active",
     "name" : "MaritalStatus",
     "title" : "MaritalStatus",
@@ -361,7 +361,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-NullFlavor",
-    "version" : "3.0.0",
+    "version" : "4.0.0",
     "status" : "active",
     "name" : "NullFlavor",
     "title" : "NullFlavor",
@@ -373,7 +373,7 @@
   },
   {
     "url" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
-    "version" : "3.0.0",
+    "version" : "4.0.0",
     "status" : "active",
     "name" : "RoleCode",
     "title" : "RoleCode",
@@ -381,7 +381,18 @@
     "oids" : ["2.16.840.1.113883.5.111"],
     "uses" : {
     },
-    "http://terminology.hl7.org/5.5.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+    "http://terminology.hl7.org/7.2.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+  },
+  {
+    "url" : "https://standards.digital.health.nz/ns/alias-type-code",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "AliasType",
+    "title" : "Type of Alias",
+    "description" : "Used in Organization and Location to indicate what is the type of Alias",
+    "uses" : {
+    },
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-org-and-location-alias-type.html" : "Alias types"
   },
   {
     "url" : "https://standards.digital.health.nz/ns/information-source-code",
@@ -392,29 +403,29 @@
     "description" : "All possible sources of information",
     "uses" : {
     },
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code" : "Death date Information Source"
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-dod-information-source-code.html" : "Death date Information Source"
   },
   {
     "url" : "https://standards.digital.health.nz/ns/practitioner-additional-authorisation-code",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : "AdditionalAuthorisation",
     "title" : "Additional Authorisation",
     "description" : "Additional authorisations that a practitioner is authorised to practice or prescribe.",
     "uses" : {
     },
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-additional-authorisation-code" : "Additional Practitioner authorisations"
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-practitioner-additional-authorisation-code.html" : "Additional Practitioner authorisations"
   },
   {
     "url" : "https://standards.digital.health.nz/ns/practitioner-scope-of-practice-code",
-    "version" : "1.0.0",
+    "version" : "2.1.0",
     "status" : "active",
     "name" : "ScopeOfPractice",
     "title" : "Scope of practice",
     "description" : "A classification of the type or range of health services that a practitioner is authorised to provide, as determined by the Responsible Authority or other statutory authority (e.g. PHARMAC), that is, what the practitioner can or cannot do. It includes Scope of Practice as defined by the Health Practitioners Competence Assurance Act 2003, any special authorisations granted, and any conditions or limitations imposed by the Responsible Authority.",
     "uses" : {
     },
-    "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-scope-of-practice" : "Scope of practice"
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-practitioner-scope-of-practice.html" : "Scope of practice"
   },
   {
     "url" : "urn:ietf:bcp:47",

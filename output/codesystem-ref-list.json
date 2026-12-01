@@ -8,9 +8,9 @@
     "description" : "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason). FHIR Alignment v0.4.0 Appendix 2.",
     "uses" : {
     },
-    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason",
+    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason",
     "ValueSet-acc-hti-not-done-reason.html" : "HTI Not-Done Reason",
-    "ValueSet-acc-hti-stopped-reason.html" : "HTI Stopped Reason"
+    "ValueSet-acc-hti-procedure-status-reason.html" : "HTI Procedure Status Reason"
   },
   {
     "url" : "http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason",
@@ -81,26 +81,50 @@
     "ValueSet-acc-hti-procedure.html" : "ACC HTI Procedure"
   },
   {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0116",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "BedStatus",
+    "title" : "bedStatus",
+    "description" : "Code system of concepts which specify the state of a bed in an inpatient setting, and is used to determine if a patient may be assigned to it or not.  Used in HL7 Version 2.x messaging in the DLD and PV1 segments.",
+    "oids" : ["2.16.840.1.113883.18.47"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.2.0/ValueSet-v2-0116.html" : "hl7VS-bedStatus"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+    "version" : "4.0.0",
+    "status" : "active",
+    "name" : "RoleCode",
+    "title" : "RoleCode",
+    "description" : "A set of codes further specifying the kind of Role; specific classification codes for further qualifying RoleClass codes.",
+    "oids" : ["2.16.840.1.113883.5.111"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.2.0/ValueSet-v3-ServiceDeliveryLocationRoleType.html" : "ServiceDeliveryLocationRoleType"
+  },
+  {
     "url" : "https://standards.digital.health.nz/ns/practitioner-additional-authorisation-code",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : "AdditionalAuthorisation",
     "title" : "Additional Authorisation",
     "description" : "Additional authorisations that a practitioner is authorised to practice or prescribe.",
     "uses" : {
     },
-    "https://simplifier.net/resolve?scope=fhir.org.nz.ig.base@3.0.0&canonical=https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-additional-authorisation-code" : "Additional Practitioner authorisations"
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-practitioner-additional-authorisation-code.html" : "Additional Practitioner authorisations"
   },
   {
     "url" : "https://standards.digital.health.nz/ns/practitioner-scope-of-practice-code",
-    "version" : "1.0.0",
+    "version" : "2.1.0",
     "status" : "active",
     "name" : "ScopeOfPractice",
     "title" : "Scope of practice",
     "description" : "A classification of the type or range of health services that a practitioner is authorised to provide, as determined by the Responsible Authority or other statutory authority (e.g. PHARMAC), that is, what the practitioner can or cannot do. It includes Scope of Practice as defined by the Health Practitioners Competence Assurance Act 2003, any special authorisations granted, and any conditions or limitations imposed by the Responsible Authority.",
     "uses" : {
     },
-    "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-scope-of-practice" : "Scope of practice"
+    "http://fhir.org.nz/ig/base/3.1.0/ValueSet-practitioner-scope-of-practice.html" : "Scope of practice"
   },
   {
     "url" : "urn:iso:std:iso:3166",

@@ -1,14 +1,14 @@
 HTI : Validation Results
 =========================================
 
-err = 1, warn = 93, info = 56, broken links = 0
+err = 1, warn = 86, info = 56, broken links = 0
 IG Publisher Version: 3.0.8
-Generated Mon Nov 30 23:44:21 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.ig.hti#0.4.0 (canonical = http://hl7.org.nz/fhir)
+Generated Tue Dec 01 00:40:14 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.ig.hti#0.4.0 (canonical = http://hl7.org.nz/fhir)
  Build Errors : 1 / 21 / 0
- /ig/fsh-generated/resources/Bundle-hti-referral-decline : 0 / 1 / 17
- /ig/fsh-generated/resources/Bundle-hti-report-completed : 0 / 1 / 31
- /ig/fsh-generated/resources/Bundle-hti-report-not-done : 0 / 1 / 23
- /ig/fsh-generated/resources/Bundle-hti-report-stopped : 0 / 1 / 31
+ /ig/fsh-generated/resources/Bundle-hti-referral-decline : 0 / 0 / 17
+ /ig/fsh-generated/resources/Bundle-hti-report-completed : 0 / 0 / 31
+ /ig/fsh-generated/resources/Bundle-hti-report-not-done : 0 / 0 / 23
+ /ig/fsh-generated/resources/Bundle-hti-report-stopped : 0 / 0 / 31
  /ig/fsh-generated/resources/CodeSystem-acc-hti-procedure-status-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-referral-decline-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/CodeSystem-acc-hti-report-delay-reason : 0 / 1 / 2
@@ -36,9 +36,9 @@ Generated Mon Nov 30 23:44:21 UTC 2026. FHIR version 4.0.1 for hl7.org.nz.fhir.i
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-delay-reason : 0 / 1 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-report-findings : 0 / 0 / 2
  /ig/fsh-generated/resources/StructureDefinition-acc-hti-service-variance-reason : 0 / 0 / 2
- /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest : 0 / 4 / 2
- /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline : 0 / 1 / 3
- /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-report : 0 / 1 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest : 0 / 3 / 2
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline : 0 / 0 / 3
+ /ig/fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-report : 0 / 0 / 3
  /ig/fsh-generated/resources/ValueSet-acc-hti-not-done-reason : 0 / 1 / 1
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure : 0 / 1 / 3
  /ig/fsh-generated/resources/ValueSet-acc-hti-procedure-status : 0 / 1 / 1
@@ -80,23 +80,19 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 
 == fsh-generated/resources/Bundle-hti-referral-decline.json ==
 INFORMATION: Bundle/hti-referral-decline: Bundle.entry[0].resource.extension[2].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-referral-decline-reason|0.4.0
-WARNING: Bundle/hti-referral-decline: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
 
 
 == fsh-generated/resources/Bundle-hti-report-completed.json ==
-WARNING: Bundle/hti-report-completed: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
 INFORMATION: Bundle/hti-report-completed: Bundle.entry[1].resource.extension[0].value.ofType(CodeableConcept): Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-service-variance-reason|0.4.0
 INFORMATION: Bundle/hti-report-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.4.0
 INFORMATION: Bundle/hti-report-completed: Bundle.entry[2].resource/*DiagnosticReport/hti-report-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
 
 
 == fsh-generated/resources/Bundle-hti-report-not-done.json ==
-WARNING: Bundle/hti-report-not-done: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
 INFORMATION: Bundle/hti-report-not-done: Bundle.entry[1].resource/*Procedure/hti-proc-not-done-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.4.0
 
 
 == fsh-generated/resources/Bundle-hti-report-stopped.json ==
-WARNING: Bundle/hti-report-stopped: Bundle.entry[0].resource.identifier[0].system: No definition could be found for URL value 'https://standards.digital.health.nz/ns/acc-45-number'
 INFORMATION: Bundle/hti-report-stopped: Bundle.entry[1].resource/*Procedure/hti-proc-stopped-1*/.statusReason: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-procedure-status-reason|0.4.0
 INFORMATION: Bundle/hti-report-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-stopped-1*/.code: Reference to experimental CodeSystem http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type|0.4.0
 INFORMATION: Bundle/hti-report-stopped: Bundle.entry[2].resource/*DiagnosticReport/hti-report-stopped-1*/.code: None of the codings provided are in the value set 'LOINC Diagnostic Report Codes' (http://hl7.org/fhir/ValueSet/report-codes|4.0.1), and a coding is recommended to come from this value set (codes = http://hl7.org.nz/fhir/CodeSystem/acc-hti-report-type#hti-report)
@@ -166,7 +162,7 @@ WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.elem
 WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[62].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/location-alias-type-code'
 INFORMATION: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[63].type[0].extension[1]: The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
 WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[72].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
-WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[82].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-address-use-code'
+WARNING: StructureDefinition/acc-hti-location: StructureDefinition.snapshot.element[83].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-address-use-code'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-location'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -177,8 +173,8 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-organization.json ==
-WARNING: StructureDefinition/acc-hti-organization: StructureDefinition.snapshot.element[68].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/organization-alias-type-code'
-WARNING: StructureDefinition/acc-hti-organization: StructureDefinition.snapshot.element[75].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
+WARNING: StructureDefinition/acc-hti-organization: StructureDefinition.snapshot.element[69].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/organization-alias-type-code'
+WARNING: StructureDefinition/acc-hti-organization: StructureDefinition.snapshot.element[76].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-organization could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-organization'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -189,9 +185,9 @@ INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDe
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-practitioner.json ==
-WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[86].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-ra-identifier-code'
-WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[103].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code'
-WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[161].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/language-code'
+WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[91].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-ra-identifier-code'
+WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[108].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code'
+WARNING: StructureDefinition/acc-hti-practitioner: StructureDefinition.snapshot.element[166].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/language-code'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-practitioner could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-practitioner'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -241,7 +237,6 @@ INFORMATION: Resource: The resource StructureDefinition/acc-hti-service-variance
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-servicerequest.json ==
-WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[42].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
 WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[0].constraint[6]: hti-sr-1: The left side is inherently a collection, and so the expression 'extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date').value >= extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date').value' may fail or return false if there is more than one item in the content being evaluated
 WARNING: StructureDefinition/acc-hti-servicerequest: StructureDefinition.snapshot.element[0].constraint[6]: hti-sr-1: The right side is inherently a collection, and so this expression 'extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date').value >= extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date').value' may fail or return false if there is more than one item in the content being evaluated
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
@@ -249,13 +244,11 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-decline.json ==
-WARNING: StructureDefinition/acc-hti-servicerequest-decline: StructureDefinition.snapshot.element[43].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest-decline could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-decline'): The Implementation Guide contains no explicitly linked examples for this profile
 
 
 == fsh-generated/resources/StructureDefinition-acc-hti-servicerequest-report.json ==
-WARNING: StructureDefinition/acc-hti-servicerequest-report: StructureDefinition.snapshot.element[42].binding.valueSet: There are multiple different potential matches for the url 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType'. It might be a good idea to fix to the correct version to reduce the likelihood of a wrong version being selected by an implementation/implementer, or use the [IG Parameter `pin-canonicals`](https://hl7.org/fhir/tools/CodeSystem-ig-parameters.html). Using version '3.0.0', found versions: 2.0.0 (from hl7.terminology.r4#4.0.0), 3.0.0 (from hl7.terminology.r4#5.5.0). Suggested fix: change the canonical reference from 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType' to 'http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0'
 INFORMATION: Resource: The resource StructureDefinition/acc-hti-servicerequest-report could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 INFORMATION: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefinition/acc-hti-servicerequest-report'): The Implementation Guide contains no explicitly linked examples for this profile
 
@@ -300,10 +293,10 @@ WARNING: Resource: The resource ValueSet/acc-hti-stopped-reason should have an O
 == input/resources/StructureDefinition-HPIPractitioner.json ==
 WARNING: HPI Practitioner.identifier.identifier.Practitioner.identifier.use: Binding https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code could not be located
 WARNING: HPI Practitioner.Practitioner.name.use: Binding https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code could not be located
-WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[65].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
-WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[94].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-ra-identifier-code'
-WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[102].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code'
-WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[160].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/language-code'
+WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[70].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
+WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[99].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-ra-identifier-code'
+WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[107].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code'
+WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.snapshot.element[165].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/language-code'
 WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.differential.element[9].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
 WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.differential.element[25].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-ra-identifier-code'
 WARNING: StructureDefinition/HPIPractitioner: StructureDefinition.differential.element[29].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-human-name-use-code'
@@ -321,7 +314,7 @@ WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[1
 WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[50].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-status-code'
 WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[61].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/location-alias-type-code'
 WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[71].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
-WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[81].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-address-use-code'
+WARNING: StructureDefinition/HPILocation: StructureDefinition.snapshot.element[82].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-address-use-code'
 WARNING: StructureDefinition/HPILocation: StructureDefinition.differential.element[7].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
 WARNING: StructureDefinition/HPILocation: StructureDefinition.differential.element[22].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-location-status-code'
 WARNING: StructureDefinition/HPILocation: StructureDefinition.differential.element[25].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/location-alias-type-code'
@@ -334,9 +327,9 @@ WARNING: StructureDefinition.where(url = 'http://hl7.org.nz/fhir/StructureDefini
 == input/resources/StructureDefinition-HpiOrganization.json ==
 WARNING: HPI Organization.identifier.identifier.Organization.identifier.use: Binding https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code could not be located
 WARNING: HPI Organization.Organization.telecom.use: Binding https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code could not be located
-WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[14].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
-WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[67].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/organization-alias-type-code'
-WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[74].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
+WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[15].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
+WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[68].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/organization-alias-type-code'
+WARNING: StructureDefinition/HPIOrganization: StructureDefinition.snapshot.element[75].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'
 WARNING: StructureDefinition/HPIOrganization: StructureDefinition.differential.element[4].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-identifier-use-code'
 WARNING: StructureDefinition/HPIOrganization: StructureDefinition.differential.element[31].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/organization-alias-type-code'
 WARNING: StructureDefinition/HPIOrganization: StructureDefinition.differential.element[32].binding.valueSet: A definition could not be found for Canonical URL 'https://nzhts.digital.health.nz/fhir/ValueSet/hpi-contact-point-use-code'

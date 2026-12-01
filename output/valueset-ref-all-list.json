@@ -19,9 +19,9 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
+    "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
     "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
-    "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report"
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
     "url" : "http://hl7.org.nz/fhir/ValueSet/acc-hti-procedure-status",
@@ -131,9 +131,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
     "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
-    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient"
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/body-site",
@@ -148,8 +148,8 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -208,9 +208,9 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-HPIOrganization.html" : "HPI Organization",
     "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-HPIOrganization.html" : "HPI Organization"
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/contactentity-type",
@@ -224,8 +224,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.416"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-HPIOrganization.html" : "HPI Organization"
+    "StructureDefinition-HPIOrganization.html" : "HPI Organization",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
@@ -326,16 +326,16 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
-    "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
     "StructureDefinition-HPIOrganization.html" : "HPI Organization",
     "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
-    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
+    "StructureDefinition-HPILocation.html" : "HPI Location",
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -350,15 +350,15 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
-    "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
     "StructureDefinition-HPIOrganization.html" : "HPI Organization",
     "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
+    "StructureDefinition-HPILocation.html" : "HPI Location",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -372,20 +372,20 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle",
     "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-acc-hti-report-bundle.html" : "ACC HTI Report Bundle",
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
     "StructureDefinition-HPIOrganization.html" : "HPI Organization",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
-    "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport",
-    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
-    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
+    "StructureDefinition-acc-hti-patient.html" : "ACC HTI Patient",
+    "StructureDefinition-acc-hti-referral-decline-bundle.html" : "ACC HTI Referral Decline Bundle",
+    "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)",
+    "StructureDefinition-acc-hti-diagnosticreport.html" : "ACC HTI DiagnosticReport",
+    "StructureDefinition-acc-hti-report-bundle.html" : "ACC HTI Report Bundle",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPILocation.html" : "HPI Location",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -458,8 +458,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.96"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -488,8 +488,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.152"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -575,8 +575,8 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-procedure.html" : "ACC HTI Procedure",
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -591,8 +591,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.113"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -607,8 +607,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.115"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -623,8 +623,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.111"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -654,8 +654,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.434"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
@@ -670,13 +670,13 @@
     "sources" : ["2.16.840.1.113883.4.642.3.435"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0116",
-    "version" : "2.0.0",
+    "version" : "3.0.0",
     "status" : "active",
     "name" : "Hl7VSBedStatus",
     "title" : "hl7VS-bedStatus",
@@ -701,9 +701,24 @@
     "sources" : ["2.16.840.1.113883.1.11.17660"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest-report.html" : "ACC HTI ServiceRequest - Report",
+    "StructureDefinition-acc-hti-servicerequest-decline.html" : "ACC HTI ServiceRequest - Referral Decline",
     "StructureDefinition-acc-hti-servicerequest.html" : "ACC HTI ServiceRequest (base)"
+  },
+  {
+    "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/alias-type-code",
+    "version" : "1.0.0",
+    "status" : "active",
+    "name" : "AliasType",
+    "title" : "Alias types",
+    "description" : "The complete set of alias types that apply to Locations and Organizations",
+    "systems" : ["https://standards.digital.health.nz/ns/alias-type-code"],
+    "uses" : {
+    },
+    "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-HPIOrganization.html" : "HPI Organization",
+    "StructureDefinition-HPILocation.html" : "HPI Location",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/country-code",
@@ -717,9 +732,9 @@
     "uses" : {
     },
     "StructureDefinition-acc-hti-location.html" : "ACC HTI Facility",
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
     "StructureDefinition-HPILocation.html" : "HPI Location",
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/dod-information-source-code",
@@ -727,12 +742,12 @@
     "status" : "active",
     "name" : "DodInformationSource",
     "title" : "Death date Information Source",
-    "description" : "The source from where the date of death was sourced",
+    "description" : "The source from where the date of death was sourced.",
     "systems" : ["https://standards.digital.health.nz/ns/information-source-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/location-type-code",
@@ -757,8 +772,8 @@
     "systems" : ["https://standards.digital.health.nz/ns/name-prefix-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/name-suffix-code",
@@ -770,12 +785,12 @@
     "systems" : ["https://standards.digital.health.nz/ns/name-suffix-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/nhi-use-code",
-    "version" : "2.0.0",
+    "version" : "1.0.0",
     "status" : "active",
     "name" : "NHIUse",
     "title" : "Valid use values for NHI",
@@ -795,12 +810,12 @@
     "systems" : ["https://standards.digital.health.nz/ns/organisation-type-code"],
     "uses" : {
     },
-    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization",
-    "StructureDefinition-HPIOrganization.html" : "HPI Organization"
+    "StructureDefinition-HPIOrganization.html" : "HPI Organization",
+    "StructureDefinition-acc-hti-organization.html" : "ACC HTI Supplier Organization"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-additional-authorisation-code",
-    "version" : "1.0.0",
+    "version" : "1.0.1",
     "status" : "active",
     "name" : "PractitionerAdditionalAuthorisationCode",
     "title" : "Additional Practitioner authorisations",
@@ -808,8 +823,8 @@
     "systems" : ["https://standards.digital.health.nz/ns/practitioner-additional-authorisation-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-registration-authority-code",
@@ -821,8 +836,8 @@
     "systems" : ["https://standards.digital.health.nz/ns/practitioner-registration-authority-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   },
   {
     "url" : "https://nzhts.digital.health.nz/fhir/ValueSet/practitioner-scope-of-practice-code",
@@ -834,7 +849,7 @@
     "systems" : ["https://standards.digital.health.nz/ns/practitioner-scope-of-practice-code"],
     "uses" : {
     },
-    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner",
-    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner"
+    "StructureDefinition-acc-hti-practitioner.html" : "ACC HTI Practitioner",
+    "StructureDefinition-HPIPractitioner.html" : "HPI Practitioner"
   }]
 }

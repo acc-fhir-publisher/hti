@@ -11,7 +11,7 @@
   "name" : "HTI",
   "title" : "New Zealand ACC High Tech Imaging (HTI) Implementation Guide",
   "status" : "draft",
-  "date" : "2026-11-30T23:41:59+00:00",
+  "date" : "2026-12-01T00:37:33+00:00",
   "publisher" : "Accident Compensation Corporation",
   "contact" : [{
     "name" : "Accident Compensation Corporation",
@@ -42,7 +42,7 @@
     "id" : "fhir_org_nz_ig_base",
     "uri" : "http://fhir.org.nz/ig/base/ImplementationGuide/fhir.org.nz.ig.base",
     "packageId" : "fhir.org.nz.ig.base",
-    "version" : "3.0.0"
+    "version" : "3.1.0"
   },
   {
     "id" : "hl7_terminology_r4",

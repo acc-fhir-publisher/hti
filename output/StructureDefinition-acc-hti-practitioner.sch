@@ -28,6 +28,7 @@
       <sch:assert test="count(f:extension[@url = 'institution']) &lt;= 1">extension with URL = 'institution': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'city']) &lt;= 1">extension with URL = 'city': maximum cardinality of 'extension' is 1</sch:assert>
       <sch:assert test="count(f:extension[@url = 'country']) &lt;= 1">extension with URL = 'country': maximum cardinality of 'extension' is 1</sch:assert>
+      <sch:assert test="count(f:extension[@url = 'country-name']) &lt;= 1">extension with URL = 'country-name': maximum cardinality of 'extension' is 1</sch:assert>
     </sch:rule>
   </sch:pattern>
   <sch:pattern>
