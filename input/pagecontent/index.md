@@ -54,7 +54,7 @@ This includes imaging services that:
 
 Where applicable, the submission includes referral information, procedure outcomes and associated radiology reporting information.
 
-The API supports updating and correcting submitted reports. The submission ID that ACC returns in response to the create request is the key for any subsequent update.
+The API supports creating reports (`POST`) and updating or correcting submitted reports (`PUT`). The Submission ID that ACC returns in the response body of the create request is the key for any subsequent update. See [API & Capability Statement](api.html).
 
 #### HTI Referral Decline
 
@@ -90,5 +90,6 @@ The guide is organised into sections accessible through the navigation bar.
 | Business Rules | Describes validation requirements and rules governing submissions. |
 | Terminology | Lists the ValueSets, CodeSystems and coded information used in HTI submissions. |
 | Identifiers | Defines the identifiers used for clients, suppliers, practitioners, facilities and ACC records. |
+| API | Describes the supported API interactions (create and update) and the CapabilityStatement. |
 | Table of Contents | Provides a structured list of the guide's contents. |
 | Artifact Index | Lists the FHIR artefacts defined within the guide. |

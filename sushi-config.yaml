@@ -46,4 +46,6 @@ pages:
     title: Terminology
   identifiers.md:
     title: Identifiers
+  api.md:
+    title: API & Capability Statement
 
