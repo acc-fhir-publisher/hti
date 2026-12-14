@@ -4,10 +4,10 @@
 Update the HTI FHIR IG from the supplied feedback and home-page document, build it with Docker, and extract the generated site to disk without pushing changes.
 
 ## Next Step
-Deliver the completed changes and verification summary to the user.
+Deliver the verified hosted-build CSP fix.
 
 ## Current Phase
-Phase 5
+Phase 8
 
 ## Phases
 
@@ -40,6 +40,21 @@ Phase 5
 - [x] Deliver concise summary without pushing
 - **Status:** complete
 
+### Phase 6: CSP Error Investigation and Fix
+- [x] Identify the template path generating `*.change.history.html`
+- [x] Add Publisher-compliant CSP metadata as the first element in `<head>`
+- **Status:** complete
+
+### Phase 7: CSP Build Verification
+- [x] Rebuild the IG with the current Publisher
+- [x] Verify change-history pages and Publisher QA
+- [x] Re-extract the verified site to `output/`
+- **Status:** complete
+
+### Phase 8: CSP Fix Delivery
+- [x] Review the final diff and report the verified fix
+- **Status:** complete
+
 ## Decisions Made
 | Decision | Rationale |
 |----------|-----------|
@@ -54,3 +69,4 @@ Phase 5
 |-------|------------|
 | `init-session.ps1 -Name` was rejected | Re-ran the script with the task name as its positional argument. |
 | Publisher QA reported committed scripts/programs copied into `/ig` | Excluded build-only scripts, the root Publisher JAR, and the authoring skill from the Docker context; rebuild required. |
+| Rendered CSP sweep found standalone `searchform.html` bypassed the shared fragment | Added a custom content override with the explicit CSP required for pages supplied as-is. |

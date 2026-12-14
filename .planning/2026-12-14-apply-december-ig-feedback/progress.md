@@ -20,6 +20,19 @@
 - Verified Scope and Change History headings are absent from both source and rendered home pages.
 - Ran `git diff --check` successfully. No commit or push was performed.
 
+## 2026-12-14 CSP follow-up
+- Added phases 6-8 for the hosted Publisher CSP failure.
+- Confirmed the error concerns generated change-history HTML and is not directly present in ordinary HTML/XML/JSON/Markdown sources.
+- Added a custom `fragment-pagebegin.html` override with the exact CSP meta element required by the Publisher as the first element in `<head>`.
+- Verified the override is byte-for-byte equivalent to the composed base fragment after removing the single inserted CSP line.
+- Completed a no-cache Docker build with the latest Publisher: 0 errors and 0 broken links.
+- Verified the previously failing change-history page starts its `<head>` with the required CSP meta tag.
+- Added the standalone search page CSP override after the rendered-page sweep identified it as the sole exception.
+- Final Docker rebuild completed with 0 errors and 0 broken links; spot checks confirmed both CSP variants.
+- Re-extracted the final image site to `output/`.
+- Validated all 248 rendered `output/en/*.html` files: 0 pages with a non-CSP first head element.
+- Ran `git diff --check` successfully. No commit or push was performed.
+
 ## Session: 2026-12-14
 
 ### Current Status
