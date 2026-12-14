@@ -20,6 +20,16 @@
 - Verified Scope and Change History headings are absent from both source and rendered home pages.
 - Ran `git diff --check` successfully. No commit or push was performed.
 
+## 2026-12-14 event-handler follow-up
+- Added phases 9-11 for the hosted Publisher rejection of `body onload`.
+- Located the handler in the shared page-begin fragment; it is reproduced in all 248 language HTML pages.
+- Removed the redundant `body onload` attribute; body opacity was not otherwise suppressed, so no replacement action is required.
+- Docker rebuild completed with 0 errors and 0 broken links; warnings dropped from 333 to 86.
+- Spot-checked the reported change-history page and confirmed it now renders `<body>` without an event handler.
+- Re-extracted the rebuilt image to `output/`.
+- Swept all 248 `output/en/*.html` files: 0 inline event-handler attributes and 0 CSP-first-in-head failures.
+- Ran `git diff --check` successfully. No commit or push was performed.
+
 ## 2026-12-14 CSP follow-up
 - Added phases 6-8 for the hosted Publisher CSP failure.
 - Confirmed the error concerns generated change-history HTML and is not directly present in ordinary HTML/XML/JSON/Markdown sources.

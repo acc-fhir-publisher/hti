@@ -66,6 +66,16 @@
 - Added a custom `searchform.html` override using the exact explicit CSP string the hosted error requires for pages supplied as-is.
 - The final rebuild completed with 0 errors and 0 broken links; both the reported change-history page and standalone search page now begin their heads with the appropriate CSP meta elements.
 
+## Hosted build inline-handler failure
+- The shared `fragment-pagebegin.html` override contains `<body onload="document.body.style.opacity='1'">`, inherited from `fhir2.base.template` 0.1.0.
+- That single source line propagates to 248 generated language HTML pages.
+- The hosted Publisher now rejects inline event-handler attributes and recommends `data-fhir-action`.
+- No CSS rule sets the document body to opacity 0; the handler only forces the default opacity value and can be removed without a replacement action.
+- The generated `fhir-publisher-scripts.js` provides delegated actions for interactive controls, but there is no need to introduce an action for this redundant visual assignment.
+- Existing local QA includes script-hardening warnings from the old base template, but the reported hard failure is specifically the inherited inline `onload` attribute.
+- Rebuilding after removing `onload` completed with 0 errors and reduced warnings from 333 to 86, confirming the handler had generated one warning on nearly every language page.
+- The formerly failing page now renders a plain `<body>` element.
+
 ## Requirements
 -
 
