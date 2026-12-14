@@ -20,6 +20,15 @@
 - Verified Scope and Change History headings are absent from both source and rendered home pages.
 - Ran `git diff --check` successfully. No commit or push was performed.
 
+## 2026-12-14 root redirect follow-up
+- Inspected the live `build.fhir.org` root, root HTML, redirect script, and English page.
+- Confirmed the root does not redirect because `lang-redirects.js` references an undefined `langs` variable.
+- Added a child-template redirect script that reads `data-langs`, selects the browser language with an English fallback, and preserves the requested page name.
+- Docker build rejected that approach because JavaScript makes the local template untrusted; removed the override and changed direction to an HTML-only or Publisher-supported fix.
+- Cloned the public Publisher source into session scratch and traced redirect-page generation.
+- Confirmed Publisher generates `body[data-langs]` and expects the base template's redirect script to read that attribute.
+- Trialled root-only template configuration; build failed on unresolved language placeholders, proving fhir2 0.1.0 cannot be flattened through configuration alone.
+
 ## 2026-12-14 event-handler follow-up
 - Added phases 9-11 for the hosted Publisher rejection of `body onload`.
 - Located the handler in the shared page-begin fragment; it is reproduced in all 248 language HTML pages.
@@ -50,7 +59,17 @@
 - **Started:** 2026-12-14
 
 ### Actions Taken
--
+- Inspected `fhir2.base.template` 1.1.1 and confirmed it fixes the redirect, CSP, body handler, and previously overridden layout defects.
+- Upgraded the template dependency from 0.1.0 to 1.1.1.
+- Removed five superseded local workaround files so the maintained base-template implementations are used.
+- First 1.1.1 build confirmed the fixed redirect but reported six duplicate artifact-title errors.
+- Disambiguated terminology artifact titles consistently with `Code System` and `Value Set` suffixes.
+- Clean 1.1.1 rebuild completed with 0 errors and 0 broken links.
+- Re-extracted the upgraded image site to `output/`.
+- Served the root page locally and verified in a real browser that `/` redirects to `/en/`.
+- Stopped the temporary local HTTP server after validation.
+- Corrected the final CSP verification after confirming local builds do not populate the CI-only CSP value.
+- Excluded the stale host `template/` scratch directory from verification; Docker composes its template inside the build image.
 
 ### Test Results
 | Test | Expected | Actual | Status |

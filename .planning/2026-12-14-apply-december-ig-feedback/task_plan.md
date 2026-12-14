@@ -4,10 +4,10 @@
 Update the HTI FHIR IG from the supplied feedback and home-page document, build it with Docker, and extract the generated site to disk without pushing changes.
 
 ## Next Step
-Deliver the verified inline event-handler fix.
+Deliver the verified root redirect and template upgrade.
 
 ## Current Phase
-Phase 11
+Phase 14
 
 ## Phases
 
@@ -70,6 +70,21 @@ Phase 11
 - [x] Review the final diff and report the verified fix
 - **Status:** complete
 
+### Phase 12: Root Redirect Investigation and Fix
+- [x] Confirm the deployed redirect failure and identify its cause
+- [x] Upgrade to the fixed base template and remove superseded local workarounds
+- **Status:** complete
+
+### Phase 13: Root Redirect Build Verification
+- [x] Rebuild and re-extract the IG
+- [x] Execute the generated root page and verify navigation to `/en/`
+- [x] Re-run Publisher and security checks
+- **Status:** complete
+
+### Phase 14: Root Redirect Fix Delivery
+- [x] Review the final diff and report the verified behavior
+- **Status:** complete
+
 ## Decisions Made
 | Decision | Rationale |
 |----------|-----------|
@@ -87,3 +102,10 @@ Phase 11
 | Rendered CSP sweep found standalone `searchform.html` bypassed the shared fragment | Added a custom content override with the explicit CSP required for pages supplied as-is. |
 | `gh search code` could not run because GitHub CLI is unauthenticated | Continue with local template/CSS prior art and public web sources if needed. |
 | BusyBox `grep` rejected GNU `--include` during image-wide sweep | Use PowerShell over the extracted HTML for the definitive file-filtered check. |
+| Child-template JavaScript override made the template untrusted | Removed the JS file; investigate an HTML-only redirect or Publisher-supported configuration instead. |
+| Disabling `multilanguage-format` caused unresolved `{{[lang]}}` placeholders | Revert the trial; fhir2 layouts require language-folder mode throughout. |
+| Combined template/plan patch partially failed on stale checklist text | Template changes applied; inspected the plan and applied only the remaining planning updates. |
+| Template 1.1.1 reported six duplicate artifact titles | Disambiguate CodeSystem and ValueSet titles, then rebuild. |
+| Initial generic title replacements matched CodeSystems before ValueSets | Corrected with artifact-specific context: `Code System` and `Value Set` suffixes. |
+| Local CSP sweep expected CI-injected meta tags in local output | Corrected verification to inspect CSP-first ordering in the composed template; `site.data.fhir.csp` is populated only on CI. |
+| Host `template/` directory was stale because Docker builds run in the image | Verify the downloaded 1.1.1 package source pinned by `package.json`, not host build scratch. |

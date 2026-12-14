@@ -1,6 +1,6 @@
 ValueSet: AccHtiProcedureVS
 Id: acc-hti-procedure
-Title: "ACC HTI Procedure"
+Title: "ACC HTI Procedure Value Set"
 Description: "SNOMED CT procedure concepts allowed for HTI requested and delivered procedures: all descendants of 363679005 |Imaging (procedure)|. The latest New Zealand Edition of SNOMED CT is to be used."
 * ^url = $hti-procedure-vs
 * insert Hti-Metadata
@@ -8,7 +8,7 @@ Description: "SNOMED CT procedure concepts allowed for HTI requested and deliver
 
 CodeSystem: AccHtiProcedureStatusReason
 Id: acc-hti-procedure-status-reason
-Title: "HTI Procedure Status Reason"
+Title: "HTI Procedure Status Reason Code System"
 Description: "Reasons an HTI imaging procedure was not done or was stopped (Procedure.statusReason)."
 * ^url = $hti-procedure-status-reason-cs
 * ^caseSensitive = true
@@ -25,7 +25,7 @@ Description: "Reasons an HTI imaging procedure was not done or was stopped (Proc
 
 ValueSet: AccHtiProcedureStatusReasonVS
 Id: acc-hti-procedure-status-reason
-Title: "HTI Procedure Status Reason"
+Title: "HTI Procedure Status Reason Value Set"
 Description: "All HTI procedure status reasons. Allowed codes per Procedure.status are constrained by invariants hti-proc-2 and hti-proc-3."
 * ^url = $hti-procedure-status-reason-vs
 * insert Hti-Metadata
@@ -33,7 +33,7 @@ Description: "All HTI procedure status reasons. Allowed codes per Procedure.stat
 
 ValueSet: AccHtiNotDoneReasonVS
 Id: acc-hti-not-done-reason
-Title: "HTI Not-Done Reason"
+Title: "HTI Not-Done Reason Value Set"
 Description: "Reasons allowed when Procedure.status = not-done."
 * ^url = $hti-not-done-reason-vs
 * insert Hti-Metadata
@@ -47,7 +47,7 @@ Description: "Reasons allowed when Procedure.status = not-done."
 
 ValueSet: AccHtiStoppedReasonVS
 Id: acc-hti-stopped-reason
-Title: "HTI Stopped Reason"
+Title: "HTI Stopped Reason Value Set"
 Description: "Reasons allowed when Procedure.status = stopped."
 * ^url = $hti-stopped-reason-vs
 * insert Hti-Metadata
@@ -58,7 +58,7 @@ Description: "Reasons allowed when Procedure.status = stopped."
 
 ValueSet: AccHtiProcedureStatusVS
 Id: acc-hti-procedure-status
-Title: "HTI Procedure Status"
+Title: "HTI Procedure Status Value Set"
 Description: "Procedure.status values allowed for HTI (Service Completion Code)."
 * ^url = $hti-procedure-status-vs
 * insert Hti-Metadata
@@ -68,7 +68,7 @@ Description: "Procedure.status values allowed for HTI (Service Completion Code).
 
 CodeSystem: AccHtiReferralDeclineReason
 Id: acc-hti-referral-decline-reason
-Title: "HTI Referral Decline Reason"
+Title: "HTI Referral Decline Reason Code System"
 Description: "Coded reasons an HTI supplier declined a referral."
 * ^url = $hti-referral-decline-reason-cs
 * ^caseSensitive = true
@@ -83,14 +83,14 @@ Description: "Coded reasons an HTI supplier declined a referral."
 
 ValueSet: AccHtiReferralDeclineReasonVS
 Id: acc-hti-referral-decline-reason
-Title: "HTI Referral Decline Reason"
+Title: "HTI Referral Decline Reason Value Set"
 Description: "HTI referral decline reasons."
 * ^url = $hti-referral-decline-reason-vs
 * insert Hti-Metadata
 * include codes from system $hti-referral-decline-reason-cs
 CodeSystem: AccHtiServiceVarianceReason
 Id: acc-hti-service-variance-reason
-Title: "HTI Service Variance Reason"
+Title: "HTI Service Variance Reason Code System"
 Description: "Reasons the delivered procedure differs from the requested procedure."
 * ^url = $hti-service-variance-reason-cs
 * ^caseSensitive = true
@@ -104,14 +104,14 @@ Description: "Reasons the delivered procedure differs from the requested procedu
 
 ValueSet: AccHtiServiceVarianceReasonVS
 Id: acc-hti-service-variance-reason
-Title: "HTI Service Variance Reason"
+Title: "HTI Service Variance Reason Value Set"
 Description: "HTI service variance reasons."
 * ^url = $hti-service-variance-reason-vs
 * insert Hti-Metadata
 * include codes from system $hti-service-variance-reason-cs
 CodeSystem: AccHtiReportDelayReason
 Id: acc-hti-report-delay-reason
-Title: "HTI Report Delay Reason"
+Title: "HTI Report Delay Reason Code System"
 Description: "Reasons a radiology report was provided outside the agreed timeframe."
 * ^url = $hti-report-delay-reason-cs
 * ^caseSensitive = true
@@ -124,14 +124,14 @@ Description: "Reasons a radiology report was provided outside the agreed timefra
 
 ValueSet: AccHtiReportDelayReasonVS
 Id: acc-hti-report-delay-reason
-Title: "HTI Report Delay Reason"
+Title: "HTI Report Delay Reason Value Set"
 Description: "HTI report delay reasons."
 * ^url = $hti-report-delay-reason-vs
 * insert Hti-Metadata
 * include codes from system $hti-report-delay-reason-cs
 CodeSystem: AccHtiReportType
 Id: acc-hti-report-type
-Title: "HTI Report Type"
+Title: "HTI Report Type Code System"
 Description: "DiagnosticReport.code for HTI."
 * ^url = $hti-report-type-cs
 * ^caseSensitive = true
@@ -140,7 +140,7 @@ Description: "DiagnosticReport.code for HTI."
 
 ValueSet: AccHtiReportTypeVS
 Id: acc-hti-report-type
-Title: "HTI Report Type"
+Title: "HTI Report Type Value Set"
 Description: "Single-value value set for DiagnosticReport.code."
 * ^url = $hti-report-type-vs
 * insert Hti-Metadata
