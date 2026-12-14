@@ -4,10 +4,10 @@
 Update the HTI FHIR IG from the supplied feedback and home-page document, build it with Docker, and extract the generated site to disk without pushing changes.
 
 ## Next Step
-Deliver the verified root redirect and template upgrade.
+Deliver the live redirect diagnosis and verified QA warning suppressions.
 
 ## Current Phase
-Phase 14
+Phase 17
 
 ## Phases
 
@@ -83,6 +83,22 @@ Phase 14
 
 ### Phase 14: Root Redirect Fix Delivery
 - [x] Review the final diff and report the verified behavior
+- **Status:** complete
+
+### Phase 15: Live Republish Investigation
+- [x] Compare live redirect asset with local/generated versions
+- [x] Inspect the four new hosted QA warnings
+- [x] Confirm the published branch contains the intended template upgrade
+- **Status:** complete
+
+### Phase 16: Live Republish Fix and Verification
+- [x] Apply precise suppressions for confirmed compatibility-fragment warnings
+- [x] Rebuild and verify redirect plus warning baseline
+- [x] Re-extract `output/`
+- **Status:** complete
+
+### Phase 17: Live Republish Delivery
+- [x] Review final changes and report republish expectations
 - **Status:** complete
 
 ## Decisions Made

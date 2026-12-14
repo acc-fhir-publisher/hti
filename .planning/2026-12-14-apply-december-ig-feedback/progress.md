@@ -71,6 +71,17 @@
 - Corrected the final CSP verification after confirming local builds do not populate the CI-only CSP value.
 - Excluded the stale host `template/` scratch directory from verification; Docker composes its template inside the build image.
 
+## 2026-12-14 live republish follow-up
+- Added phases 15-17 after the republished site continued serving the broken redirect and reported four new QA warnings.
+- Confirmed the live redirect asset is the corrected 1.1.1 script; the browser console error references the previously cached implementation.
+- Confirmed branch commit `c435ffb` includes the 1.1.1 template dependency.
+- Verified the live root redirects successfully in a fresh browser session.
+- Retrieved live `qa.txt` and identified the four new warnings as unused template-generated fragments.
+- Compared template 1.1.0: redirect remains fixed but the same four warnings remain, isolating them to Publisher fragment tracking.
+- Restored latest template 1.1.1 and added exact suppressions for the four confirmed compatibility-fragment warnings.
+- Final Docker build completed with 0 errors, 66 warnings, and 0 broken links; none of the four fragment warnings remain.
+- Re-extracted the final image site to `output/`.
+
 ### Test Results
 | Test | Expected | Actual | Status |
 |------|----------|--------|--------|

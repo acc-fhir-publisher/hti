@@ -110,6 +110,28 @@
 - `fhir2.base.template` remains intentionally language-folder based; the supported outcome is a working root redirect, not root-flattened content.
 - Local output from 1.1.1 omits the conditional CSP meta because `site.data.fhir.csp` is populated by CI only. CSP-first compliance must be checked in the composed template source locally; the live hosted build injects the value.
 
+## Live republish comparison
+- The live `assets/js/lang-redirects.js` now contains the corrected 1.1.1 implementation and defines `langs` from `body[data-langs]`.
+- The reported `langs is not defined` stack matches the previous cached script, not the JavaScript currently served at the URL. Browser caching is the leading cause.
+- The published branch commit is `c435ffb` ("Fix redirect issue") and its local package dependency is correctly pinned to 1.1.1.
+- Hosted QA uses Publisher 3.0.11 and shows the updated build timestamp, so the republish itself completed.
+- A fresh browser session successfully redirects the live root URL to `/en/`; the remaining failure is definitively a stale browser-cache issue.
+- The four new hosted warnings are exactly the unused generated HTML fragments `ip-statements.xhtml`, one cross-version-analysis variant, one dependency-table variant, and `globals-table.xhtml`.
+- Hosted QA also reports a separate repository-script error for `_build.sh`, `build-publish.sh`, and `docker-build.sh`; this is not one of the four new warnings and was hidden from Docker QA by `.dockerignore`.
+- The 1.1.1 base template consumes language-suffixed fragment variants (for example `globals-table-en.xhtml`); Publisher also emits unsuffixed/alternative variants and warns that those are unused.
+- The custom header append does not replace base header behavior and is unrelated to these fragment warnings.
+- Publisher 3.0.11 deliberately tracks four fragment groups and emits these warnings when no member of a group is referenced.
+- The project has an empty `input/ignoreWarnings.txt`; no prior suppressions account for the difference.
+- Only the globals fragment has an explicit consumer in fhir2 1.1.1 (`fragment-artifacts-table.html`), and that consumer targets a language-suffixed file. The warnings likely concern legacy unsuffixed/alternative fragments emitted for compatibility rather than missing IG content.
+- Publisher writes both language-suffixed and unsuffixed compatibility copies, then warns when none of each tracked fragment group is referenced from produced HTML.
+- The current generated site does not reference these fragments outside QA itself, so the warnings are real according to Publisher tracking even if the underlying content is optional.
+- Template 1.0.0 still has the broken redirect and inline body handler; it is not usable.
+- Template 1.1.0 contains the redirect/CSP/body fixes. Version 1.1.1 mainly adds artifact-table and Liquid-template changes, so testing 1.1.0 is a reasonable way to determine whether the four warnings are a 1.1.1 regression.
+- A controlled 1.1.0 build produces the same four fragment warnings, proving they are Publisher 3.0.11 compatibility-fragment warnings rather than a 1.1.1 regression.
+- The warnings can be safely listed in `input/ignoreWarnings.txt`: they describe unused alternative/unsuffixed generated fragments, not missing business content.
+- Exact suppressions reduce the verified local warning count from 70 to 66 while retaining 0 errors and 0 broken links.
+- The final build remains on fhir2 1.1.1 and contains the corrected `data-langs` redirect implementation.
+
 ## Requirements
 -
 
