@@ -6,5 +6,10 @@ temp
 template
 input-cache
 fsh-generated
+acc-fhir-ig-authoring
+_build.sh
+build-publish.sh
+docker-build.sh
+publisher.jar
 **/*.docx
 **/*.xlsx

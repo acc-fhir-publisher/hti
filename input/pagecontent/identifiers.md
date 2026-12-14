@@ -1,4 +1,4 @@
-Identifier systems used in this guide. FHIR Alignment v0.4.0 requires HPI identifiers for organisations, practitioners and facilities; the ACC operational identifier systems are defined here as NamingSystem resources.
+Identifier systems used in this guide. HPI identifiers are required for organisations, practitioners and facilities; the ACC operational identifier systems are defined here as NamingSystem resources.
 
 | Identifier | System | Element | Card. |
 |---|---|---|---|

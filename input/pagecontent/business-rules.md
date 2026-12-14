@@ -1,6 +1,6 @@
 ### Enforced in profiles (FHIRPath invariants)
 
-Rules from *FHIR Alignment v0.4.0*, except where marked *(IG)*: those are additional checks carried by this guide and do not conflict with the document.
+The following rules are enforced by the FHIR profiles in this guide.
 
 | Key | Rule |
 |---|---|
@@ -11,7 +11,7 @@ Rules from *FHIR Alignment v0.4.0*, except where marked *(IG)*: those are additi
 | hti-proc-7 | Accession number (type ACSN) required when status = completed |
 | hti-report-bundle-1 | DiagnosticReport absent iff Procedure.status = not-done |
 | hti-report-bundle-2 | Variance reason conditionally mandatory when Procedure.code differs from ServiceRequest.code |
-| hti-date-not-in-future / hti-text-max-1000 | Dates not in the future; non-core description, adverse event and imaging technique max 1000 characters *(IG)* |
+| hti-date-not-in-future | Dates must not be in the future |
 | (cardinality) | Patient.name (official given and family), Patient.birthDate; DiagnosticReport imaging technique, findings, conclusion |
 | (slices) | ACC Claim Number; ACC Vendor ID + HPI Organisation ID; ACC Provider ID + HPI CPN; ACC Facility ID + HPI Facility ID |
 
@@ -25,5 +25,5 @@ Rules from *FHIR Alignment v0.4.0*, except where marked *(IG)*: those are additi
 
 ### Enforced or derived by the ACC API (not expressible in profiles)
 - Report Received Date is system-derived on receipt.
-- Report Delay Reason is optional, with no conditional rule in the document.
+- Report Delay Reason is optional, with no conditional rule.
 - Amendment/correction of a previously accepted HTI Report (matching key and correction marker TBC).

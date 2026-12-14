@@ -12,15 +12,15 @@ Description: "Metadata and key content of the radiology report produced for the 
 * subject 1..1
 * subject only Reference(HtiPatient)
 * issued 1..1
-* issued ^short = "Report completed date (SC-037)"
+* issued ^short = "Report completed date"
 * resultsInterpreter 1..*
 * resultsInterpreter only Reference(HtiPractitioner)
-* resultsInterpreter ^short = "Report provider (SC-040)"
+* resultsInterpreter ^short = "Report provider"
 * conclusion 1..1
-* conclusion ^short = "Interpretation / comment / other (SC-046)"
+* conclusion ^short = "Interpretation / comment / other"
 * extension contains
     $hti-imaging-technique named imagingTechnique 1..1 and
     $hti-report-findings named reportFindings 1..1 and
     $hti-report-comparison named reportComparison 0..1 and
     $hti-report-delay-reason named reportDelayReason 0..1
-* extension[reportDelayReason] ^comment = "Optional; no conditional rule (FHIR Alignment v0.4.0 s4.3)."
+* extension[reportDelayReason] ^comment = "Optional; no conditional rule."

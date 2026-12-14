@@ -3,7 +3,7 @@
 - [HTI Referral Decline Bundle](StructureDefinition-acc-hti-referral-decline-bundle.html)
 
 ### Clinical resources
-- [HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.html) - [Report](StructureDefinition-acc-hti-servicerequest-report.html) (status = active), [Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.html) (status = completed)
+- [HTI ServiceRequest (base)](StructureDefinition-acc-hti-servicerequest.html) - [Report](StructureDefinition-acc-hti-servicerequest-report.html), [Referral Decline](StructureDefinition-acc-hti-servicerequest-decline.html)
 - [HTI Procedure](StructureDefinition-acc-hti-procedure.html)
 - [HTI DiagnosticReport](StructureDefinition-acc-hti-diagnosticreport.html)
 

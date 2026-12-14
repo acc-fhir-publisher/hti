@@ -39,13 +39,11 @@ pages:
   profiles.md:
     title: Profiles
   mapping.md:
-    title: Business-to-FHIR Mapping
+    title: Business Mapping
   business-rules.md:
     title: Business Rules & Validation
   terminology.md:
     title: Terminology
   identifiers.md:
     title: Identifiers
-  open-issues.md:
-    title: Open Issues
 

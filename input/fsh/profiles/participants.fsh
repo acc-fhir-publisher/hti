@@ -5,9 +5,9 @@ Title: "ACC HTI Patient"
 Description: "The client receiving, or intended to receive, the HTI service. Provides NHI and/or date of birth for client and claim matching."
 * insert Hti-Metadata
 * identifier[NHI] 0..1
-* identifier[NHI] ^short = "Client NHI (SC-004)"
+* identifier[NHI] ^short = "Client NHI"
 * birthDate 1..1
-* birthDate ^short = "Client date of birth (SC-003)"
+* birthDate ^short = "Client date of birth"
 * birthDate obeys hti-date-not-in-future
 * name 1..1
 * name.use = #official
@@ -33,7 +33,7 @@ Description: "The contracted HTI supplier. ACC Vendor ID and HPI Organisation ID
 * identifier[accVendorId].system = $acc-vendor-id (exactly)
 * identifier[accVendorId].use = #official
 * identifier[accVendorId].value 1..1
-* identifier[accVendorId] ^short = "ACC Vendor ID (SC-005)"
+* identifier[accVendorId] ^short = "ACC Vendor ID"
 * identifier[orgId].value 1..1
 * identifier[orgId] ^short = "HPI Organisation ID"
 
@@ -55,7 +55,7 @@ Description: "A practitioner participating in the HTI pathway: referring provide
 * identifier[accProviderId].system = $acc-provider-id (exactly)
 * identifier[accProviderId].use = #official
 * identifier[accProviderId].value 1..1
-* identifier[accProviderId] ^short = "ACC Provider ID (SC-009 / SC-035 / SC-040)"
+* identifier[accProviderId] ^short = "ACC Provider ID"
 * identifier[HPI].value 1..1
 * identifier[HPI] ^short = "HPI Common Person Number (CPN)"
 
@@ -77,6 +77,6 @@ Description: "The facility where the HTI procedure took place (or was to take pl
 * identifier[accFacilityId].system = $acc-facility-id (exactly)
 * identifier[accFacilityId].use = #official
 * identifier[accFacilityId].value 1..1
-* identifier[accFacilityId] ^short = "ACC Facility ID (SC-007)"
+* identifier[accFacilityId] ^short = "ACC Facility ID"
 * identifier[facId].value 1..1
 * identifier[facId] ^short = "HPI Facility ID"
