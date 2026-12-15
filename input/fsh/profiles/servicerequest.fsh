@@ -11,23 +11,24 @@ Description: "Common constraints for the HTI referral received by the supplier a
 * identifier contains claimNumber 1..1
 * identifier[claimNumber].system = $acc-claim-number (exactly)
 * identifier[claimNumber].value 1..1
-* identifier[claimNumber] ^short = "ACC45 claim number (SC-002)"
+* identifier[claimNumber] ^short = "ACC45 claim number"
 * intent = #order (exactly)
 * code 1..1
 * code from $hti-procedure-vs (required)
-* code ^short = "Requested procedure (SNOMED CT) (SC-012)"
+* code ^short = "Requested procedure (SNOMED CT)"
 * note 1..1
-* note.text ^short = "Description of requested service / indications (SC-013)"
+* note.text ^short = "Clinical Details"
 * subject only Reference(HtiPatient)
 * requester 1..1
 * requester only Reference(HtiPractitioner)
-* requester ^short = "Referring provider (SC-009)"
+* requester ^short = "Referring provider"
 * performer 1..1
 * performer only Reference(HtiOrganization)
-* performer ^short = "HTI supplier (SC-005)"
+* performer ^short = "HTI supplier"
 * locationReference 1..1
 * locationReference only Reference(HtiLocation)
-* locationReference ^short = "Facility (SC-007)"
+* locationReference ^short = "Facility"
+* locationCode from $v3-service-delivery-location-role-type-vs (example)
 * extension contains
     $hti-referral-received-date named referralReceivedDate 1..1 and
     $hti-referral-decision-date named referralDecisionDate 1..1
@@ -44,7 +45,6 @@ Id: acc-hti-servicerequest-report
 Title: "ACC HTI ServiceRequest - Report"
 Description: "The accepted HTI referral, as submitted in an HTI Report bundle."
 * insert Hti-Metadata
-* status ^short = "Required by FHIR; not used by ACC. Typically active."
 
 Profile: HtiServiceRequestDecline
 Parent: HtiServiceRequest
@@ -52,13 +52,5 @@ Id: acc-hti-servicerequest-decline
 Title: "ACC HTI ServiceRequest - Referral Decline"
 Description: "An HTI referral declined by the supplier, with the decline reason."
 * insert Hti-Metadata
-* status ^short = "Required by FHIR; not used by ACC. Typically completed."
 * extension contains
-    $hti-referral-decline-reason named declineReason 1..1 and
-    $hti-first-client-contact-attempt-date named firstClientContactAttemptDate 0..1
-* obeys hti-srd-2
-
-Invariant: hti-srd-2
-Description: "First client contact attempt date is required when the decline reason is 'client-not-contactable'."
-Expression: "extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason').value.coding.where(code='client-not-contactable').exists() implies extension('http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date').exists()"
-Severity: #error
+    $hti-referral-decline-reason named declineReason 1..1

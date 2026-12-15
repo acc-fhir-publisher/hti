@@ -1,9 +1,9 @@
 # ACC High Tech Imaging (HTI) FHIR Implementation Guide
 
-FHIR R4 IG (FSH/SUSHI) for HTI supplier submissions to ACC, implementing *SC - High Tech Imaging - FHIR Alignment* v0.1. Structured like the ICP IG (`integration-services-accnz/icp`).
+FHIR R4 IG (FSH/SUSHI) for HTI supplier submissions to ACC. Structured like the ICP IG (`integration-services-accnz/icp`).
 
 - Profiles: `input/fsh/profiles` | Extensions: `input/fsh/extensions` | Terminology: `input/fsh/vocabulary` | Examples: `input/fsh/examples`
-- Narrative: `input/pagecontent`; open design questions: `input/pagecontent/open-issues.md`
+- Narrative: `input/pagecontent`
 - Planning (planning-with-files): `.planning/`
 
 ## Build

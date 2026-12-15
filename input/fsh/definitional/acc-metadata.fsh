@@ -19,11 +19,6 @@ RuleSet: Hti-Simple-Extension(type)
 * value[x] 1..1
 * value[x] only {type}
 
-Invariant: hti-text-max-1000
-Description: "Free-text values must be no more than 1000 characters."
-Expression: "$this.length() <= 1000"
-Severity: #error
-
 Invariant: hti-date-not-in-future
 Description: "Date must not be in the future."
 Expression: "$this <= today()"

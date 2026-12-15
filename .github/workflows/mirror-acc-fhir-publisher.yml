@@ -33,8 +33,14 @@ jobs:
         env:
           GIT_SSH_COMMAND: ssh -i ~/.ssh/hti_ssh_private_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=accept-new -o ConnectTimeout=20
         run: |
+          # build.fhir.org warns about shell scripts; strip them from the mirror only (runner-local commit, never pushed back here).
+          git config user.name "HTI IG Mirror"
+          git config user.email "acc-fhir-publisher@acc.co.nz"
+          git ls-files -z -- '*.sh' | xargs -0 -r git rm -q --
+          git diff --cached --quiet || git commit -q -m "Remove shell scripts for build.fhir.org"
           git remote set-url origin ssh://git@ssh.github.com:443/acc-fhir-publisher/hti.git
-          git push -u origin "${{ github.ref_name }}"
+          # Force: the mirror carries an extra runner-only commit, so its history diverges from this repo's.
+          git push --force origin "HEAD:refs/heads/${{ github.ref_name }}"
 
       - name: Remove key
         if: always()

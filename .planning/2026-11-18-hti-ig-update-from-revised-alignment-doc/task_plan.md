@@ -4,7 +4,7 @@
 Update the existing HTI FHIR R4 IG to match the revised alignment document, regenerate its artifacts, and verify the build.
 
 ## Next Step
-User review; output is local and remains unpushed.
+User review; regenerated output is local and remains unpushed.
 
 ## Current Phase
 Complete
@@ -47,6 +47,12 @@ Complete
 ### Phase 7: Extract generated site
 - [x] Replace local `output/` with the site from the built image
 - [x] Verify extracted output and leave it unpushed
+- **Status:** complete
+
+### Phase 8: Regenerate from alignment corrections
+- [x] Remove withdrawn first-client-contact-attempt-date references
+- [x] Update Clinical Details and conditional variance wording
+- [x] Rebuild and verify generated output
 - **Status:** complete
 
 ## Decisions Made

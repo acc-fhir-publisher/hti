@@ -6,10 +6,10 @@ Code systems and value sets used in this guide.
 | [HTI Procedure Status](ValueSet-acc-hti-procedure-status.html) | Procedure.status | required |
 | [HTI Procedure Status Reason](ValueSet-acc-hti-procedure-status-reason.html) | Procedure.statusReason | required; per-status subsets [not-done](ValueSet-acc-hti-not-done-reason.html) and [stopped](ValueSet-acc-hti-stopped-reason.html) enforced by invariants |
 | [HTI Referral Decline Reason](ValueSet-acc-hti-referral-decline-reason.html) | decline reason extension | required |
-| [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.html) | variance reason extension | required |
+| [HTI Service Variance Reason](ValueSet-acc-hti-service-variance-reason.html) | variance reason extension | required when Procedure.code differs from ServiceRequest.code |
 | [HTI Report Delay Reason](ValueSet-acc-hti-report-delay-reason.html) | report delay extension | required |
 | [HTI Report Type](ValueSet-acc-hti-report-type.html) | DiagnosticReport.code | required (single value) |
 
-ACC service item codes (e.g. R11, T30, X26) are contractual/billing constructs and are deliberately **not** used for the clinical procedure (FHIR Alignment v0.3 s3.4).
+ACC service item codes (e.g. R11, T30, X26) are contractual/billing constructs and are deliberately **not** used for the clinical procedure.
 
-The procedure value set is defined by filter, per FHIR Alignment v0.3 Appendix 2, and is to use the latest New Zealand Edition of SNOMED CT. This draft does not pin the edition; see [Open Issues](open-issues.html).
+The procedure value set is defined by filter and uses all descendants of 363679005 |Imaging (procedure)| from the latest New Zealand Edition of SNOMED CT.

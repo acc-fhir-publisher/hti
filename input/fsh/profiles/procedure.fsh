@@ -15,17 +15,17 @@ Description: "The imaging procedure delivered, attempted (stopped) or planned bu
 * identifier[accessionNumber].value 1..1
 * identifier[accessionNumber] ^short = "Accession number (PACS image reference); required when status = completed (hti-proc-7)"
 * status from $hti-procedure-status-vs (required)
-* status ^short = "completed | stopped | not-done (Service Completion Code, SC-024)"
+* status ^short = "completed | stopped | not-done (Service Completion Code)"
 * statusReason from $hti-procedure-status-reason-vs (required)
 * statusReason.coding 1..1
-* statusReason ^short = "Procedure status reason (SC-024); see hti-proc-1..3"
+* statusReason ^short = "Procedure status reason; see hti-proc-1..3"
 * code 1..1
 * code from $hti-procedure-vs (required)
-* code ^short = "Delivered (or planned) procedure (SNOMED CT) (SC-027)"
+* code ^short = "Delivered (or planned) procedure (SNOMED CT)"
 * subject only Reference(HtiPatient)
 * performed[x] 1..1
 * performed[x] only dateTime
-* performed[x] ^short = "Service delivered date (planned date when not-done) (SC-026)"
+* performed[x] ^short = "Service delivered date (planned date when not-done)"
 * performer.actor only Reference(HtiPractitioner)
 * performer.actor ^short = "Radiologist provider (service delivered provider)"
 * note 0..0

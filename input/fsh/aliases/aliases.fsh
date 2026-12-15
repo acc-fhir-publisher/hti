@@ -2,10 +2,15 @@
 Alias: $v2-0203 = http://terminology.hl7.org/CodeSystem/v2-0203
 Alias: $SCT = http://snomed.info/sct
 Alias: $event-status = http://hl7.org/fhir/event-status
+// version-pinned: multiple hl7.terminology versions are in the dependency tree
+Alias: $v3-service-delivery-location-role-type-vs = http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType|3.0.0
 Alias: $nz-patient = http://hl7.org.nz/fhir/StructureDefinition/NzPatient
 Alias: $nz-practitioner = http://hl7.org.nz/fhir/StructureDefinition/NzPractitioner
 Alias: $nz-organization = http://hl7.org.nz/fhir/StructureDefinition/NzOrganization
 Alias: $nz-location = http://hl7.org.nz/fhir/StructureDefinition/NzLocation
+Alias: $hpi-practitioner = http://hl7.org.nz/fhir/StructureDefinition/HPIPractitioner
+Alias: $hpi-organization = http://hl7.org.nz/fhir/StructureDefinition/HPIOrganization
+Alias: $hpi-location = http://hl7.org.nz/fhir/StructureDefinition/HPILocation
 
 // identifier systems
 Alias: $nhi-id = https://standards.digital.health.nz/ns/nhi-id
@@ -35,7 +40,6 @@ Alias: $hti-referral-decline-bundle = http://hl7.org.nz/fhir/StructureDefinition
 Alias: $hti-referral-received-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-received-date
 Alias: $hti-referral-decision-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decision-date
 Alias: $hti-referral-decline-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-referral-decline-reason
-Alias: $hti-first-client-contact-attempt-date = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-first-client-contact-attempt-date
 Alias: $hti-non-core-service-description = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-non-core-service-description
 Alias: $hti-adverse-event-type = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-adverse-event-type
 Alias: $hti-service-variance-reason = http://hl7.org.nz/fhir/StructureDefinition/acc-hti-service-variance-reason
