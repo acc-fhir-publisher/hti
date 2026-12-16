@@ -37,7 +37,7 @@ RUN mkdir -p input-cache \
 COPY . .
 RUN sushi -s . \
  && java -Xmx4g -jar input-cache/publisher.jar -ig . -no-sushi \
- && cp output/full-ig.zip output/en/full-ig.zip \
+ && test -f output/full-ig.zip \
  && test -f output/en/index.html
 
 FROM nginxinc/nginx-unprivileged:alpine AS site

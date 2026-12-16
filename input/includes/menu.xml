@@ -10,11 +10,11 @@
   <li><a href="toc.html">Table of Contents</a></li>
   <li><a href="artifacts.html">Artifact Index</a></li>
   <li class="dropdown">
-    <a data-toggle="dropdown" href="menu.html" class="dropdown-toggle">Support
+    <a data-toggle="dropdown" href="index.html" class="dropdown-toggle">Support
       <b class="caret"></b>
     </a>
     <ul class="dropdown-menu">
-      <li><a href="full-ig.zip">Download IG</a></li>
+      <li><a href="../full-ig.zip">Download IG</a></li>
       <li><a href="https://hl7.org/fhir/R4/index.html" target="_blank">FHIR Spec</a></li>
     </ul>
   </li>

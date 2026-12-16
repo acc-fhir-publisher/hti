@@ -128,7 +128,8 @@ Usage: #inline
 * subject = Reference(Patient/hti-patient-1)
 * performedDateTime = "2026-10-07"
 * performer[0].actor = Reference(Practitioner/hti-radiologist-1)
-* extension[serviceVarianceReason].valueCodeableConcept = $hti-service-variance-reason-cs#other "Needed to add contrast"
+* extension[serviceVarianceReason].valueCodeableConcept = $hti-service-variance-reason-cs#other "Other"
+* extension[serviceVarianceReason].valueCodeableConcept.text = "Needed to add contrast"
 * extension[adverseEventType].valueString = "Nausea"
 
 Instance: hti-report-1
@@ -144,7 +145,7 @@ Usage: #inline
 * extension[imagingTechnique].valueString = "CT examination of the pelvis and right hip was performed following intravenous contrast administration. Axial image acquisition was undertaken with multiplanar sagittal and coronal reconstructions. Images were reviewed on a diagnostic workstation by the reporting radiologist. Overall image quality was considered diagnostically adequate for interpretation."
 * extension[reportFindings].valueString = "No acute fracture, dislocation, or destructive osseous lesion is identified. Mild degenerative change is present within the right hip joint with associated marginal osteophyte formation and minor joint space narrowing. No significant joint effusion is seen. Visualised pelvic structures are otherwise unremarkable. Surrounding soft tissues demonstrate no focal abnormality. There is no evidence of acute post-traumatic complication."
 * extension[reportComparison].valueString = "Pelvis and right hip radiographs dated 18-Sep-2026 were available for comparison. No significant interval change is identified."
-* extension[reportDelayReason].valueCodeableConcept = $hti-report-delay-reason-cs#technical-issue "Technical issues"
+* extension[reportDelayReason].valueCodeableConcept = $hti-report-delay-reason-cs#technical-issue "Technical issue"
 
 Instance: hti-report-completed
 InstanceOf: HtiReportBundle
