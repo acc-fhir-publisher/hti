@@ -31,6 +31,15 @@
 /* 29.  --dragon-font-color: #400070; /* 30. Dragon font color */
 }
 
+.navbar a[name] {
+  display: none;
+}
+
+.navbar .nav > li > a {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
 table.colsd td,
 table.colsi td {
   background-color: #f6f4ec;
